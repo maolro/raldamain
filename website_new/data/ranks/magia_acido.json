@@ -87,9 +87,19 @@
           "empower": "Un ataque de arma provoca 2d6 daño Ácido adicional al impactar. Este daño aumenta por un dado por cada Rango adicional que recibas"
         },
         {
-          "name": "",
-          "tags": [],
-          "desc": ""
+          "name": "Foso Devorador",
+          "tags": [
+            "Acido",
+            "Agarre",
+            "Duradera"
+          ],
+          "desc": "Un objetivo en contacto con el suelo debe tener éxito en un tiro de salvación Físico o queda Enredado y sufre 1d6 + CAR daño Ácido. Puede emplear una acción para repetir el tiro e intentar escapar, pero cada vez que fracase sufrirá el daño de nuevo y se empezará a hundir en el lodo, quedando así Agarrado con un fracaso y Ahogado con tres.",
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medio",
+          "duration": "Concentración",
+          "show_mod": true,
+          "empower": "Afecta a un objetivo adicional. Si empoderas dos veces, aumenta el área afectada a un radio corto. ",
+          "area": "Radio Corto"
         }
       ]
     },
