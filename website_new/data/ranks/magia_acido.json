@@ -66,7 +66,32 @@
       "rank": "II",
       "title": "Adepto",
       "draft": true,
-      "abilities": []
+      "abilities": [
+        {
+          "name": "Muro de Ácido",
+          "tags": [
+            "Acido",
+            "Reacción"
+          ],
+          "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo RANGOx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren 1d6 + CAR daño Ácido y Roto I.",
+          "cost": "1 Reacción, 1 Chi",
+          "range": "Medio"
+        },
+        {
+          "name": "Infusión Ácida",
+          "tags": [
+            "Acido",
+            "Pasiva"
+          ],
+          "desc": "Puedes emplear tu modificador de Magia de Ácido para tus tiros de ataque con armas, o aplicar técnicas de armas a ataques de Magia de Ácido. No puede aplicarse a Armas de Fuego.",
+          "empower": "Un ataque de arma provoca 2d6 daño Ácido adicional al impactar. Este daño aumenta por un dado por cada Rango adicional que recibas"
+        },
+        {
+          "name": "",
+          "tags": [],
+          "desc": ""
+        }
+      ]
     },
     {
       "rank": "III",
