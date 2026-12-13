@@ -60,7 +60,6 @@
       "cost": 1,
       "damage": "3d6 + 5 Perforante",
       "damage_base_type": "Perforante",
-      "damage_tier": "MID",
       "desc": "Provoca 2d6 daño Fuego adicional. El objetivo está Enredado (+7 + 2d6 FÍS para escapar). Si es de un tamaño igual o superior, esta criatura también quedará Enredada. ",
       "name": "Mordisco",
       "range": "Adyacente",
@@ -72,7 +71,8 @@
       ],
       "ability_id": "ab_1793008689989",
       "mod_tpl": {
-        "desc": "Provoca DD daño Fuego adicional. El objetivo está Enredado (+MOD FÍS para escapar). Si es de un tamaño igual o superior, esta criatura también quedará Enredada. "
+        "desc": "Provoca DD daño Fuego adicional. El objetivo está Enredado (+MOD FÍS para escapar). Si es de un tamaño igual o superior, esta criatura también quedará Enredada. ",
+        "damage": "MID Perforante"
       },
       "bonus": "+7 + 2d6"
     },
@@ -81,19 +81,16 @@
       "bonus_scaled": true,
       "cost": "2",
       "damage_base_type": "Fuego",
-      "damage_tier": "HIGH",
       "desc": "Quema los objetos inflamables en el área afectada. ",
       "name": "Aliento de Fuego",
       "range": "1",
-      "tags": [
-        "Fuego",
-        "Ataque",
-        "Area"
-      ],
       "ability_id": "aliento-de-fuego_1778692098257",
       "damage": "3d6 + 5 Fuego",
       "bonus": "+7 + 2d6",
-      "type": "action"
+      "type": "action",
+      "mod_tpl": {
+        "damage": "HIGH Fuego"
+      }
     },
     {
       "attacks": 1,
@@ -101,17 +98,26 @@
       "cost": 1,
       "desc": "Aumenta el daño de su siguiente ataque por un dado. Además, el objetivo debe tener éxito en un tiro FÍS +7 + 2d6 o es empujado un paso y cae Tropezado.",
       "name": "Ataque Poderoso",
-      "tags": [
-        "Mejora",
-        "Maniobra",
-        "Marcial",
-        "Coloso"
-      ],
       "ability_id": "ab_1791812854218",
       "mod_tpl": {
         "desc": "Aumenta el daño de su siguiente ataque por un dado. Además, el objetivo debe tener éxito en un tiro FÍS +MOD o es empujado un paso y cae Tropezado."
       },
       "bonus": "+7 + 2d6"
+    },
+    {
+      "area": "Radio Medio",
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Todos sus enemigos deben tener éxito en un tiro VOL +7 + 2d6 o sufren Miedo I. Aquellos que tengan éxito no pueden volver a ser afectados por esta habilidad, y no funciona contra enemigos de nivel superior.",
+      "name": "Demostración Terrorífica",
+      "tags": [
+        "Miedo"
+      ],
+      "ability_id": "ab_1793014679586",
+      "mod_tpl": {
+        "desc": "Todos sus enemigos deben tener éxito en un tiro VOL +MOD o sufren Miedo I. Aquellos que tengan éxito no pueden volver a ser afectados por esta habilidad, y no funciona contra enemigos de nivel superior."
+      }
     }
   ],
   "reactions": [
