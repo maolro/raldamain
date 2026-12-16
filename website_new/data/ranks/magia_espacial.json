@@ -37,14 +37,15 @@
           "empower": "Aumenta la distancia de teletransporte en 1 paso."
         },
         {
-          "name": "Redirigir Ataque",
+          "name": "Portal Menor",
           "tags": [
             "Espacial",
-            "Arcana",
-            "Reacción"
+            "Arcana"
           ],
-          "cost": "1 Chi",
-          "desc": "Redirige un ataque fallido hacia un objetivo diferente o el mismo (llegando como máximo a distancia media), pudiendo así repetir un ataque que hayas fallado o devolverle un ataque enemigo a su objetivo (lo cual te haría tirar por él). Cada uso consecutivo de esta habilidad en un mismo ataque te costará una Reacción."
+          "cost": "1 Acción",
+          "desc": "Crea un portal pequeño que conecta dos puntos a distancia media, permitiéndote alcanzar un punto al otro lado. ",
+          "duration": "1 Ronda o Concentración",
+          "empower": "Una habilidad de alcance Adyacente pasa a tener alcance Medio"
         },
         {
           "name": "Bolsillo Interdimensional",
@@ -77,19 +78,6 @@
           "empower": "Extiende este efecto una ronda adicional. "
         },
         {
-          "name": "Ancla Dimensional",
-          "tags": [
-            "Espacial",
-            "Arcano",
-            "Toque"
-          ],
-          "cost": "1 acción, 1 chi",
-          "range": "Toque",
-          "duration": "1 hora",
-          "desc": "El objetivo debe superar un tiro de salvación de CON o queda incapacitado de teletransportarse o usar portales durante la duración.",
-          "empower": "Suprimes el ancla sobre ti mismo durante una ronda."
-        },
-        {
           "name": "Teletransporte Forzoso",
           "tags": [
             "Espacial",
@@ -98,6 +86,16 @@
           "cost": "1 Reacción, 1 Chi",
           "range": "Medio",
           "desc": "En respuesta a que un objetivo se mueva, puedes colocar un portal en su camino para que caiga a través de él. Puede evitar este efecto con un tiro de salvación Físico exitoso, y si fracasa acaba teletransportardo a otra posición a distancia media. Si empleas esta habilidad en una carga, esta habilidad detendrá automáticamente su ataque y provocará daño al objetivo como una caída. "
+        },
+        {
+          "name": "Redirigir Ataque",
+          "tags": [
+            "Espacial",
+            "Arcana",
+            "Reacción"
+          ],
+          "cost": "1 Chi",
+          "desc": "Redirige un ataque fallido hacia un objetivo diferente o el mismo (llegando como máximo a distancia media), pudiendo así repetir un ataque que hayas fallado o devolverle un ataque enemigo a su objetivo (lo cual te haría tirar por él). Cada uso consecutivo de esta habilidad en un mismo ataque te costará una Reacción."
         }
       ]
     },
