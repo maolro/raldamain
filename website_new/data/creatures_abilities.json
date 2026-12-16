@@ -4517,5 +4517,26 @@
     "move": "",
     "attacks": 1,
     "desc": "El objetivo se mueve de manera incontrolada, sufriendo Enfermado I y moviéndose un paso en una dirección aleatoria."
+  },
+  {
+    "id": "ab_1797452596157",
+    "name": "Redirigir Ataque",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Espacial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medio",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Redirige un ataque fallido hacia cualquier objetivo a distancia media. Puede emplear esta habilidad en ataques propios o ajenos, y el atacante deberá volver a tirar para atacar."
   }
 ]
