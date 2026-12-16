@@ -4579,5 +4579,26 @@
     "move": "",
     "attacks": 1,
     "desc": "En respuesta a que una criatura se mueva, esta debe tener éxito en un tiro FÍS +MOD o es teletransportada un paso en cualquier dirección. Detiene automáticametne las cargas y, según las circumstancias, puede acabar sufriendo daño de caída o quedar tropezada."
+  },
+  {
+    "id": "ab_1797452825125",
+    "name": "Truco Espacial",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Espacial"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Mete o saca un objeto de un bolsillo interdimensional, o abre un portal pequeño que le permite conectar dos puntos a distancia media o aumentar el alcance de una habilidad a Medio. "
   }
 ]
