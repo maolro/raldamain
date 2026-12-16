@@ -70,10 +70,11 @@
             "Arcano",
             "Duradero"
           ],
-          "cost": "1 Acción/Reacción, 1 Chi",
+          "cost": "1 Acción, 1 Chi",
           "range": "Cercano",
           "duration": "Una Ronda",
-          "desc": "Creas un portal de tamaño humano que conecta con un punto lejano que puedas ver. Forzar a una criatura a cruzarlo requiere un empujón exitoso o que el objetivo falle un tiro de salvación Físico."
+          "desc": "Creas un portal de tamaño humano que conecta con un punto lejano que puedas ver, haciendo así que toda criatura que pase por él acabe en la otra posición.",
+          "empower": "Extiende este efecto una ronda adicional. "
         },
         {
           "name": "Ancla Dimensional",
@@ -89,16 +90,14 @@
           "empower": "Suprimes el ancla sobre ti mismo durante una ronda."
         },
         {
-          "name": "Distorsión Espacial",
+          "name": "Teletransporte Forzoso",
           "tags": [
             "Espacial",
             "Arcano"
           ],
-          "cost": "1 acción, 1 chi",
+          "cost": "1 Reacción, 1 Chi",
           "range": "Medio",
-          "crit": "Objetivo cae con Ralentizado-1.",
-          "desc": "Teletransportas a un enemigo 1 paso en cualquier dirección. El objetivo debe superar un tiro de salvación de Salud o pierde su acción actual e interrumpe su concentración.",
-          "empower": "Afecta a un objetivo adicional."
+          "desc": "En respuesta a que un objetivo se mueva, puedes colocar un portal en su camino para que caiga a través de él. Puede evitar este efecto con un tiro de salvación Físico exitoso, y si fracasa acaba teletransportardo a otra posición a distancia media. Si empleas esta habilidad en una carga, esta habilidad detendrá automáticamente su ataque y provocará daño al objetivo como una caída. "
         }
       ]
     },
