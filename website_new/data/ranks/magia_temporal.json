@@ -73,8 +73,8 @@
           ],
           "cost": "1 Acción, 1 Chi",
           "range": "Adyacente",
-          "duration": "Dos Rondas",
-          "desc": "El afectado recibe una acción adicional en las siguientes dos rondas. ",
+          "duration": "Concentración",
+          "desc": "El afectado recibe una acción adicional hasta que acabe el hechizo. ",
           "empower": "Afecta a un objetivo adicional, o extiende el efecto para que dure una ronda adicional."
         },
         {
