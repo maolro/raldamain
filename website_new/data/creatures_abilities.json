@@ -4538,5 +4538,26 @@
     "move": "",
     "attacks": 1,
     "desc": "Redirige un ataque fallido hacia cualquier objetivo a distancia media. Puede emplear esta habilidad en ataques propios o ajenos, y el atacante deberá volver a tirar para atacar."
+  },
+  {
+    "id": "ab_1797452668231",
+    "name": "Puerta Dimensional",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Espacial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medio",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un portal que conecta dos puntos a distancia Lejana uno de otro. Permanecerá activo durante una ronda o hasta que pierda la concentración, y toda criatura que pase por un portal emergerá del otro."
   }
 ]
