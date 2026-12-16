@@ -4600,5 +4600,26 @@
     "move": "",
     "attacks": 1,
     "desc": "Mete o saca un objeto de un bolsillo interdimensional, o abre un portal pequeño que le permite conectar dos puntos a distancia media o aumentar el alcance de una habilidad a Medio. "
+  },
+  {
+    "id": "ab_1797453055421",
+    "name": "Barrera Eléctrica",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Tormenta"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medio",
+    "area": "Línea Media o Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren LOW daño Eléctrico."
   }
 ]
