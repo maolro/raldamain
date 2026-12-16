@@ -45,7 +45,7 @@
           "cost": "1 Acción",
           "desc": "Crea un portal pequeño que conecta dos puntos a distancia media, permitiéndote alcanzar un punto al otro lado. ",
           "duration": "1 Ronda o Concentración",
-          "empower": "Una habilidad de alcance Adyacente pasa a tener alcance Medio"
+          "empower": "Emplea esta habilidad como Acción Bonus, haciendo así que habilidad de alcance Adyacente pasa a tener alcance Medio"
         },
         {
           "name": "Bolsillo Interdimensional",
