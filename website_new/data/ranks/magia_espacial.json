@@ -85,7 +85,8 @@
           ],
           "cost": "1 Reacción, 1 Chi",
           "range": "Medio",
-          "desc": "En respuesta a que un objetivo se mueva, crea un portal en su camino que lo teletransportará a otra posición a distancia media. Puede evitar este efecto con un tiro de salvación Físico, y si está haciendo una carga fallará automáticamente su ataque y sufrirá daño según contra lo que se choque."
+          "desc": "En respuesta a que un objetivo se mueva, crea un portal en su camino que lo teletransportará a otra posición a distancia media. Puede evitar este efecto con un tiro de salvación Físico, y si está haciendo una carga fallará automáticamente su ataque y sufrirá daño según contra lo que se choque.",
+          "empower": "Esta habilidad no cuesta Reacciones."
         },
         {
           "name": "Redirigir Ataque",
