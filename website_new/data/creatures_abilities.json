@@ -4627,7 +4627,9 @@
     "name": "Infusión Eléctrica",
     "type": "passive",
     "tier": "I",
-    "tags": [],
+    "tags": [
+      "Tormenta"
+    ],
     "cost": "",
     "bonus": "",
     "bonus_scaled": false,
@@ -4645,6 +4647,13 @@
         {
           "steps": 1,
           "categories": "Eléctrico, Sónico"
+        }
+      ],
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "Eléctrico",
+          "on": "fisicos"
         }
       ]
     }
