@@ -4559,5 +4559,25 @@
     "move": "",
     "attacks": 1,
     "desc": "Crea un portal que conecta dos puntos a distancia Lejana uno de otro. Permanecerá activo durante una ronda o hasta que pierda la concentración, y toda criatura que pase por un portal emergerá del otro."
+  },
+  {
+    "id": "ab_1797452713005",
+    "name": "Teletransporte Forzoso",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Espacial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "En respuesta a que una criatura se mueva, esta debe tener éxito en un tiro FÍS +MOD o es teletransportada un paso en cualquier dirección. Detiene automáticametne las cargas y, según las circumstancias, puede acabar sufriendo daño de caída o quedar tropezada."
   }
 ]
