@@ -104,7 +104,6 @@
       "rank": "III",
       "title": "Profesional",
       "draft": true,
-      "passive": "Hechizos de Rango I cuestan -1 acción.",
       "abilities": [
         {
           "name": "Brecha Espacial",
@@ -113,8 +112,8 @@
             "Arcano",
             "Mejora"
           ],
-          "cost": "2 chi",
-          "desc": "Tu siguiente ataque ignora barreras, muros, DEF y contadores de escudo. También impacta a criaturas etéreas o en proceso de teletransporte.",
+          "cost": "2 Chi",
+          "desc": "Tu siguiente ataque ignora barreras y muros además que su daño cuenta como Fuerza. También hará que pueda impactar a criaturas incorpóreas o en proceso de teletransporte.",
           "empower": "Afecta a un ataque adicional esta ronda."
         },
         {
