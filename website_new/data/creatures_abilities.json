@@ -4621,5 +4621,32 @@
     "move": "",
     "attacks": 1,
     "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren LOW daño Eléctrico."
+  },
+  {
+    "id": "ab_1797453171828",
+    "name": "Infusión Eléctrica",
+    "type": "passive",
+    "tier": "I",
+    "tags": [],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Sus ataques Físicos provocan DD daño Eléctrico al impactar y es capaz de sentir la posición de objetos metálicos a distancia media. Aumenta su Umbral al daño Eléctrico y Sónico por un paso.",
+    "effects": {
+      "umbrales": [
+        {
+          "steps": 1,
+          "categories": "Eléctrico, Sónico"
+        }
+      ]
+    }
   }
 ]
