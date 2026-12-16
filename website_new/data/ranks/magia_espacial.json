@@ -85,7 +85,7 @@
           ],
           "cost": "1 Reacción, 1 Chi",
           "range": "Medio",
-          "desc": "En respuesta a que un objetivo se mueva, puedes colocar un portal en su camino para que caiga a través de él. Puede evitar este efecto con un tiro de salvación Físico exitoso, y si fracasa acaba teletransportardo a otra posición a distancia media. Si empleas esta habilidad en una carga, esta habilidad detendrá automáticamente su ataque y provocará daño al objetivo como una caída. "
+          "desc": "En respuesta a que un objetivo se mueva, crea un portal en su camino que lo teletransportará a otra posición a distancia media. Puede evitar este efecto con un tiro de salvación Físico, y si está haciendo una carga fallará automáticamente su ataque y sufrirá daño según contra lo que se choque."
         },
         {
           "name": "Redirigir Ataque",
