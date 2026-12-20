@@ -99,6 +99,22 @@
       }
     },
     {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Aumenta el alcance del ataque a Distancia Media y el daño por un dado. Si impacta a un objetivo volador, deberá tener éxito en un tiro de VOL +7 + 2d6 o cae al suelo.",
+      "name": "Lanzamiento",
+      "tags": [
+        "Mejora",
+        "Marcial",
+        "Coloso"
+      ],
+      "ability_id": "ab_1791813243344",
+      "mod_tpl": {
+        "desc": "Aumenta el alcance del ataque a Distancia Media y el daño por un dado. Si impacta a un objetivo volador, deberá tener éxito en un tiro de VOL +MOD o cae al suelo."
+      }
+    },
+    {
       "attacks": 0,
       "bonus_scaled": false,
       "cost": 2,
