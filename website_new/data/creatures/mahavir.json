@@ -24,7 +24,7 @@
     }
   ],
   "immune": [],
-  "senses": "",
+  "senses": "Leer Pensamientos, Vista a Ciegas",
   "speed": "Paso 1",
   "combat": {
     "acciones": 3,
@@ -97,19 +97,6 @@
       "bonus": "+11 + 3d6"
     },
     {
-      "attacks": 0,
-      "bonus_scaled": false,
-      "cost": 1,
-      "desc": "Su siguiente ataque recibe un modificador +2, aumenta su daño base por un dado y provoca Herido I al impactar.",
-      "name": "Ataque Furtivo",
-      "tags": [
-        "Marcial",
-        "Mejora",
-        "Asesino"
-      ],
-      "ability_id": "ab_1791817547641"
-    },
-    {
       "attacks": 1,
       "bonus_scaled": false,
       "cost": 2,
@@ -134,6 +121,47 @@
         "Marcial"
       ],
       "ability_id": "ab_1793184456123"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Su siguiente ataque recibe un modificador +2 y provoca dos dados adicionales de daño. Además, si este impacta el objetivo debe tener éxito en un tiro VOL +11 + 3d6 o una parte de su cuerpo queda deshabilitada como si sufriese Herido IV en ese punto.",
+      "name": "Asalto Quirúrgico",
+      "tags": [
+        "Asesino",
+        "Mejora"
+      ],
+      "ability_id": "ab_1795450278887",
+      "mod_tpl": {
+        "desc": "Su siguiente ataque recibe un modificador +2 y provoca dos dados adicionales de daño. Además, si este impacta el objetivo debe tener éxito en un tiro VOL +MOD o una parte de su cuerpo queda deshabilitada como si sufriese Herido IV en ese punto."
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "El afectado tira MEN +11 + 3d6 o queda Sorprendido frente a su siguiente ataque, recibiendo así Desventaja en su tiro defensivo y siendo incapaz de emplear Reacciones. Puede además moverse hasta un paso en cualquier dirección sin provocar aperturas.",
+      "name": "Ataque Impredecible",
+      "tags": [
+        "Asesino"
+      ],
+      "ability_id": "ab_1795450747035",
+      "mod_tpl": {
+        "desc": "El afectado tira MEN +MOD o queda Sorprendido frente a su siguiente ataque, recibiendo así Desventaja en su tiro defensivo y siendo incapaz de emplear Reacciones. Puede además moverse hasta un paso en cualquier dirección sin provocar aperturas."
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Un aliado que alcance recibe un impacto temporal y se recupera del efecto Miedo, Confusión o Desconcertado.",
+      "name": "Revigorar",
+      "range": "Medio",
+      "tags": [
+        "Presencia"
+      ],
+      "ability_id": "ab_1793231310975"
     }
   ],
   "reactions": [
@@ -165,6 +193,29 @@
         "Defensiva"
       ],
       "ability_id": "evasion_1778692238910"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Obtiene +10 en un tiro de defensa o salvación contra un efecto que un enemigo específico ya haya usado contra él.",
+      "name": "Lo He Visto Antes",
+      "tags": [
+        "Rastrear"
+      ],
+      "ability_id": "ab_1793184258319"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Se vuelve Invisible hasta que ataque o lance un hechizo.",
+      "name": "Invisibilidad",
+      "tags": [
+        "Ilusorio",
+        "Visual"
+      ],
+      "ability_id": "ab_1793016212873"
     }
   ],
   "lore": "",
