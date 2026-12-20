@@ -1,0 +1,146 @@
+{
+  "id": "lara_pedralba_niv_5",
+  "name": "Lara Pedralba (niv 5)",
+  "type": "Humanoide",
+  "size": "Mediano",
+  "level": 5,
+  "description": "",
+  "hits": 6,
+  "saves": {
+    "FÍS": "+7",
+    "VOL": "+7+2d6",
+    "MEN": "+7+2d6"
+  },
+  "umbrales": [
+    {
+      "value": 8,
+      "categories": "General",
+      "tier_tpl": "T"
+    },
+    {
+      "value": 12,
+      "categories": "Magia",
+      "tier_tpl": "T+1"
+    },
+    {
+      "value": 12,
+      "categories": "Físico",
+      "tier_tpl": "T+1"
+    }
+  ],
+  "immune": [],
+  "senses": "",
+  "speed": "Paso 1",
+  "combat": {
+    "acciones": 3,
+    "reacciones": 2
+  },
+  "traits": [],
+  "actions": [
+    {
+      "area": "Radio Corto",
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Fuego",
+      "damage_tier": "MID",
+      "desc": "Quema los objetos inflamables en el área afectada.",
+      "name": "Bola de Fuego",
+      "range": "Medio",
+      "tags": [
+        "Fuego",
+        "Ataque",
+        "Area"
+      ],
+      "ability_id": "ab_1793280610420",
+      "damage": "2d6 + 5 Fuego",
+      "bonus": "+7 + 2d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Elimina un efecto de estado que tenga un objetivo, o provoca una maldición menor a un objetivo de la cual se defenderá con un tiro de VOL +7 + 2d6. Si fracasa, podrás provocarle Desventaja en todos sus tiros relacionados con una estadística durante el resto del combate o un efecto equivalente, y puede repetir el tiro cada ronda para recuperarse. Si tiene éxito en el tiro, no podrá volver a ser afectado por esta habilidad en el resto del combate. Puede provocar otras maldiciones a discreción del DJ.",
+      "name": "Manifestación Divina",
+      "range": "Medio",
+      "tags": [
+        "Divina"
+      ],
+      "ability_id": "ab_1794222001221",
+      "mod_tpl": {
+        "desc": "Elimina un efecto de estado que tenga un objetivo, o provoca una maldición menor a un objetivo de la cual se defenderá con un tiro de VOL +MOD. Si fracasa, podrás provocarle Desventaja en todos sus tiros relacionados con una estadística durante el resto del combate o un efecto equivalente, y puede repetir el tiro cada ronda para recuperarse. Si tiene éxito en el tiro, no podrá volver a ser afectado por esta habilidad en el resto del combate. Puede provocar otras maldiciones a discreción del DJ."
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "El afectado tomará un acción específica que le ordene siempre y cuando esta resulte lógica para él.",
+      "name": "Sugestión",
+      "save": "MEN +7 + 2d6",
+      "tags": [
+        "Mental"
+      ],
+      "ability_id": "ab_1793016178131",
+      "mod_tpl": {
+        "save": "MEN +MOD"
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "El afectado percibe ilusiones que le hacen sentirse Confundido, Enredado o sufre 1d6 + 4 daño Fuerza. Puede gastar una Acción en repetir este tiro para intentar liberarse, y al inicio de su turno puedes hacer que sufra de nuevo los mismos efectos. Si el objetivo se libera exitosamente, no puede volver a afectarlo con este hechizo.",
+      "name": "Asalto Fantasmal",
+      "save": "MEN +7 + 2d6",
+      "tags": [
+        "Ilusorio",
+        "Mental"
+      ],
+      "ability_id": "ab_1793024131874",
+      "mod_tpl": {
+        "save": "MEN +MOD"
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parada / Esquiva",
+      "desc": "",
+      "mod_tpl": {
+        "bonus": "+MOD"
+      },
+      "bonus": "+7 + 2d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Redirige un ataque fallido hacia cualquier objetivo a distancia media. Puede emplear esta habilidad en ataques propios o ajenos, y el atacante deberá volver a tirar para atacar.",
+      "name": "Redirigir Ataque",
+      "range": "Medio",
+      "tags": [
+        "Espacial"
+      ],
+      "ability_id": "ab_1797452596157"
+    },
+    {
+      "ability_id": "salto-espacial_1778751219905",
+      "cost": 1,
+      "desc": "Añade +10 a su tiro de Esquiva y se teletransporta un paso al moverse.",
+      "name": "Salto Espacial",
+      "tags": [
+        "Espacial",
+        "Arcano"
+      ]
+    }
+  ],
+  "lore": "",
+  "tags": [],
+  "published": false,
+  "save_scale": {
+    "MEN": "bonus",
+    "VOL": "bonus",
+    "FÍS": "low"
+  }
+}
