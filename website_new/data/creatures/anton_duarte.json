@@ -77,6 +77,19 @@
       "attacks": 1,
       "bonus_scaled": false,
       "cost": 1,
+      "desc": "Su siguiente ataque afectará a cada objetivo en un radio corto y aumenta su daño por un dado adicional. Además, puede moverse antes o después de atacar sin provocar aperturas.",
+      "name": "Ataque Torbellino",
+      "tags": [
+        "Duelo",
+        "Marcial",
+        "Mejora"
+      ],
+      "ability_id": "ab_1793232469761"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
       "desc": "Hasta tres aliados que alcance reciben Ventaja en su siguiente tiro de ataque o defensa.",
       "name": "Voz del Comandante",
       "range": "Medio",
@@ -89,14 +102,13 @@
       "attacks": 1,
       "bonus_scaled": false,
       "cost": 1,
-      "desc": "Su siguiente ataque afectará a cada objetivo en un radio corto y aumenta su daño por un dado adicional. Además, puede moverse antes o después de atacar sin provocar aperturas.",
-      "name": "Ataque Torbellino",
+      "desc": "Un aliado que alcance recibe un impacto temporal y se recupera del efecto Miedo, Confusión o Desconcertado.",
+      "name": "Revigorar",
+      "range": "Medio",
       "tags": [
-        "Duelo",
-        "Marcial",
-        "Mejora"
+        "Presencia"
       ],
-      "ability_id": "ab_1793232469761"
+      "ability_id": "ab_1793231310975"
     }
   ],
   "reactions": [
