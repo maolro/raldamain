@@ -4720,5 +4720,26 @@
     "move": "",
     "attacks": 1,
     "desc": "Los afectados quedan Desconcertados una ronda."
+  },
+  {
+    "id": "ab_1797810457930",
+    "name": "Bomba de Metralla",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Bomba"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medio",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea terreno difícil en la zona afectada."
   }
 ]
