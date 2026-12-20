@@ -4678,5 +4678,26 @@
     "move": "",
     "attacks": 1,
     "desc": "Tira MOD+1 para contrarrestar un hechizo lanzado en una posición que pueda alcanzar."
+  },
+  {
+    "id": "ab_1797809924343",
+    "name": "Bomba PEM",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Bomba"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medio",
+    "area": "Corto",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Eléctrico",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Ddeshabilita todos los objetos electrónicos durante una ronda. Los personajes con armadura metálica o que empleen Magia de Metal tienen Desventaja en el tiro."
   }
 ]
