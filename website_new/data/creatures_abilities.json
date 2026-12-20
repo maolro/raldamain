@@ -4657,5 +4657,26 @@
         }
       ]
     }
+  },
+  {
+    "id": "ab_1797809741472",
+    "name": "Contrahechizo",
+    "type": "reaction",
+    "tier": "I",
+    "tags": [
+      "Protectora"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medio",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Tira MOD+1 para contrarrestar un hechizo lanzado en una posición que pueda alcanzar."
   }
 ]
