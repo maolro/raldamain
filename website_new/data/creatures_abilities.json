@@ -4699,5 +4699,26 @@
     "move": "",
     "attacks": 1,
     "desc": "Ddeshabilita todos los objetos electrónicos durante una ronda. Los personajes con armadura metálica o que empleen Magia de Metal tienen Desventaja en el tiro."
+  },
+  {
+    "id": "ab_1797810425232",
+    "name": "Granada Destellante",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Bomba"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medio",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "VOL +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados quedan Desconcertados una ronda."
   }
 ]
