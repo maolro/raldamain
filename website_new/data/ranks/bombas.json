@@ -17,7 +17,7 @@
     {
       "rank": "I",
       "title": "Rango I",
-      "draft": false,
+      "draft": true,
       "abilities": [
         {
           "name": "Bomba de Metralla",
@@ -56,11 +56,10 @@
             "Área",
             "Visual"
           ],
-          "cost": "1 Acción, 1 chi",
+          "cost": "1 Acción, 1 Chi",
           "range": "Medio",
           "area": "Esfera pequeña",
           "duration": "Instantáneo",
-          "crit": "Confundido-2 durante dos rondas y Aturdido-2 una ronda adicional.",
           "desc": "Lanzas una granada que emite un destello cegador, forzando a todas las criaturas en el área afectada a tener éxito en un tiro de salvación de Voluntad o quedan con Confundido-1 durante una ronda. ",
           "empower": "Aumenta el área un paso y la duración del Confundido por una ronda adicional."
         }
