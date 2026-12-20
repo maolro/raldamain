@@ -144,6 +144,27 @@
         "bonus": "+MOD"
       },
       "bonus": "+11 + 3d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "En respuesta a fallar un ataque o que dicho ataque sea detenido con una habilidad defensiva, recupera las acciones gastadas como si este nunca se hubiera hecho.",
+      "name": "Finta Engañosa",
+      "tags": [
+        "Asesino"
+      ],
+      "ability_id": "ab_1794054180167"
+    },
+    {
+      "cost": 1,
+      "desc": "Obtiene +10 a un tiro de Esquiva o de salvación Físico, y se mueve hasta un paso sin provocar aperturas.",
+      "name": "Evasión",
+      "tags": [
+        "Reflejos",
+        "Defensiva"
+      ],
+      "ability_id": "evasion_1778692238910"
     }
   ],
   "lore": "",
