@@ -110,7 +110,7 @@
     {
       "rank": "III",
       "title": "Profesional",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Uno con la Naturaleza",
@@ -147,7 +147,7 @@
             "Naturaleza"
           ],
           "desc": "Crea una nube de polen que fuerza a todos los objetivos en ella a tener éxito en un tiro de salvación de Voluntad o sufren un efecto entre Enfermado I, Desconcertado I o Fatigado I durante una ronda, o 3d8 daño Necrótico. Mientras mantengas la concentración, cada objetivo en su área deberá volver a tirar contra este efecto. Esta nube puede ser disipada por un viento fuerte o un ataque de área del tamaño o fuerza suficiente.",
-          "cost": "1 Acción, 2 Chi",
+          "cost": "2 Acciones, 2 Chi",
           "duration": "Concentración",
           "range": "Medio",
           "area": "Radio Medio",
