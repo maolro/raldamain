@@ -111,7 +111,51 @@
       "rank": "III",
       "title": "Profesional",
       "draft": true,
-      "abilities": []
+      "abilities": [
+        {
+          "name": "Uno con la Naturaleza",
+          "tags": [
+            "Naturaleza"
+          ],
+          "desc": "Obtienes Ventaja en todos tus tiros relacionados con Magia de Naturaleza y tus habilidades de esa categoría provocan un dado de daño adicional. Eres también inmune a efectos de terreno en el área afectada ni recibes Desventaja por defenderte de Raíces Devoradoras.",
+          "cost": "2 Acciones, 2 Chi",
+          "duration": "6 Rondas",
+          "toggle": {
+            "label": "Uno con la Naturaleza",
+            "damage": "+1 dado",
+            "damage_tags": [
+              "Naturaleza"
+            ],
+            "adv": [
+              "Naturaleza"
+            ]
+          }
+        },
+        {
+          "name": "Animar Plantas",
+          "tags": [
+            "Naturaleza"
+          ],
+          "desc": "Invoca un Elemental de Plantas de nivel 5 que estará a sus órdenes mientras dure el hechizo. Además, puede transferirle la mitad de los impactos que reciba si este permanece a distancia cercana. Cada vez que obtenga un Rango adicional, aumenta el nivel del Elemental por 3.",
+          "cost": "3 Acciones, 2 Chi",
+          "duration": "Una Hora",
+          "empower": "Invoca un Elemental adicional. No puedes controlar más de 4 Elementales a la vez. "
+        },
+        {
+          "name": "Polen Desorientante",
+          "tags": [
+            "Naturaleza"
+          ],
+          "desc": "Crea una nube de polen que fuerza a todos los objetivos en ella a tener éxito en un tiro de salvación de Voluntad o sufren un efecto entre Enfermado I, Desconcertado I o Fatigado I durante una ronda, o 3d8 daño Necrótico. Mientras mantengas la concentración, cada objetivo en su área deberá volver a tirar contra este efecto. Esta nube puede ser disipada por un viento fuerte o un ataque de área del tamaño o fuerza suficiente.",
+          "cost": "1 Acción, 2 Chi",
+          "duration": "Concentración",
+          "range": "Medio",
+          "area": "Radio Medio",
+          "show_mod": true,
+          "empower": "Mueve la nube un paso en cualquier dirección, afectando de nuevo a los objetivos en ella."
+        }
+      ],
+      "passive": "Todos tus hechizos de Naturaleza sustituyen sus dados de daño por d8."
     },
     {
       "rank": "IV",
