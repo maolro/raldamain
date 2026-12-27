@@ -5,7 +5,7 @@
   "size": "Mediano",
   "level": 5,
   "description": "",
-  "hits": 2,
+  "hits": 6,
   "saves": {
     "FÍS": "+7+1d6",
     "VOL": "+7+2d6",
@@ -27,8 +27,8 @@
   "senses": "Vista a Ciegas",
   "speed": "Paso 1",
   "combat": {
-    "acciones": 2,
-    "reacciones": 1
+    "acciones": 3,
+    "reacciones": 2
   },
   "traits": [],
   "actions": [
