@@ -93,6 +93,22 @@
         "Presencia"
       ],
       "ability_id": "ab_1793231214913"
+    },
+    {
+      "area": "Radio Corto",
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 2,
+      "damage_base_type": "Cortante",
+      "damage_tier": "MID",
+      "desc": "Mantiene este efecto durante el resto de la ronda, pudiendo ataca de nuevo a cada objetivo que entre en su posición por primera vez.\n",
+      "name": "Nube de Cuchillas",
+      "range": "Medio",
+      "tags": [
+        "Metal"
+      ],
+      "ability_id": "ab_1795283624702",
+      "damage": "3d6 + 5 Cortante"
     }
   ],
   "reactions": [
