@@ -57,9 +57,9 @@
             "name": "Bomba"
         },
         "glifo-de-armadura-arcana": {
-            "name": "Glifo de Armadura Arcana II",
+            "ep": 1,
             "eqab": "armadura-del-mago",
-            "ep": 1
+            "name": "Glifo de Armadura Arcana II"
         }
     },
     "head": {

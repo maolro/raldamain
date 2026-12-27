@@ -10,6 +10,22 @@
         "tags": "Físico, Ataque, A Distancia",
         "type": "Accion"
     },
+    "armadura-del-mago": {
+        "description": "",
+        "name": "Armadura del Mago",
+        "tags": "Objeto",
+        "type": "Pasiva",
+        "umbrales": [
+            {
+                "categories": "Físico",
+                "value": 3
+            },
+            {
+                "categories": "Mágico",
+                "value": 3
+            }
+        ]
+    },
     "bateria-de-chi": {
         "chi": 3,
         "description": "Tiene una batería de chi que aumenta su reserva máxima de chi por 3. (ya incluida)",
@@ -307,21 +323,5 @@
         "range": "Adyacente",
         "tags": "Físico, Ataque",
         "type": "Accion"
-    },
-    "armadura-del-mago": {
-        "name": "Armadura del Mago",
-        "type": "Pasiva",
-        "tags": "Objeto",
-        "description": "",
-        "umbrales": [
-            {
-                "value": 3,
-                "categories": "General"
-            },
-            {
-                "value": 3,
-                "categories": "General"
-            }
-        ]
     }
 }
