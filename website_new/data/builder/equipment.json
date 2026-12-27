@@ -48,12 +48,18 @@
     },
     "bag": {
         "bateria-chi": {
+            "ep": 2,
             "eqab": "bateria-de-chi",
             "name": "Batería de Chi"
         },
         "bomba": {
             "eqab": "bomba",
             "name": "Bomba"
+        },
+        "glifo-de-armadura-arcana": {
+            "name": "Glifo de Armadura Arcana II",
+            "eqab": "armadura-del-mago",
+            "ep": 1
         }
     },
     "head": {
@@ -190,6 +196,15 @@
                 "duelo"
             ]
         },
+        "hacha-de-mano": {
+            "eqab": "hacha-de-mano",
+            "name": "Hacha de Mano",
+            "styles": [
+                "coloso",
+                "duelo",
+                "asesino"
+            ]
+        },
         "jabalina": {
             "eqab": "jabalina",
             "name": "Jabalina",
@@ -284,15 +299,6 @@
             "styles": [
                 "coloso",
                 "duelo"
-            ]
-        },
-        "hacha-de-mano": {
-            "name": "Hacha de Mano",
-            "eqab": "hacha-de-mano",
-            "styles": [
-                "coloso",
-                "duelo",
-                "asesino"
             ]
         }
     }
