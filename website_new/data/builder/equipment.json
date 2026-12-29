@@ -60,6 +60,25 @@
             "ep": 1,
             "eqab": "armadura-del-mago",
             "name": "Glifo de Armadura Arcana II"
+        },
+        "grimorio-i": {
+            "name": "Grimorio I",
+            "eqab": "",
+            "spells": {
+                "count": 2,
+                "tier": 1,
+                "mod": 5,
+                "sources": [
+                    "cat:Arcana",
+                    "cat:Ocultismo"
+                ]
+            },
+            "requires": [
+                {
+                    "stat": "itl",
+                    "min": 3
+                }
+            ]
         }
     },
     "head": {
