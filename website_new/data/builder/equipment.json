@@ -95,7 +95,13 @@
                     "cat:Elementalismo",
                     "cat:Ocultismo"
                 ]
-            }
+            },
+            "requires": [
+                {
+                    "stat": "itl",
+                    "min": 4
+                }
+            ]
         }
     },
     "head": {
