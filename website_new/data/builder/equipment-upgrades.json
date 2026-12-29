@@ -277,7 +277,7 @@
             }
         },
         "material-superior-1": {
-            "description": "Aumenta sus dados de daño un paso (1d6 → 1d8 → 1d10 → 2d6 → 2d8 → 2d10 → 3d8 → 3d10 → 3d12). Solo puede romperla un arma de Material Superior I o superior.",
+            "description": "Aumenta sus dados de daño un paso. Solo puede romperla un arma de Material Superior I o superior.",
             "dice_steps": 1,
             "ep": 1,
             "group": "material",
