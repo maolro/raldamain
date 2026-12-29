@@ -80,12 +80,12 @@
                     "min": 3
                 }
             ],
-            "ep": 1
+            "ep": 2
         },
         "grimorio-ii": {
             "name": "Grimorio II",
             "eqab": "",
-            "ep": 2,
+            "ep": 3,
             "spells": {
                 "count": 2,
                 "tier": 2,
