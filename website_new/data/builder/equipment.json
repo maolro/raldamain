@@ -102,6 +102,11 @@
                     "min": 4
                 }
             ]
+        },
+        "pocion-de-sanacion": {
+            "name": "Poción de Sanación",
+            "eqab": "pocion-de-sanacion",
+            "ep": 1
         }
     },
     "head": {

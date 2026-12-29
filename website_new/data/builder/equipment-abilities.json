@@ -323,5 +323,12 @@
         "range": "Adyacente",
         "tags": "Físico, Ataque",
         "type": "Accion"
+    },
+    "pocion-de-sanacion": {
+        "name": "Poción de Sanación",
+        "type": "Accion",
+        "tags": "Objeto",
+        "description": "Recuperas un Impacto y te curas de un efecto de estado. Esto consumirá el objeto.",
+        "cost": "1 Acción"
     }
 }
