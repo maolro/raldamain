@@ -79,7 +79,23 @@
                     "stat": "itl",
                     "min": 3
                 }
-            ]
+            ],
+            "ep": 1
+        },
+        "grimorio-ii": {
+            "name": "Grimorio II",
+            "eqab": "",
+            "ep": 2,
+            "spells": {
+                "count": 2,
+                "tier": 2,
+                "mod": 7,
+                "sources": [
+                    "cat:Arcana",
+                    "cat:Elementalismo",
+                    "cat:Ocultismo"
+                ]
+            }
         }
     },
     "head": {
