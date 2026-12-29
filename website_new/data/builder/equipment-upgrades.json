@@ -291,7 +291,7 @@
             "name": "Material Superior II"
         },
         "material-superior-3": {
-            "description": "Aumenta sus dados de daño tres pasos (1d6 → 1d8 → 1d10 → 2d6 → 2d8 → 2d10 → 3d8 → 3d10 → 3d12). Solo puede romperla un arma de Material Superior III o superior.",
+            "description": "Aumenta sus dados de daño tres pasos. Solo puede romperla un arma de Material Superior III o superior.",
             "dice_steps": 3,
             "ep": 3,
             "group": "material",
