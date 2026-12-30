@@ -117,7 +117,7 @@
     {
       "rank": "III",
       "title": "Rango III",
-      "draft": true,
+      "draft": false,
       "passive": "Todos tus hechizos de Tormenta sustituyen sus dados de daño por d8.",
       "abilities": [
         {
@@ -140,9 +140,8 @@
             "Reacción",
             "Eléctrico"
           ],
-          "cost": "1 Reacción, 1 Chi",
-          "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande.",
-          "empower": "Al reaparecer, realizas un ataque de Toque Chispeante gratuito contra un objetivo adyacente."
+          "cost": "1 Reacción, 2 Chi",
+          "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande."
         },
         {
           "name": "Desatar la Tormenta",
