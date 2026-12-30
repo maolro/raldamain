@@ -171,33 +171,6 @@
           ],
           "cost": "1 Chi",
           "desc": "Canaliza una descarga eléctrica a través de tu propio cuerpo para reiniciarte, recuperando un impacto y eliminando un efecto de estado negativo. Esta habilidad solo puede emplearse si te encuentras en una zona de tormenta o al recibir un ataque de daño Eléctrico, cuyo daño se anula de inmediato."
-        },
-        {
-          "name": "Esferas del Relámpago",
-          "tags": [
-            "Tormenta",
-            "Defensivo",
-            "Duradera"
-          ],
-          "cost": "2 acciones, 2 chi",
-          "duration": "Concentración",
-          "desc": "Rodeas tu cuerpo de esferas de energía eléctrica que absorben los golpes y fulminan a tus atacantes. Obtienes contadores de escudo iguales a tu Rango. Cada vez que gastes un contador de escudo por un ataque cuerpo a cuerpo, puedes infligir 1d8 daño Eléctrico al atacante (máximo 6d8). Si el atacante lleva objetos metálicos, recibe 2d8 en su lugar.",
-          "empower": "Recuperas la mitad de tus contadores de escudo (redondeando hacia abajo)."
-        },
-        {
-          "name": "Torbellino Eléctrico",
-          "tags": [
-            "Tormenta",
-            "Ataque",
-            "Área",
-            "Duradera"
-          ],
-          "cost": "2 acciones, 2 chi",
-          "area": "Cilindro pequeño",
-          "duration": "Concentración",
-          "crit": "Los afectados quedan con Aturdido-2 durante una ronda.",
-          "desc": "Crea un torbellino de electricidad y viento que inflige 3d8 + CAR daño Eléctrico a todos los que alcance y los ralentiza una ronda. El torbellino puede moverse como acción. Las criaturas con armadura metálica tienen Desventaja para resistir sus efectos.",
-          "empower": "Crea un torbellino adicional o aumenta el daño del existente en 1d8 y su alcance un paso durante una ronda."
         }
       ]
     },
