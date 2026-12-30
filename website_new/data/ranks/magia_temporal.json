@@ -125,7 +125,7 @@
             "Reacción",
             "Arcana"
           ],
-          "cost": "1 Reacción, 2 Chi",
+          "cost": "2 Chi",
           "duration": "Instantánea",
           "desc": "Obtienes +10 en un tiro de ataque, defensa o habilidad contra un objetivo que puedas ver. Esta habilidad no funciona contra Aflicciones, Maldiciones, Agarres y efectos Mentales."
         },
