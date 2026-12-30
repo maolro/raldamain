@@ -112,16 +112,15 @@
             "Pasiva"
           ],
           "range": "Medio",
-          "desc": "Obtienes vista ciega a alcance medio. Puedes esquivar ataques rápidos y balas sin penalizador. Obtienes Resistencia a Ilusiones y efectos Visuales."
+          "desc": "Obtienes vista ciega a alcance medio"
         },
         {
           "name": "Punto Ciego",
           "tags": [
             "Innata",
-            "Reacción"
+            "Pasiva"
           ],
-          "cost": "2 chi",
-          "desc": "Puedes usar Esquiva para defenderte de tiros de salvación que te apunten directamente (por ejemplo, hechizos mentales dirigidos). [AVISO AUTOR: No queda claro si reemplaza el tiro de salvación o si es un tiro adicional.]"
+          "desc": "Puedes tirar Esquiva en lugar del tiro de salvación que emplearías normalmente contra efectos que te tienen como objetivo directo, como serían maldiciones o efectos mentales."
         }
       ]
     },
