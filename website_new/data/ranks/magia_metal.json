@@ -262,7 +262,7 @@
     {
       "rank": "VI",
       "title": "Rango VI",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Forma Elemental",

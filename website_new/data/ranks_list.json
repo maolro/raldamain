@@ -294,7 +294,7 @@
     "image": "magia_metal.jpg",
     "description": "Controlas el metal con precisión mortal, arrancando armas de las manos de tus enemigos, desatando tormentas de fragmentos cortantes y clavando espinas metálicas en puntos vitales. Tu magia es quirúrgica y letal: no destruye el terreno como la tierra, sino a los que se atreven a ponerse en tu camino.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "bombas",
