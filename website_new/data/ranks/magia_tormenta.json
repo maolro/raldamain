@@ -128,11 +128,10 @@
             "Duradera",
             "Mejora"
           ],
-          "cost": "2 Acciones, 2 chi",
+          "cost": "2 Acciones, 2 Chi",
           "area": "Radio grande",
           "duration": "Concentración",
-          "desc": "Cargas el aire a tu alrededor de electricidad estática, desatando una tormenta contenida. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Tormenta y recibes un dado de daño adicional en tus ataques. Puedes lanzar hechizos de Tormenta contra cualquier punto dentro del área afectada, haciendo así que los rayos caigan directamente del cielo y no pueden ser bloqueados por barreras o muros.",
-          "empower": "Reduce el coste en acciones del siguiente hechizo de Tormenta en 1 (mínimo 1)."
+          "desc": "Cargas el aire a tu alrededor de electricidad estática, desatando una tormenta contenida. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Tormenta y recibes un dado de daño adicional en tus ataques. Puedes lanzar hechizos de Tormenta contra cualquier punto dentro del área afectada, haciendo así que los rayos caigan directamente del cielo y no pueden ser bloqueados por barreras o muros."
         },
         {
           "name": "Velocidad del Rayo",
