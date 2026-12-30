@@ -220,13 +220,13 @@
           "desc": "Antes de atacar, vuela dos pasos y ataca a todos en una columna media, aumentando su daño base por tres dados. Este ataque destruirá todas las estructuras en su camino."
         },
         {
-          "name": "Partir Montañas",
+          "name": "Impacto Mortal",
           "tags": [
             "Pesado",
             "Mejora"
           ],
           "cost": "3 Chi",
-          "desc": "Aumenta el área afectadada a un cono grande y el daño base por tres dados. Este ataque destruirá todos los Muros a su paso, impidiendo que estos puedan detenerlo, además de destruir todas las estructuras. "
+          "desc": "Tu siguiente ataque aumenta su daño base por tres dados y elimina todos muros y contadores de escudo que tenga el objetivo. En el caso que no tenga dichos contadores, tratará su umbral como si fuera -10 (mínimo 2). "
         },
         {
           "name": "Proyección de Chi",
