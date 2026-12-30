@@ -9306,9 +9306,9 @@
    }
   ],
   "dev": {
-   "tax": 4,
+   "man": 2,
    "prod": 3,
-   "man": 2
+   "tax": 4
   },
   "estates": "Antigua aristocracia colona, familias criminales, armadores",
   "fort": 3,
@@ -9317,7 +9317,7 @@
    "title": "Conde de Costanova"
   },
   "language": "Ustilés",
-  "name": "Costanova",
+  "name": "El Pico",
   "notes": "Isla del Mar Interior, lejos al este: un puesto naval aislado de la marina de Elyon.",
   "owner": "pais1",
   "population": 435000,

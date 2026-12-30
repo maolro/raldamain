@@ -58,6 +58,18 @@
     ]
   },
   {
+    "id": "caballero-arcano-niv-8",
+    "name": "Caballero Arcano (niv 8)",
+    "level": 8,
+    "race": "",
+    "ranks": [
+      "magia_evocacion",
+      "mente_desencadenada",
+      "estilo_duelista",
+      "magia_temporal"
+    ]
+  },
+  {
     "id": "caballero-infernal-niv-8",
     "name": "Caballero Infernal (niv 8)",
     "level": 8,
@@ -128,8 +140,19 @@
     ]
   },
   {
+    "id": "elementalista-de-hielo",
+    "name": "Elementalista de Hielo",
+    "level": 2,
+    "race": "",
+    "ranks": [
+      "magia_agua",
+      "mente_desencadenada",
+      "magia_hielo"
+    ]
+  },
+  {
     "id": "elementalista-niv-2",
-    "name": "Elementalista (niv 2)",
+    "name": "Elementalista de Fuego (niv 2)",
     "level": 2,
     "race": "",
     "ranks": [
@@ -263,6 +286,28 @@
       "estilo_coloso",
       "ira",
       "fortitud"
+    ]
+  },
+  {
+    "id": "medium-espiritual-niv-2",
+    "name": "Médium Espiritual (Niv 2)",
+    "level": 2,
+    "race": "Humano",
+    "ranks": [
+      "magia_de_almas",
+      "magia_divina",
+      "magia_protectora"
+    ]
+  },
+  {
+    "id": "monje-niv-2",
+    "name": "Monje (niv 2)",
+    "level": 2,
+    "race": "",
+    "ranks": [
+      "estilo_duelista",
+      "guerrero_divino",
+      "ascendencia_celestial"
     ]
   },
   {

@@ -144,7 +144,7 @@
       "rank": 1,
       "freeranks": 0,
       "max": 6,
-      "attributes": "magia_evocacion--1--rayo-arcano,magia_evocacion--1--transformacion-elemental,magia_evocacion--1--descarga-de-energia,magia_evocacion--2--muro-de-energia,magia_evocacion--2--infundir-arma,magia_evocacion--2--metamagia,magia_evocacion--3--meteoros-de-chi,magia_evocacion--3--combinar-hechizos,magia_evocacion--4--rayo-desintegrador,magia_evocacion--4--irradiacion-de-chi,magia_evocacion--5--canon-de-chi,magia_evocacion--5--maestro-elemental,magia_evocacion--6--aniquilacion-magica",
+      "attributes": "magia_evocacion--1--rayo-arcano,magia_evocacion--1--transformacion-elemental,magia_evocacion--1--descarga-de-energia,magia_evocacion--2--muro-de-energia,magia_evocacion--2--infundir-arma,magia_evocacion--2--metamagia,magia_evocacion--3--amplificacion-arcana,magia_evocacion--3--combinar-hechizos,magia_evocacion--3--chi-interior,magia_evocacion--4--rayo-desintegrador,magia_evocacion--4--irradiacion-de-chi,magia_evocacion--5--canon-de-chi,magia_evocacion--5--maestro-elemental,magia_evocacion--6--aniquilacion-magica",
       "parry_tag": "Evocación",
       "parry_name": "Parada mágica",
       "parry_against": "Fuego, Frío, Radiante, Madera, Tierra o Agua"
@@ -167,7 +167,7 @@
       "rank": 1,
       "freeranks": 0,
       "max": 6,
-      "attributes": "magia_protectora--1--armadura-del-mago,magia_protectora--1--contrahechizo,magia_protectora--1--disrupcion-magica,magia_protectora--2--eliminar-magia,magia_protectora--2--circulo-de-sellado,magia_protectora--2--sello-protector,magia_protectora--3--retener-persona,magia_protectora--3--glifo-magico,magia_protectora--3--absorber-chi,magia_protectora--4--campo-antimagico,magia_protectora--4--exilio,magia_protectora--4--esfera-de-fuerza,magia_protectora--5--disyuncion,magia_protectora--5--ligacion-planar,magia_protectora--5--invertir-chi,magia_protectora--6--sello-extraplanario",
+      "attributes": "magia_protectora--1--armadura-del-mago,magia_protectora--1--contrahechizo,magia_protectora--1--disrupcion-magica,magia_protectora--2--eliminar-magia,magia_protectora--2--glifo-de-proteccion,magia_protectora--2--barrera-de-fuerza,magia_protectora--3--retener-persona,magia_protectora--3--absorber-chi,magia_protectora--3--esfera-de-fuerza,magia_protectora--4--campo-antimagico,magia_protectora--4--exilio,magia_protectora--4--esfera-de-fuerza,magia_protectora--5--disyuncion,magia_protectora--5--ligacion-planar,magia_protectora--5--invertir-chi,magia_protectora--6--sello-extraplanario",
       "parry_tag": "Protectora",
       "parry_name": "Parada mágica",
       "parry_against": "habilidades Arcanas"
@@ -199,14 +199,56 @@
       "domains": [],
       "damage_type": ""
     },
-    "picks": {}
+    "picks": {
+      "eq:bag0:item": [
+        "magia_espacial--1--salto-espacial",
+        "magia_temporal--1--premonicion"
+      ]
+    }
   },
   "equipment": {
-    "armor": {},
+    "armor": {
+      "eqab": "",
+      "name": "Ligera",
+      "penalty": 0,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 2
+        }
+      ]
+    },
     "mainHand": {},
     "secondHand": {},
     "head": {},
-    "bag": []
+    "bag": [
+      {
+        "name": "Grimorio I",
+        "eqab": "",
+        "spells": {
+          "count": 2,
+          "tier": 1,
+          "mod": 5,
+          "sources": [
+            "cat:Arcana",
+            "cat:Elementalismo",
+            "cat:Ocultismo"
+          ]
+        },
+        "requires": [
+          {
+            "stat": "itl",
+            "min": 3
+          }
+        ],
+        "ep": 2
+      },
+      {
+        "ep": 2,
+        "eqab": "bateria-de-chi",
+        "name": "Batería de Chi"
+      }
+    ]
   },
   "archetypes": []
 }

@@ -1,0 +1,47 @@
+{
+  "_doc": "What the English pipeline translates (translation/translate.py). Paths are relative to website_new/. Every file matched by 'include' is copied to data_en/ with the same path; only the values of the 'text' keys are translated, everything else is copied unchanged. A per-file rule in 'files' replaces the default lists for the files its glob matches.",
+
+  "source": "data",
+  "output": "data_en",
+  "include": [
+    "data/*.json",
+    "data/ranks/*.json",
+    "data/creatures/*.json",
+    "data/equipment/*.json",
+    "data/statblocks/*.json",
+    "data/builder/*.json",
+    "data/names/*.json"
+  ],
+  "exclude": [
+    "data/creature_scaling.json",
+    "data/world/**"
+  ],
+
+  "_text_doc": "Keys whose string values are translated (also inside lists and nested objects). Values that look like ids (lower-case words joined by _ or -, such as magia_fuego or action) are never translated.",
+  "text": [
+    "name", "title", "description", "desc", "fundamentals", "lore", "text", "notes", "note",
+    "empower", "passive", "crit", "label", "penalties", "properties", "requirements", "condition",
+    "senses", "speed", "range", "area", "duration", "cost", "uses", "damage",
+    "immune", "immunities", "resistances", "vulnerabilities", "size", "subtype", "parry_name", "parry_against", "against",
+    "rules_refs", "_doc"
+  ],
+
+  "_kept_doc": "Not translated on purpose: the website's code compares these Spanish values (filters, CSS classes, rules logic). The English site shows them through data_en/_glossary.json instead. Move a key to 'text' once the code that reads it handles English.",
+  "kept_for_code": ["tags", "type", "category", "categories", "rarity", "damage_type", "damage_base_type", "damageType", "saves", "stats", "race"],
+
+  "files": {
+    "data/names/*.json": {
+      "_doc": "Name lists: the names themselves are proper nouns; only the descriptions and meanings are translated.",
+      "text": ["description", "meaning"]
+    },
+    "data/world_index.json": {
+      "text": ["title", "description", "name"]
+    }
+  },
+
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "batch_chars": 6000,
+  "batch_items": 40,
+  "parallel": 4
+}

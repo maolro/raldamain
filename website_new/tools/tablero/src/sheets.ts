@@ -27,7 +27,7 @@ window.addEventListener('message', e => {
 });
 
 /** An iframe in `host` showing a sheet: fetched (with this browser's key) once its page is ready */
-function sheetFrame(host: HTMLElement, sid: string, on: (m: FrameMsg) => void, fail: (msg: string) => void, cls = '', name = ''): HTMLIFrameElement {
+function sheetFrame(host: HTMLElement, sid: string, on: (m: FrameMsg) => void, fail: (msg: string) => void, cls = '', name = '', key = ''): HTMLIFrameElement {
   const f = document.createElement('iframe');
   f.title = 'Ficha';
   f.className = cls;
@@ -37,7 +37,7 @@ function sheetFrame(host: HTMLElement, sid: string, on: (m: FrameMsg) => void, f
   frames.set(win, m => {
     if (m.type === 'ready') {
       api.sheet(sid)
-        .then(s => win.postMessage({ type: 'sheet', kind: s.kind, data: s.data, name }, location.origin))
+        .then(s => win.postMessage({ type: 'sheet', kind: s.kind, data: s.data, name, key }, location.origin))
         .catch(err => fail((err as Error).message));
     } else on(m);
   });
@@ -247,7 +247,7 @@ export class SheetWindows {
       win.frame = sheetFrame(el.querySelector('.sheet-win-body') as HTMLElement, win.sid, m => {
         if (m.type === 'roll') this.ev.roll(win.item, String(m.roll), String(m.label || 'Tirada'), String(m.kind || 'Habilidad'), Array.isArray(m.stats) ? m.stats.map(String) : []);
         else if (m.type === 'stats') { this.sheets.seen(win.sid, m); this.ev.stats(win.item.id, win.sid, m); }
-      }, msg => this.ev.toast('No se pudo abrir la ficha: ' + msg, true), '', win.item.name || '');
+      }, msg => this.ev.toast('No se pudo abrir la ficha: ' + msg, true), '', win.item.name || '', win.item.id);   // (its ticked toggles are kept per token)
       win.shown = win.item.name || '';
     };
     this.wins.set(item.id, win);

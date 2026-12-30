@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 Equipment Editor — Web-based GUI for the Creador's equipment.
-Edits data/builder/equipment.json (items per slot) and
-data/builder/equipment-abilities.json (the abilities items grant).
+Edits data/builder/equipment.json (items per slot),
+data/builder/equipment-abilities.json (the abilities items grant) and
+data/builder/equipment-upgrades.json (the mejoras armor and weapons can take).
 Usage:  python tools/equipment_editor.py      → http://localhost:5176
 Needs:  pip install flask
 """
@@ -27,6 +28,7 @@ app = Flask(__name__)
 BASE = Path(__file__).parent.parent
 EQUIPMENT = BASE / "data" / "builder" / "equipment.json"
 ABILITIES = BASE / "data" / "builder" / "equipment-abilities.json"
+UPGRADES = BASE / "data" / "builder" / "equipment-upgrades.json"
 
 
 def _read(p):
@@ -35,7 +37,7 @@ def _read(p):
 
 @app.route("/api/data")
 def api_data():
-    return jsonify({"equipment": _read(EQUIPMENT), "abilities": _read(ABILITIES)})
+    return jsonify({"equipment": _read(EQUIPMENT), "abilities": _read(ABILITIES), "upgrades": _read(UPGRADES)})
 
 
 @app.route("/api/data", methods=["POST"])
@@ -43,9 +45,13 @@ def api_save():
     data = request.get_json(force=True)
     EQUIPMENT.write_text(json.dumps(data["equipment"], ensure_ascii=False, indent=4), encoding="utf-8")
     ABILITIES.write_text(json.dumps(data["abilities"], ensure_ascii=False, indent=4), encoding="utf-8")
-    raldamain_db.record([EQUIPMENT, ABILITIES])
+    files = [EQUIPMENT, ABILITIES]
+    if isinstance(data.get("upgrades"), dict):   # (a page loaded before the mejoras existed doesn't send them)
+        UPGRADES.write_text(json.dumps(data["upgrades"], ensure_ascii=False, indent=4), encoding="utf-8")
+        files.append(UPGRADES)
+    raldamain_db.record(files)
     what = data.get("label") or "equipamiento"
-    git = git_push([str(EQUIPMENT), str(ABILITIES)], f"Update equipment: {what}")
+    git = git_push([str(f) for f in files], f"Update equipment: {what}")
     return jsonify({"ok": True, "git": git})
 
 
@@ -190,7 +196,11 @@ textarea.inp{resize:vertical;min-height:52px;line-height:1.5}
 // ── State ────────────────────────────────────────────────────────────────────
 // eq: { armor: {key: item}, weapons: {…}, head: {…}, bag: {…} }   (equipment.json)
 // ab: { abilityId: ability }                                       (equipment-abilities.json)
-const S = { eq: null, ab: null, saved: '', sel: null };
+// up: { weapons: {id: mejora}, armor: {id: mejora} }               (equipment-upgrades.json)
+// sel: { slot, key } an item · { up: 'weapons' | 'armor', key } a mejora
+const S = { eq: null, ab: null, up: null, saved: '', sel: null };
+const UP_CATS = [['weapons', 'Mejoras de armas', 'arma'], ['armor', 'Mejoras de armaduras', 'armadura']];
+const MAGIC_SOURCES = ['cat:Arcana', 'cat:Elementalismo', 'cat:Ocultismo', 'cat:Religión'];
 
 const SLOTS = [
   ['armor',   'Armaduras'],
@@ -222,7 +232,8 @@ function slug(s) {
   return String(s).toLowerCase().trim().normalize('NFD').replace(/[̀-ͯ]/g,'')
     .replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 }
-function dirty() { return S.eq && JSON.stringify({ eq: S.eq, ab: S.ab }) !== S.saved; }
+function snapshot() { return JSON.stringify({ eq: S.eq, ab: S.ab, up: S.up }); }
+function dirty() { return S.eq && snapshot() !== S.saved; }
 function toast(msg, type='ok') {
   const el = document.createElement('div'); el.className = 'toast ' + type; el.textContent = msg;
   document.getElementById('toasts').appendChild(el); setTimeout(() => el.remove(), 3500);
@@ -232,7 +243,8 @@ async function api(method, path, body) {
   if (!r.ok) throw new Error(await r.text());
   return r.json();
 }
-function item() { return S.sel ? S.eq[S.sel.slot][S.sel.key] : null; }
+function item() { return S.sel && !S.sel.up ? S.eq[S.sel.slot][S.sel.key] : null; }
+function upg() { return S.sel && S.sel.up ? S.up[S.sel.up][S.sel.key] : null; }
 function itemAbilityIds(it) { return String(it.eqab || '').split(',').map(x => x.trim()).filter(Boolean); }
 function setItemAbilityIds(it, ids) { it.eqab = ids.join(','); }
 // How many items link to an ability
@@ -245,10 +257,11 @@ function usage(id) {
 // ── Load / save ──────────────────────────────────────────────────────────────
 async function init() {
   const d = await api('GET', '/api/data');
-  S.eq = d.equipment; S.ab = d.abilities;
+  S.eq = d.equipment; S.ab = d.abilities; S.up = d.upgrades || {};
   for (const [slot] of SLOTS) S.eq[slot] = S.eq[slot] || {};
+  for (const [cat] of UP_CATS) S.up[cat] = S.up[cat] || {};
   // bag is an object of items like the other slots
-  S.saved = JSON.stringify({ eq: S.eq, ab: S.ab });
+  S.saved = snapshot();
   document.getElementById('dmg-dl').innerHTML = DMG_TYPES.map(t => `<option value="${t}">`).join('');
   document.getElementById('cat-dl').innerHTML = UMB_CATS.map(t => `<option value="${t}">`).join('');
   renderSidebar(); renderToolbar(); loadGit();
@@ -270,9 +283,9 @@ async function loadGit() {
 setInterval(loadGit, 4000);
 async function save() {
   try {
-    const it = item();
-    const res = await api('POST', '/api/data', { equipment: S.eq, abilities: S.ab, label: it ? it.name : '' });
-    S.saved = JSON.stringify({ eq: S.eq, ab: S.ab });
+    const it = item() || upg();
+    const res = await api('POST', '/api/data', { equipment: S.eq, abilities: S.ab, upgrades: S.up, label: it ? it.name : '' });
+    S.saved = snapshot();
     const git = res.git || '';
     if (git === 'queued') { toast('Guardado ✓ · subiendo a GitHub…'); loadGit(); }
     else if (git === 'ok') toast('Guardado y publicado en GitHub ✓');
@@ -295,17 +308,26 @@ function renderSidebar() {
     return `<div class="sb-cat">${label}<button class="btn sm" onclick="newItem('${slot}')">＋</button></div>` +
       keys.map(k => `<div class="ri ${S.sel && S.sel.slot === slot && S.sel.key === k ? 'on' : ''}" onclick="select('${slot}','${k}')">
         <div><div class="ri-name">${esc(S.eq[slot][k].name)}</div><div class="ri-id">${k}</div></div></div>`).join('');
+  }).join('') + UP_CATS.map(([cat, label]) => {
+    const keys = Object.keys(S.up[cat])
+      .filter(k => !q || k.includes(q) || (S.up[cat][k].name || '').toLowerCase().includes(q))
+      .sort((a, b) => (S.up[cat][a].name || a).localeCompare(S.up[cat][b].name || b));
+    return `<div class="sb-cat">✦ ${label}<button class="btn sm" onclick="newUpgrade('${cat}')">＋</button></div>` +
+      keys.map(k => `<div class="ri ${S.sel && S.sel.up === cat && S.sel.key === k ? 'on' : ''}" onclick="selectUp('${cat}','${k}')">
+        <div><div class="ri-name">${esc(S.up[cat][k].name || k)} <span class="ri-id">+${esc(S.up[cat][k].ep || 0)} PE</span></div><div class="ri-id">${k}</div></div></div>`).join('');
   }).join('');
 }
 function renderToolbar() {
-  const it = item();
+  const it = item() || upg();
   document.getElementById('tb-title').innerHTML = (dirty() ? '<span class="dot">●</span>' : '') + (it ? esc(it.name) : 'Selecciona un objeto');
   document.getElementById('save-btn').classList.toggle('pri', dirty());
 }
 function select(slot, key) { S.sel = { slot, key }; renderSidebar(); renderToolbar(); renderItem(); }
+function selectUp(cat, key) { S.sel = { up: cat, key }; renderSidebar(); renderToolbar(); renderUpgrade(); }
 
 // ── Item editor ──────────────────────────────────────────────────────────────
 function renderItem() {
+  if (S.sel && S.sel.up) return renderUpgrade();
   const it = item(); const el = document.getElementById('body');
   if (!it) { el.innerHTML = ''; return; }
   const { slot, key } = S.sel;
@@ -364,6 +386,7 @@ function renderItem() {
           </div>
           <div class="hint">Cada ataque hecho con el arma gasta un disparo. 1 disparo = recargar tras cada disparo.</div>
         </div>` : ''}` : ''}
+      ${grantsSub(it)}
       <div class="row2">
         <div class="field"><div class="lbl">Coste (PE · Puntos de Equipo)</div>
           <input class="inp" type="number" min="0" step="1" value="${esc(it.ep != null ? it.ep : '')}" placeholder="0"
@@ -387,6 +410,161 @@ function renderItem() {
       </div>
     </div>`;
 }
+
+// ── Mejora editor ────────────────────────────────────────────────────────────
+// A mejora: { name, ep, description, group?, magical?, dice_steps?, extra_damage_type?,
+//   umbrales?: [{value, categories}], umbral_mirror?, chi?, actions?, resistances?, immunities?,
+//   spells?: { count, tier, mod, sources } }
+function renderUpgrade() {
+  const u = upg(); const el = document.getElementById('body');
+  if (!u) { el.innerHTML = ''; return; }
+  const { up: cat, key } = S.sel;
+  const weapon = cat === 'weapons';
+  const groups = [...new Set(UP_CATS.flatMap(([c]) => Object.values(S.up[c]).map(x => x.group).filter(Boolean)))];
+  const f = (k, label, ph, extra = '') => `<div class="field"><div class="lbl">${label}</div>
+    <input class="inp" ${extra} value="${esc(u[k] != null ? u[k] : '')}" placeholder="${ph}" oninput="setUp('${k}', this.value)"></div>`;
+  el.innerHTML = `
+    <datalist id="grp-dl">${groups.map(g => `<option value="${esc(g)}">`).join('')}</datalist>
+    <div class="box">
+      <div class="box-hd">✦ Mejora de ${UP_CATS.find(c => c[0] === cat)[2]} · ${key}</div>
+      <div class="row2">
+        <div class="field"><div class="lbl">Nombre</div>
+          <input class="inp big" value="${esc(u.name)}" oninput="setUp('name', this.value); renderSidebar()"></div>
+        <div class="field"><div class="lbl">ID (no cambia en fichas guardadas)</div>
+          <input class="inp" value="${esc(key)}" style="color:var(--text3)" disabled></div>
+      </div>
+      <div class="row3">
+        ${f('ep', 'Coste (+PE)', '1', 'type="number" min="0" step="1"')}
+        ${f('group', 'Grupo (solo una por objeto)', 'material · infundida', 'list="grp-dl"')}
+        <div class="field"><div class="lbl">&nbsp;</div>
+          <label class="chk ${u.magical ? 'on' : ''}" style="align-self:flex-start" title="Las armas de fuego no pueden recibir mejoras mágicas">
+            <input type="checkbox" ${u.magical ? 'checked' : ''} onchange="setUpFlag('magical', this.checked)"> ✨ Mágica</label></div>
+      </div>
+      <div class="field"><div class="lbl">Descripción (se muestra en la ficha · **negrita**, *cursiva*)</div>
+        <textarea class="inp" rows="2" oninput="setUp('description', this.value); document.getElementById('prev-up').innerHTML = preview(this.value)">${esc(u.description || '')}</textarea>
+        <div class="prev" id="prev-up">${preview(u.description)}</div></div>
+
+      <div class="sub">
+        <div class="sub-hd">⚔ Efectos en la ficha</div>
+        ${weapon ? `
+        <div class="row2">
+          ${f('dice_steps', 'Sube los dados de daño (pasos)', '0', 'type="number" min="0" step="1" title="1d6 → 1d8 → 1d10 → 2d6 → 2d8 → 2d10 → 3d8 → 3d10 → 3d12"')}
+          ${f('extra_damage_type', 'Daño extra de tipo (igual a los dados base)', '—', 'list="dmg-dl"')}
+        </div>
+        <div class="hint">Pasos: 1d6 → 1d8 → 1d10 → 2d6 → 2d8 → 2d10 → 3d8 → 3d10 → 3d12. Daño extra: «+ 1d8 daño Fuego» con los dados del arma sin mejorar.</div>` : `
+        <div class="field"><div class="lbl">Umbrales (valor | categorías)</div>
+          ${(u.umbrales || []).map((x, i) => `
+            <div class="umb-row">
+              <input class="inp" value="${esc(x.value)}" oninput="setUpUmb(${i}, 'value', this.value)">
+              <input class="inp" list="cat-dl" value="${esc(x.categories)}" oninput="setUpUmb(${i}, 'categories', this.value)">
+              <button class="x" onclick="delUpUmb(${i})">×</button>
+            </div>`).join('')}
+          <div><button class="btn sm" onclick="addUpUmb()">＋ Umbral</button></div></div>
+        ${f('umbral_mirror', 'Sube este umbral tanto como el Físico base de la armadura (Ignífuga…)', 'Fuego · Frío · Magia', 'list="cat-dl"')}`}
+        <div class="row2">
+          ${f('chi', '+Chi', '—', 'type="number" step="1"')}
+          ${f('actions', '+Acciones por ronda', '—', 'type="number" step="1"')}
+        </div>
+        <div class="row2">
+          <div class="field"><div class="lbl">Resistencias (comas)</div>
+            <input class="inp" value="${esc((u.resistances || []).join(', '))}" oninput="setUpList('resistances', this.value)"></div>
+          <div class="field"><div class="lbl">Inmunidades (comas)</div>
+            <input class="inp" value="${esc((u.immunities || []).join(', '))}" oninput="setUpList('immunities', this.value)"></div>
+        </div>
+      </div>
+
+      ${grantsSub(u)}
+      <div class="row2">
+        <button class="btn danger" style="justify-self:start" onclick="delUpgrade()">✕ Eliminar mejora</button>
+      </div>
+    </div>`;
+}
+function setUp(k, v) {
+  const u = upg();
+  if (v === '' || v == null) delete u[k];
+  else if (['ep', 'dice_steps', 'chi', 'actions'].includes(k)) { const n = Number(v); u[k] = isNaN(n) ? v : n; }
+  else u[k] = v;
+  touched();
+}
+function setUpFlag(k, on) { const u = upg(); if (on) u[k] = true; else delete u[k]; touched(); renderUpgrade(); }
+function setUpList(k, v) { const u = upg(); const arr = v.split(',').map(x => x.trim()).filter(Boolean); if (arr.length) u[k] = arr; else delete u[k]; touched(); }
+function setUpUmb(i, k, v) { const x = upg().umbrales[i]; if (k === 'value') { const n = Number(v); x.value = v.trim() !== '' && !isNaN(n) ? n : v; } else x[k] = v; touched(); }
+function addUpUmb() { const u = upg(); (u.umbrales || (u.umbrales = [])).push({ value: 2, categories: 'Físico' }); touched(); renderUpgrade(); }
+function delUpUmb(i) { const u = upg(); u.umbrales.splice(i, 1); if (!u.umbrales.length) delete u.umbrales; touched(); renderUpgrade(); }
+function newUpgrade(cat) {
+  const name = prompt('Nombre de la nueva mejora:'); if (!name) return;
+  let key = slug(name); if (!key) return;
+  while (S.up[cat][key]) key += '-2';
+  S.up[cat][key] = { name, ep: 1, description: '' };
+  selectUp(cat, key);
+}
+function delUpgrade() {
+  const { up: cat, key } = S.sel; const u = upg();
+  if (!confirm(`¿Eliminar la mejora «${u.name}»? Las fichas que la tengan dejarán de aplicarla.`)) return;
+  delete S.up[cat][key];
+  S.sel = null; renderSidebar(); renderToolbar();
+  document.getElementById('body').innerHTML = '<div class="empty">Mejora eliminada (guarda para aplicar)</div>';
+}
+
+// ── Spells and requirements: any item (a Grimorio…) or mejora ───────────────
+// spells: { count, tier, mod, sources?: ['cat:Arcana', 'rank:magia_ilusoria'…] } (no sources: any magic)
+// requires: [{ stat: 'itl', min: 3 }]: not met, the item (or mejora) has no effect on the sheet
+const REQ_STATS = [['str', 'FUE'], ['dex', 'DES'], ['con', 'CON'], ['itl', 'INT'], ['wis', 'SAB'], ['cha', 'CAR']];
+function cur() { return S.sel && S.sel.up ? upg() : item(); }
+function redraw() { if (S.sel && S.sel.up) renderUpgrade(); else renderItem(); }
+function grantsSub(o) {
+  const sp = o.spells || null;
+  const srcs = sp && Array.isArray(sp.sources) ? sp.sources : [];
+  const ranks = srcs.filter(x => !MAGIC_SOURCES.includes(x));
+  return `
+      <div class="sub">
+        <div class="sub-hd">📜 Hechizos que otorga (se eligen en Hechizos del Creador)</div>
+        <label class="chk ${sp ? 'on' : ''}" style="align-self:flex-start">
+          <input type="checkbox" ${sp ? 'checked' : ''} onchange="setSpellsOn(this.checked)"> Otorga hechizos</label>
+        ${sp ? `
+        <div class="row3">
+          <div class="field"><div class="lbl">Cuántos</div>
+            <input class="inp" type="number" min="1" step="1" value="${esc(sp.count)}" oninput="setSpell('count', this.value)"></div>
+          <div class="field"><div class="lbl">De Rango hasta</div>
+            <input class="inp" type="number" min="1" max="6" step="1" value="${esc(sp.tier)}" oninput="setSpell('tier', this.value)"></div>
+          <div class="field"><div class="lbl">Modificador (si el suyo no es mayor)</div>
+            <input class="inp" type="number" step="1" value="${esc(sp.mod)}" oninput="setSpell('mod', this.value)"></div>
+        </div>
+        <div class="field"><div class="lbl">De qué magia</div>
+          <div class="chk-group">${MAGIC_SOURCES.map(c => { const on = srcs.includes(c);
+            return `<label class="chk ${on ? 'on' : ''}"><input type="checkbox" ${on ? 'checked' : ''} onchange="toggleSpellSource('${c}', this.checked)"> ${c.slice(4)}</label>`; }).join('')}</div>
+          <div class="hint">${srcs.length ? '' : 'Ninguna marcada: de cualquier magia.'}</div></div>
+        <div class="field"><div class="lbl">o de rangos concretos (comas: rank:id, p. ej. rank:magia_ilusoria)</div>
+          <input class="inp" value="${esc(ranks.join(', '))}" placeholder="—" oninput="setSpellRanks(this.value)"></div>` : ''}
+      </div>
+      <div class="sub">
+        <div class="sub-hd">🔒 Requisitos (sin cumplirlos no tiene efecto en la ficha)</div>
+        ${(o.requires || []).map((r, i) => `
+          <div class="umb-row">
+            <select class="inp" onchange="setReq(${i}, 'stat', this.value)">${REQ_STATS.map(([k, l]) => `<option value="${k}" ${r.stat === k ? 'selected' : ''}>${l}</option>`).join('')}</select>
+            <input class="inp" type="number" step="1" value="${esc(r.min)}" title="Valor mínimo" oninput="setReq(${i}, 'min', this.value)">
+            <button class="x" onclick="delReq(${i})">×</button>
+          </div>`).join('')}
+        <div><button class="btn sm" onclick="addReq()">＋ Requisito</button></div>
+      </div>`;
+}
+function setSpellsOn(on) { const o = cur(); if (on) o.spells = { count: 2, tier: 1, mod: 5 }; else delete o.spells; touched(); redraw(); }
+function setSpell(k, v) { const n = parseInt(v, 10); cur().spells[k] = isNaN(n) ? 0 : n; touched(); }
+function setSources(o, list) { if (list.length) o.spells.sources = list; else delete o.spells.sources; }
+function toggleSpellSource(c, on) {
+  const o = cur(); const list = (o.spells.sources || []).filter(x => x !== c);
+  if (on) list.push(c);
+  setSources(o, MAGIC_SOURCES.filter(x => list.includes(x)).concat(list.filter(x => !MAGIC_SOURCES.includes(x))));
+  touched(); redraw();
+}
+function setSpellRanks(v) {
+  const o = cur(); const cats = (o.spells.sources || []).filter(x => MAGIC_SOURCES.includes(x));
+  const ranks = v.split(',').map(x => x.trim()).filter(Boolean).map(x => x.includes(':') ? x : 'rank:' + x);
+  setSources(o, cats.concat(ranks)); touched();
+}
+function addReq() { const o = cur(); (o.requires || (o.requires = [])).push({ stat: 'itl', min: 3 }); touched(); redraw(); }
+function setReq(i, k, v) { const r = cur().requires[i]; if (k === 'min') { const n = parseInt(v, 10); r.min = isNaN(n) ? 0 : n; } else r[k] = v; touched(); }
+function delReq(i) { const o = cur(); o.requires.splice(i, 1); if (!o.requires.length) delete o.requires; touched(); redraw(); }
 
 function abilityCard(id) {
   const a = S.ab[id];
@@ -552,6 +730,6 @@ init();
 if __name__ == "__main__":
     url = "http://localhost:5176"
     print(f"\nEquipment Editor  ->  {url}")
-    print(f"Archivos          ->  {EQUIPMENT.name}, {ABILITIES.name}\n")
+    print(f"Archivos          ->  {EQUIPMENT.name}, {ABILITIES.name}, {UPGRADES.name}\n")
     import live_reload
     live_reload.run(app, 5176, url)  # restarts on code edits; open pages reload

@@ -1,6 +1,7 @@
 // The sheet window of the Tablero (an iframe over the board).
 //
-// The board page sends the sheet:      { type: 'sheet', kind: 'pj' | 'criatura', data }
+// The board page sends the sheet:      { type: 'sheet', kind: 'pj' | 'criatura', data, name, key }
+// (key: the token's id; a character's ticked toggles are kept under it, see showCharacter)
 // and this page draws it with the website's own code: a character with the Creador's
 // v-statblock (assets/js/builder/main.js computes it, as in the Mesa de Pruebas), a
 // creature with the Bestiario's renderer (assets/js/creature_loader.js). It answers:
@@ -11,7 +12,7 @@
 //                                        (kind: Ataque, Defensa, Salvación…; stats: FUE, DES…)
 (function () {
     const post = msg => window.parent.postMessage(msg, location.origin);
-    let tokenName = '';
+    let tokenName = '', toggleKey = '';   // toggleKey: the token's id, under which its ticked toggles are kept
     // a script that fails while drawing: said in the window, not only in the console
     const errors = [];
     window.addEventListener('error', e => errors.push(e.message));
@@ -73,6 +74,7 @@
         const { kind, data } = e.data;
         sheetKind = kind;
         tokenName = String(e.data.name || '');
+        toggleKey = String(e.data.key || '');
         try {
             // (main.js mounts the Creador on #app as soon as it loads: the markup goes first)
             if (kind !== 'criatura') document.getElementById('sheet').innerHTML = '<div id="app"><v-statblock rollable></v-statblock></div>';
@@ -110,8 +112,17 @@
                 return;
             }
             clearInterval(wait);
-            vm.activeToggles = [];
-            vm.loadCharacter(data);
+            vm.loadCharacter(data);   // (it clears the toggles)
+            // the toggles ticked on this token (Ira, Furia Abisal…) stay ticked until they are unticked:
+            // kept in this browser, so reopening or reloading the sheet doesn't lose them
+            const store = toggleKey && 'tablero.toggles.' + toggleKey;
+            if (store) {
+                try { vm.activeToggles = JSON.parse(localStorage.getItem(store) || '[]').filter(t => typeof t === 'string'); }
+                catch { vm.activeToggles = []; }
+                vm.$watch(() => vm.activeToggles.slice(), on => {
+                    try { on.length ? localStorage.setItem(store, JSON.stringify(on)) : localStorage.removeItem(store); } catch { /* full or blocked */ }
+                });
+            } else vm.activeToggles = [];
             showName(tokenName);
             // Impactos and Chi settle once the ranks have loaded: report them when they stop changing
             let timer = 0;
@@ -175,9 +186,29 @@
         return SAVE_STATS[['FIS', 'VOL', 'MEN'].find(k => t.includes(k))] || [];
     }
     // tags of the ability: "(Físico, Ataque…)" → physical stats; "(Mental…)" → mental ones
-    function tagStats(el) {
+    // The text of the ability a value is in. A creature's abilities have a block each; a
+    // character's all share one <div> (the Creador's Acciones, Pasivas…), split by <br><br>:
+    // only the clicked one's own part, or the first ability's tags would apply to every one.
+    function abilityText(el) {
         const block = el.closest('.action-block, .trait-block, p, li, div');
-        const head = plainUp(block ? block.textContent.slice(0, 140) : '');
+        if (!block) return '';
+        if (block.tagName !== 'DIV' || block.classList.contains('action-block') || block.classList.contains('trait-block')) return block.textContent;
+        let n = el;
+        while (n.parentElement && n.parentElement !== block) n = n.parentElement;   // the clicked node's piece, straight in the div
+        let t = '';
+        for (let p = n; p; p = p.previousSibling) {
+            if (p.nodeName === 'BR') {
+                let q = p.previousSibling;
+                while (q && q.nodeType === 3 && !q.textContent.trim()) q = q.previousSibling;
+                if (q && q.nodeName === 'BR') break;   // <br><br>: the ability before
+                continue;
+            }
+            t = p.textContent + t;
+        }
+        return t;
+    }
+    function tagStats(el) {
+        const head = plainUp(abilityText(el).slice(0, 140));
         if (/\bFISIC/.test(head)) return ['FUE', 'DES'];
         if (/\bMENTAL/.test(head)) return ['INT', 'SAB'];
         return [];

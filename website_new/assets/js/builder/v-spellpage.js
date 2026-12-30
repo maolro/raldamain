@@ -17,8 +17,8 @@ Vue.component('v-spellpage', {
         <h3 class="section-header">Hechizos</h3>
 
         <p v-if="!r.spellGrants.length" class="spell-empty">
-            Ningún rango de tu personaje otorga hechizos ni habilidades a elegir todavía
-            (por ejemplo Guerrero Divino I, Ascendencia Akhásica I o Ascendencia Dracónica II).
+            Ningún rango ni equipo de tu personaje otorga hechizos ni habilidades a elegir todavía
+            (por ejemplo Guerrero Divino I, Ascendencia Akhásica I, Ascendencia Dracónica II o un arma Infundida).
         </p>
 
         <!-- Higher entity: god, patron or spirit -->
@@ -78,10 +78,10 @@ Vue.component('v-spellpage', {
         <h4 v-if="choiceGrants.length && spellGrants.length" class="spell-group-title">Hechizos aprendidos</h4>
         <div v-for="g in spellGrants" :key="g.key" class="spell-box">
             <h4 class="spell-box-title">{{ g.abilityName }}
-                <small>{{ g.rankName }} {{ roman(g.abilityRank) }}</small></h4>
+                <small>{{ g.equipment ? (g.subtitle || 'Equipo') : g.rankName + ' ' + roman(g.abilityRank) }}</small></h4>
             <p class="spell-hint">
                 {{ g.count }} hechizo{{ g.count === 1 ? '' : 's' }} de Rango {{ roman(g.spellRank) }} o menos
-                · {{ g.sourceText }} · se lanzan con tu modificador de {{ g.rankName }}
+                · {{ g.sourceText }} · {{ g.modText || ('se lanzan con tu modificador de ' + g.rankName) }}
             </p>
             <p v-if="!g.optionCount" class="spell-warn">
                 {{ g.usesPatron && !r.patron.domains.length ? 'Elige los dominios de tu entidad superior para ver los hechizos disponibles.' : 'No hay hechizos disponibles con estas condiciones.' }}

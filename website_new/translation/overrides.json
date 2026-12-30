@@ -1,0 +1,4 @@
+{
+  "_doc": "Fixed English for exact Spanish texts, used everywhere the text appears (before the glossary and the translator). Use it to correct a translation you don't like: copy the Spanish text exactly as it is in data/ and write the English you want.",
+  "Raldamain": "Raldamain"
+}

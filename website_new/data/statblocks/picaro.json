@@ -144,7 +144,7 @@
       "rank": 1,
       "freeranks": 0,
       "max": 5,
-      "attributes": "estilo_duelista--1--defensa-habil,estilo_duelista--1--secuencia-de-ataques,estilo_duelista--1--truco-de-combate,estilo_duelista--2--atrapar-arma,estilo_duelista--2--ataque-torbellino,estilo_duelista--2--persecucion,estilo_duelista--3--tajo-aereo,estilo_duelista--3--combo-mortal,estilo_duelista--3--parada-superior,estilo_duelista--4--maestria-de-arma,estilo_duelista--4--cortar-el-acero,estilo_duelista--4--impacto-aereo,estilo_duelista--5--muerte-por-mil-cortes,estilo_duelista--5--partir-montanas,estilo_duelista--5--proyeccion-de-chi"
+      "attributes": "estilo_duelista--1--defensa-habil,estilo_duelista--1--secuencia-de-ataques,estilo_duelista--1--truco-de-combate,estilo_duelista--2--atrapar-arma,estilo_duelista--2--ataque-torbellino,estilo_duelista--2--persecucion,estilo_duelista--3--tajo-aereo,estilo_duelista--3--combo-mortal,estilo_duelista--3--parada-superior,estilo_duelista--4--maestria-de-arma,estilo_duelista--4--contrataque,estilo_duelista--4--filo-imperceptible,estilo_duelista--5--muerte-por-mil-cortes,estilo_duelista--5--partir-montanas,estilo_duelista--5--proyeccion-de-chi"
     },
     {
       "id": "ira",
@@ -164,7 +164,7 @@
       "rank": 1,
       "freeranks": 0,
       "max": 5,
-      "attributes": "ira--1--ira-de-combate,ira--1--demostracion-terrorifica,ira--2--frenesi-de-batalla,ira--2--resistencia-salvaje,ira--3--ira-temeraria,ira--3--hasta-el-limite,ira--4--golpe-de-adrenalina,ira--4--furia-imparable,ira--5--superar-los-limites,ira--5--furia-invulnerable"
+      "attributes": "ira--1--ira-de-combate,ira--1--demostracion-terrorifica,ira--2--frenesi-de-batalla,ira--2--resistencia-salvaje,ira--3--ira-temeraria,ira--3--hasta-el-limite,ira--4--golpe-de-adrenalina,ira--4--voluntad-indomable,ira--5--superar-los-limites,ira--5--furia-invulnerable"
     },
     {
       "id": "presencia",
@@ -184,7 +184,7 @@
       "rank": 1,
       "freeranks": 0,
       "max": 5,
-      "attributes": "presencia--1--voz-del-comandante,presencia--1--voluntad-poderosa,presencia--2--revigorar,presencia--2--provocacion,presencia--3--indomito,presencia--3--inspirar-heroismo"
+      "attributes": "presencia--1--voz-del-comandante,presencia--1--voluntad-poderosa,presencia--2--revigorar,presencia--2--provocacion,presencia--3--indomito,presencia--3--inspirar-heroismo,presencia--4--ataque-combinado,presencia--4--presencia-terrorifica"
     }
   ],
   "spells": {
@@ -216,14 +216,7 @@
       ],
       "ep": 1
     },
-    "secondHand": {
-      "eqab": "rifle-de-asalto",
-      "name": "Fusil",
-      "styles": [
-        "duelo",
-        "asesino"
-      ]
-    },
+    "secondHand": {},
     "head": {},
     "bag": []
   },

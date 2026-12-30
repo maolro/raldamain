@@ -32,7 +32,7 @@ const COLLECTIONS = {
   },
 };
 // the character-building rules, as stored (what a stat block is computed from)
-const BUILDER = ['talents', 'races', 'archetypes', 'arcane-specs', 'divine-patrons', 'equipment', 'equipment-abilities'];
+const BUILDER = ['talents', 'races', 'archetypes', 'arcane-specs', 'divine-patrons', 'equipment', 'equipment-abilities', 'equipment-upgrades'];
 const SLOTS = { weapons: 'Armas', armor: 'Armaduras', head: 'Cabeza', bag: 'Bolsa' };
 const ID = /^[\p{L}\p{N}][\p{L}\p{N}_-]{0,80}$/u;   // (letters with accents too: compañero_jurado)
 

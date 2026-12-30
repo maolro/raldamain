@@ -50,6 +50,7 @@ new Vue({
             bag: []
         },
         eqAtb: {},
+        eqUpg: { weapons: {}, armor: {} },   // mejoras of weapons and armor (equipment-upgrades.json)
         // Hechizos: higher entity (god / patron / spirit) and the spells picked per grant
         patron: { name: '', domains: [], damage_type: '' },
         spellPicks: {},      // grant key ("<ability id>#<n>") → [spell ability ids]
@@ -262,6 +263,15 @@ new Vue({
                     console.error("Error fetching the JSON: ", error);
                 });
         },
+        // The blank talents (all at 0), for a new character. Fetched: a character loaded
+        // meanwhile (the Tablero's token sheet, a ficha…) keeps its own talents, not these.
+        defaultTalents() {
+            const gen = this.charGen = (this.charGen || 0) + 1;
+            fetch('/data/builder/talents.json')
+                .then(r => { if (!r.ok) throw new Error(r.statusText); return r.json(); })
+                .then(data => { if (this.charGen === gen) this.mytalents = data; })
+                .catch(err => console.error('Error fetching the talents: ', err));
+        },
         getMod: function (talid) {
             if(!(talid in this.mytalents))
                 return 0;
@@ -396,8 +406,11 @@ new Vue({
                     if (showMod) {
                         const mainStatKey = this.getMainStat(this.ranks[obj.skill].stat);
                         const mainStatVal = this.finalStats[mainStatKey].value;
-                        if (mainStatVal !== '-') {
-                            const mod = obj.rank + mainStatVal;
+                        // (a spell from an Infundida item: its modifier, unless the character's own is higher)
+                        const floor = obj.mod_floor != null ? obj.mod_floor : null;
+                        if (mainStatVal !== '-' || floor != null) {
+                            const own = mainStatVal === '-' ? -Infinity : (obj.own_rank != null ? obj.own_rank : obj.rank) + mainStatVal;
+                            const mod = floor != null ? Math.max(own, floor) : own;
                             const advCount = this.abilityAdvantageCount(obj);
                             const advBit = advCount > 0 ? '+' + advCount + 'd6' : '';
                             modStr = (mod >= 0 ? '+' + mod : String(mod)) + advBit;
@@ -421,6 +434,7 @@ new Vue({
                     const boostedDice = plain.length > 0 ? this.applyDiceBoosts(baseDice, plain) : baseDice;
                     const typeStr = obj.damage_type ? ` ${obj.damage_type}` : '';
                     dmgLabel = `${boostedDice} daño${typeStr}${this.typedDamageText(dmgBoosts)}`;
+                    if (obj.extra_damage) dmgLabel += obj.extra_damage.map(e => ' + ' + e).join('');   // (mejoras: Ígnea…)
                 } else if (desc && /\d+d\d+(?:\s*[+\-]\s*\d+)?\s+daño/.test(desc)) {
                     const dmgBoosts = this.getDamageBoosts(obj);
                     const plain = dmgBoosts.filter(b => !b.type).map(b => b.dice);
@@ -704,6 +718,107 @@ ${reactions}
             };
             input.click();
         },
+        // ── Mejoras (equipment-upgrades.json): upgrades added to the armor or a weapon ──
+        // The kind of upgrades a slot takes: weapons in the hands, armor on the body
+        upgradeCat(slot) {
+            return slot === 'armor' ? 'armor' : (slot === 'mainHand' || slot === 'secondHand') ? 'weapons' : null;
+        },
+        // The upgrades that apply to the item in a slot: [{ id, ...upgrade }]. Unknown ids, the
+        // magical ones on a firearm, repeats and a second one of a group (Material Superior…) don't.
+        itemUpgrades(slot) {
+            const cat = this.upgradeCat(slot), it = (this.equipment || {})[slot];
+            if (!cat || !it || !it.name || !Array.isArray(it.upgrades) || !this.itemUsable(cat, it)) return [];
+            const list = (this.eqUpg && this.eqUpg[cat]) || {};
+            const firearm = cat === 'weapons' && this.itemIsFirearm(it);
+            const res = [], groups = new Set();
+            for (const id of it.upgrades) {
+                const u = list[id];
+                if (!u || res.some(x => x.id === id) || (firearm && u.magical) || (u.group && groups.has(u.group))
+                    || this.unmetRequirements(u).length) continue;
+                if (u.group) groups.add(u.group);
+                res.push({ id, ...u });
+            }
+            return res;
+        },
+        // An item as the current equipment list has it (a sheet keeps a copy, maybe older)
+        itemDef(cat, it) {
+            if (!it || !it.name) return null;
+            const list = (this.eqList && this.eqList[cat]) || {};
+            return Object.values(list).find(d => d && (it.eqab ? d.eqab === it.eqab && d.name === it.name : d.name === it.name))
+                || Object.values(list).find(d => d && d.name === it.name) || it;
+        },
+        slotCat(slot) { return slot === 'armor' ? 'armor' : slot === 'head' ? 'head' : slot === 'bag' ? 'bag' : 'weapons'; },
+        // Stat requirements ("requires": [{ stat: 'itl', min: 3 }]) the character doesn't meet: [text…]
+        unmetRequirements(obj) {
+            const req = obj && Array.isArray(obj.requires) ? obj.requires : [];
+            const bs = this.baseStats;
+            return req.filter(r => r && r.stat in bs && (bs[r.stat].value === '-' || bs[r.stat].value < (Number(r.min) || 0)))
+                .map(r => `${bs[r.stat].name} ${Number(r.min) || 0}+`);
+        },
+        requirementText(obj) {
+            const req = obj && Array.isArray(obj.requires) ? obj.requires : [];
+            const bs = this.baseStats;
+            return req.filter(r => r && r.stat in bs).map(r => `${bs[r.stat].name} ${Number(r.min) || 0}+`).join(', ');
+        },
+        // An item works only if its requirements are met (else its abilities, mejoras and spells don't apply)
+        itemUsable(cat, it) {
+            const def = this.itemDef(cat, it);
+            return !def || !this.unmetRequirements(def).length;
+        },
+        // The PE (Puntos de Equipo) of an item, from the current list when it is still there
+        itemBaseEp(cat, it) {
+            const def = this.itemDef(cat, it);
+            return def ? Number(def.ep) || 0 : 0;
+        },
+        itemEp(slot) {
+            const cat = slot === 'armor' ? 'armor' : slot === 'head' ? 'head' : 'weapons';
+            return this.itemBaseEp(cat, (this.equipment || {})[slot])
+                + this.itemUpgrades(slot).reduce((n, u) => n + (Number(u.ep) || 0), 0);
+        },
+        // The upgrades of a slot's item as a passive on the stat block: what each does, and
+        // the umbrales, Chi and actions they give (added like any passive's)
+        upgradesAbility(slot) {
+            const ups = this.itemUpgrades(slot);
+            if (!ups.length) return null;
+            const umbrales = [];
+            for (const u of ups) for (const x of (u.umbrales || [])) umbrales.push({ ...x });
+            // Ignífuga, Invernal, Arcana: that umbral rises by the armor's own base Físico umbral
+            // (Ligera 2, Media 4, Pesada 6, Completa 8), upgrades not counted
+            const it = this.equipment[slot];
+            const def = Object.values((this.eqList && this.eqList.armor) || {}).find(d => d && d.name === it.name) || it;
+            const phys = (def.umbrales || []).filter(x => String(x.categories || '').split(',').map(c => c.trim()).includes('Físico'))
+                .reduce((n, x) => n + (Number(x.value) || 0), 0) || (def.def != null ? Number(def.def) || 0 : 0);
+            for (const u of ups) if (u.umbral_mirror && phys > 0) umbrales.push({ value: phys, categories: u.umbral_mirror });
+            const sum = (k) => ups.reduce((n, u) => n + (Number(u[k]) || 0), 0);
+            const ab = {
+                name: `Mejoras de ${this.equipment[slot].name}`, type: 'Pasiva', tags: 'Objeto, Mejora',
+                description: ups.map(u => `- **${u.name}**${u.description ? ': ' + u.description : ''}`).join('\n'),
+            };
+            if (umbrales.length) ab.umbrales = umbrales;
+            if (sum('chi')) ab.chi = sum('chi');
+            if (sum('actions')) ab.actions = sum('actions');
+            for (const k of ['resistances', 'immunities']) {
+                const all = ups.reduce((l, u) => l.concat(Array.isArray(u[k]) ? u[k] : []), []);
+                if (all.length) ab[k] = all;
+            }
+            return ab;
+        },
+        // Damage dice up the ladder: 1d6 → 1d8 → 1d10 → 2d6 → 2d8 → 2d10 → 3d8 → 3d10 → 3d12.
+        // Dice off the ladder (3d6…) start from the step just below their average.
+        stepDice(dice, steps) {
+            const LADDER = ['1d6', '1d8', '1d10', '2d6', '2d8', '2d10', '3d8', '3d10', '3d12'];
+            const m = String(dice || '').match(/^\s*(\d*)d(\d+)\s*$/i);
+            if (!m || !steps) return dice;
+            const n = Number(m[1] || 1), sides = Number(m[2]);
+            const avg = (d) => { const [c, f] = d.split('d').map(Number); return c * (f + 1) / 2; };
+            let at = LADDER.indexOf(`${n}d${sides}`);
+            if (at < 0) {
+                const a = n * (sides + 1) / 2;
+                at = LADDER.reduce((best, d, i) => avg(d) <= a ? i : best, -1);
+                if (at < 0) at = -1;   // (below 1d6: the first step is 1d6)
+            }
+            return LADDER[Math.min(LADDER.length - 1, at + steps)];
+        },
         // Styles of a weapon (Coloso / Duelo / Asesino; several allowed). The current
         // equipment list wins over the copy saved in the sheet; old sheets use "style".
         weaponDef(weapon) {
@@ -777,7 +892,7 @@ ${reactions}
             if (ficha === 'new') {
                 this.fichaId = '';
                 this.loadCharacter(this.blankCharacter());
-                this.getData("mytalents", '/data/builder/talents.json');
+                this.defaultTalents();
             } else if (ficha) {
                 const r = await fetch('/api/fichas/' + encodeURIComponent(ficha), { cache: 'no-store' });
                 if (r.ok) { this.loadCharacter(await r.json()); this.fichaId = ficha; }
@@ -843,7 +958,7 @@ ${reactions}
                 talents: {}, ranks: [], archetypes: [], spells: {},
                 equipment: { armor: {}, mainHand: {}, secondHand: {}, head: {}, bag: [] },
             });
-            this.getData("mytalents", '/data/builder/talents.json');
+            this.defaultTalents();
         },
         loadCharacter(character) {
             this.activeToggles = [];
@@ -852,7 +967,9 @@ ${reactions}
             this.level = character["level"];
             this.race = character["race"];
             this.stats = character["stats"];
-            this.mytalents = character["talents"];
+            this.charGen = (this.charGen || 0) + 1;   // (a blank-talents fetch still on its way: dropped)
+            if (character["talents"] && Object.keys(character["talents"]).length) this.mytalents = character["talents"];
+            else this.defaultTalents();
             this.myranks = character["ranks"];
             const sp = character["spells"] || {};
             this.patron = sp.patron ? { name: '', domains: [], damage_type: '', ...sp.patron } : { name: '', domains: [], damage_type: '' };
@@ -1194,7 +1311,7 @@ ${reactions}
                 }
             };
             // Armor (legacy saved characters may still carry "def" → Físico)
-            const armor = this.equipment.armor || {};
+            const armor = this.itemUsable('armor', this.equipment.armor) ? this.equipment.armor || {} : {};
             if (armor.umbrales) add(armor.umbrales);
             else if (armor.def != null) add([{ value: armor.def, categories: 'Físico' }]);
             for (const { o, owner } of this.boostSources) add(o.umbrales, owner);
@@ -1385,6 +1502,7 @@ ${reactions}
             for (let key in this.equipment) {
                 let slot = this.equipment[key];
                 if (key != 'bag' && 'eqab' in slot) {
+                    if (!this.itemUsable(this.slotCat(key), slot)) continue;   // (requirements not met)
                     let atlist = slot.eqab.split(",");
                     for (let i in atlist) {
                         let eid = atlist[i].trim();
@@ -1395,15 +1513,27 @@ ${reactions}
                             if (key === 'mainHand' || key === 'secondHand') {
                                 atb.weapon_styles = this.weaponStyles(slot);
                                 atb.weapon_reload = this.weaponReload(slot);
+                                // Mejoras: bigger dice (Material Superior), extra damage of a type
+                                // equal to the base dice (Ígnea, Gélida…)
+                                const ups = this.itemUpgrades(key);
+                                if (atb.damage && ups.length) {
+                                    const base = atb.damage;
+                                    const steps = ups.reduce((n, u) => n + (Number(u.dice_steps) || 0), 0);
+                                    if (steps) atb.damage = this.stepDice(base, steps);
+                                    const extra = ups.filter(u => u.extra_damage_type).map(u => `${base} daño ${u.extra_damage_type}`);
+                                    if (extra.length) atb.extra_damage = extra;
+                                }
                             }
                             abSwitch(atb);
                         }
                     }
+                    const up = this.upgradesAbility(key);
+                    if (up) abSwitch(up);
                 }
                 else if (key == 'bag') {
                     for (let i in slot) {
                         const bagItem = slot[i];
-                        if (!bagItem || !bagItem.eqab) continue;
+                        if (!bagItem || !bagItem.eqab || !this.itemUsable('bag', bagItem)) continue;
                         // An item may grant several abilities ("a,b"), like the other slots
                         for (const eid of String(bagItem.eqab).split(',').map(x => x.trim())) {
                             if (eid in this.eqAtb) abSwitch({ ...this.eqAtb[eid] });
@@ -1426,6 +1556,13 @@ ${reactions}
                     if (!sid || !(sid in this.attributes) || !g.optionIds.includes(sid)) continue;
                     const sp = this.attributes[sid];
                     const from = this.ranks[sp.skill] ? this.ranks[sp.skill].name : '';
+                    if (g.equipment) {   // an Infundida item's: cast with its modifier (or the character's own, if higher)
+                        const own = this.getRank(sp.skill);
+                        abSwitch({ ...sp, rank: Math.max(own, sp.rank || 1), own_rank: own, mod_floor: g.mod, spell_from: from,
+                            spell_stat: this.ranks[sp.skill] ? this.ranks[sp.skill].stat : null,
+                            tags: [`Hechizo (${g.abilityName})`, sp.tags].filter(Boolean).join(', ') });
+                        continue;
+                    }
                     const atb = { ...sp, skill: g.ownerSkill, rank: this.getRank(g.ownerSkill), spell_from: from,
                         spell_stat: this.ranks[g.ownerSkill] ? this.ranks[g.ownerSkill].stat : null };
                     atb.tags = [g.choice ? `Elegida (${g.abilityName})` : `Hechizo (${from})`, sp.tags].filter(Boolean).join(', ');
@@ -1541,8 +1678,10 @@ ${reactions}
                 mental:   src('Mental',   sum(fs.itl.value, fs.wis.value)),
             };
         },
-        finalStats: function () {
-            statsRes = {
+        // The stats before combat states and armor penalty: what item requirements look at
+        // (finalStats depends on the abilities, and those on the requirements)
+        baseStats: function () {
+            let statsRes = {
                 str: { name: "FUE", value: this.stats.str.value },
                 dex: { name: "DES", value: this.stats.dex.value },
                 con: { name: "CON", value: this.stats.con.value },
@@ -1550,6 +1689,7 @@ ${reactions}
                 wis: { name: "SAB", value: this.stats.wis.value },
                 cha: { name: "CAR", value: this.stats.cha.value }
             };
+            let bst, rk;
             if (this.race.stats) {
                 for (let j in this.race.stats) {
                     bst = this.race.stats[j];
@@ -1560,7 +1700,7 @@ ${reactions}
                         statsRes[bst.stat].value = "-";
                 }
             }
-            fullArr = this.myranks.concat(this.myarch);
+            const fullArr = this.myranks.concat(this.myarch);
             for (let i in fullArr) {
                 rk = fullArr[i];
                 for (let j in rk.stats) {
@@ -1572,6 +1712,11 @@ ${reactions}
                         statsRes[bst.stat].value = "-";
                 }
             }
+            return statsRes;
+        },
+        finalStats: function () {
+            const statsRes = {};
+            for (const k in this.baseStats) statsRes[k] = { ...this.baseStats[k] };
             if ('penalty' in this.equipment.armor && -statsRes.str.value > this.equipment.armor.penalty)
                 statsRes.dex.value += this.equipment.armor.penalty;
             const tb = this.toggleBuffs;
@@ -1661,8 +1806,13 @@ ${reactions}
         // "Media, Gran Hacha, Batería de Chi" — equipped item names in slot order
         equipmentString: function () {
             const eq = this.equipment || {};
-            return [eq.armor, eq.mainHand, eq.secondHand, eq.head, ...(eq.bag || [])]
-                .map(it => it && it.name && it.name.trim())
+            const unmet = (cat, it) => { const d = this.itemDef(cat, it); const u = d ? this.unmetRequirements(d) : []; return u.length ? ` [requiere ${u.join(', ')}: sin efecto]` : ''; };
+            const named = (slot) => {
+                const it = eq[slot], name = it && it.name && it.name.trim();
+                const ups = name ? this.itemUpgrades(slot).map(u => u.name) : [];
+                return name ? (ups.length ? `${name} (${ups.join(', ')})` : name) + unmet(this.slotCat(slot), it) : name;
+            };
+            return [named('armor'), named('mainHand'), named('secondHand'), named('head'), ...(eq.bag || []).map(it => it && it.name && it.name.trim() ? it.name.trim() + unmet('bag', it) : '')]
                 .filter(Boolean)
                 .join(', ');
         },
@@ -1753,6 +1903,45 @@ ${reactions}
                     });
                 }
             }
+            // Spells from equipment: an item's own (a Grimorio…) and its Infundida mejoras, of a rank
+            // or less, from some magic or all; cast with the item's modifier unless the character's is higher
+            const eq = this.equipment || {};
+            const givers = [];
+            for (const slot of ['armor', 'mainHand', 'secondHand', 'head']) {
+                const it = eq[slot], cat = this.slotCat(slot), def = this.itemDef(cat, it);
+                if (def && def.spells && this.itemUsable(cat, it)) givers.push({ key: `eq:${slot}:item`, name: it.name, spells: def.spells, sub: 'Objeto' });
+                for (const u of this.itemUpgrades(slot)) if (u.spells) givers.push({ key: `eq:${slot}:${u.id}`, name: `${it.name} · ${u.name}`, spells: u.spells, sub: 'Mejora de equipo' });
+            }
+            (eq.bag || []).forEach((it, i) => {
+                const def = this.itemDef('bag', it);
+                if (def && def.spells && this.itemUsable('bag', it)) givers.push({ key: `eq:bag${i}:item`, name: it.name, spells: def.spells, sub: 'Objeto (bolsa)' });
+            });
+            {
+                for (const gv of givers) {
+                    const sp = gv.spells;
+                    if (!sp || !(Number(sp.count) > 0)) continue;
+                    const sources = sp.sources && sp.sources.length ? sp.sources : ['cat:Arcana', 'cat:Elementalismo', 'cat:Ocultismo', 'cat:Religión'];
+                    const srcRanks = this.spellSourceRanks(sources);
+                    const groups = {}, optionIds = [];
+                    for (const aid in this.attributes) {
+                        const a = this.attributes[aid];
+                        if (!srcRanks.includes(a.skill) || a.rank > (Number(sp.tier) || 1) || a.type === 'Pasiva') continue;
+                        const label = this.ranks[a.skill] ? this.ranks[a.skill].name : a.skill;
+                        (groups[label] || (groups[label] = [])).push({ id: aid, name: a.name, rank: a.rank, type: a.type });
+                        optionIds.push(aid);
+                    }
+                    res.push({
+                        key: gv.key, equipment: true, subtitle: gv.sub,
+                        abilityName: gv.name, rankName: 'Equipo', abilityRank: null,
+                        count: Number(sp.count), spellRank: Number(sp.tier) || 1, mod: Number(sp.mod) || 0, choice: false, label: '',
+                        missing: [], usesPatron: false,
+                        sourceText: sources.map(src => src.startsWith('cat:') ? src.slice(4) : src.startsWith('rank:') ? (this.ranks[src.slice(5)] ? this.ranks[src.slice(5)].name : src.slice(5)) : src).join(', '),
+                        modText: `se lanzan con modificador +${Number(sp.mod) || 0} (o el tuyo, si es mayor)`,
+                        groups: Object.keys(groups).sort().map(label => ({ label, options: groups[label].sort((x, y) => x.rank - y.rank || x.name.localeCompare(y.name)) })),
+                        optionIds, optionCount: optionIds.length,
+                    });
+                }
+            }
             return res;
         },
         // Every ability the character has (passive, actions and reactions)
@@ -1832,12 +2021,13 @@ ${reactions}
         this.loadRanksFromWebsite();
         this.getData("eqList", '/data/builder/equipment.json');
         this.getData("eqAtb", '/data/builder/equipment-abilities.json');
+        this.getData("eqUpg", '/data/builder/equipment-upgrades.json');
         this.getData("races", '/data/builder/races.json');
         this.getData("divinepatrons", '/data/builder/divine-patrons.json');
         this.getData("arcanespecs", '/data/builder/arcane-specs.json');
         if (this.tableroMode) {   // the token's sheet comes from the board (this browser's own character untouched)
             this.noPersist = true;
-            this.getData("mytalents", '/data/builder/talents.json');
+            this.defaultTalents();
             this.initTableroMode();
             return;
         }
@@ -1846,7 +2036,7 @@ ${reactions}
         if (saved)
             this.loadCharacter(saved);
         else
-            this.getData("mytalents", '/data/builder/talents.json');
+            this.defaultTalents();
         this.initTaller();
     },
     watch: {

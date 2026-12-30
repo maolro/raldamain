@@ -511,8 +511,13 @@ def site_data(name):
     else:
         resp = send_from_directory(SITE / "data", name)
         resp.headers["X-Raldamain-Source"] = "local"
-    resp.headers["Cache-Control"] = SITE_CACHE
-    return resp
+    # checked on every load (unchanged: a 304, nothing sent), so an item just added in the
+    # editors shows up the first time the Creador opens, not one load late (stale-while-revalidate)
+    resp.headers["Cache-Control"] = "no-cache"
+    if not resp.get_etag()[0]:
+        resp.direct_passthrough = False
+        resp.add_etag()
+    return resp.make_conditional(request)
 
 
 @app.route("/dice/<path:name>")

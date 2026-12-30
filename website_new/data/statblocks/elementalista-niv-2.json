@@ -1,5 +1,5 @@
 {
-  "name": "Elementalista (niv 2)",
+  "name": "Elementalista de Fuego (niv 2)",
   "level": 2,
   "race": {},
   "stats": {
@@ -144,13 +144,8 @@
       "rank": 1,
       "freeranks": 0,
       "max": 6,
-      "attributes": "magia_fuego--1--llamarada,magia_fuego--1--aliento-de-fuego,magia_fuego--1--fuego-interno,magia_fuego--2--muro-de-llamas,magia_fuego--2--bola-de-fuego,magia_fuego--2--infusion-de-fuego,magia_fuego--3--erupcion-abrasadora,magia_fuego--3--propulsion,magia_fuego--3--elemento-del-poder,magia_fuego--4--renacer-del-fenix,magia_fuego--4--torbellino-de-fuego,magia_fuego--4--maestro-de-las-llamas,magia_fuego--5--lluvia-de-brasas,magia_fuego--5--rayo-de-plasma,magia_fuego--5--llama-viviente,magia_fuego--6--forma-elemental",
+      "attributes": "magia_fuego--1--llamarada,magia_fuego--1--aliento-de-fuego,magia_fuego--1--fuego-interno,magia_fuego--2--muro-de-llamas,magia_fuego--2--bola-de-fuego,magia_fuego--2--infusion-de-fuego,magia_fuego--3--maestro-de-las-llamas,magia_fuego--3--erupcion-abrasadora,magia_fuego--3--propulsion,magia_fuego--4--renacer-del-fenix,magia_fuego--4--torbellino-de-fuego,magia_fuego--4--elemento-del-poder,magia_fuego--5--lluvia-de-brasas,magia_fuego--5--rayo-de-plasma,magia_fuego--5--llama-viviente,magia_fuego--6--forma-elemental",
       "stats": [
-        {
-          "stat": "cha",
-          "rank": 4,
-          "boost": 1
-        },
         {
           "stat": "con",
           "rank": 6,
@@ -179,7 +174,7 @@
       "rank": 1,
       "freeranks": 0,
       "max": 5,
-      "attributes": "estilo_duelista--1--defensa-habil,estilo_duelista--1--secuencia-de-ataques,estilo_duelista--1--truco-de-combate,estilo_duelista--2--atrapar-arma,estilo_duelista--2--ataque-torbellino,estilo_duelista--2--persecucion,estilo_duelista--3--tajo-aereo,estilo_duelista--3--combo-mortal,estilo_duelista--3--parada-superior,estilo_duelista--4--maestria-de-arma,estilo_duelista--4--cortar-el-acero,estilo_duelista--4--impacto-aereo,estilo_duelista--5--muerte-por-mil-cortes,estilo_duelista--5--partir-montanas,estilo_duelista--5--proyeccion-de-chi"
+      "attributes": "estilo_duelista--1--defensa-habil,estilo_duelista--1--secuencia-de-ataques,estilo_duelista--1--truco-de-combate,estilo_duelista--2--atrapar-arma,estilo_duelista--2--ataque-torbellino,estilo_duelista--2--persecucion,estilo_duelista--3--tajo-aereo,estilo_duelista--3--combo-mortal,estilo_duelista--3--parada-superior,estilo_duelista--4--maestria-de-arma,estilo_duelista--4--contrataque,estilo_duelista--4--filo-imperceptible,estilo_duelista--5--muerte-por-mil-cortes,estilo_duelista--5--partir-montanas,estilo_duelista--5--proyeccion-de-chi"
     },
     {
       "id": "mente_desencadenada",
@@ -222,7 +217,15 @@
         }
       ]
     },
-    "mainHand": {},
+    "mainHand": {
+      "ep": 1,
+      "eqab": "cadena",
+      "name": "Cadena",
+      "styles": [
+        "duelo",
+        "asesino"
+      ]
+    },
     "secondHand": {},
     "head": {},
     "bag": []

@@ -1,0 +1,62 @@
+# English data: after a push that changes the Spanish data or the translation settings,
+# translate what changed (website_new/translation/translate.py) and commit website_new/data_en/.
+# Needs the repository secret ANTHROPIC_API_KEY (Settings → Secrets and variables → Actions).
+# The commit is made with GITHUB_TOKEN, so it does not start this workflow again.
+name: Translate data to English
+
+on:
+  push:
+    branches: ["website_new", "master"]
+    paths:
+      - "website_new/data/**.json"
+      - "website_new/translation/glossary.json"
+      - "website_new/translation/overrides.json"
+      - "website_new/translation/config.json"
+      - "website_new/translation/translate.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# one run per branch at a time; a newer push waits and then translates everything still missing
+concurrency:
+  group: translate-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the Anthropic SDK
+        run: pip install "anthropic>=2.14"
+
+      - name: Translate
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python website_new/translation/translate.py
+
+      - name: Commit the English data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add website_new/data_en website_new/translation/memory.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Translate data to English"
+          # the editors may have pushed meanwhile: rebase onto them (they never touch these files)
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
