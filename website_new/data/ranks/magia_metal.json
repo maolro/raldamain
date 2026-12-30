@@ -144,9 +144,8 @@
           "cost": "1 Acción, 2 chi",
           "range": "Medio",
           "duration": "Instantáneo",
-          "crit": "El objetivo sufre Herido-2.",
-          "desc": "Clavas o tensas el metal que ya porta un objetivo, convirtiendo su propia armadura o arma en su perdición. Un objetivo que lleve un objeto de metal clavado o armadura metálica debe superar un tiro de salvación de Voluntad o sufre 3d8 + SAB/CAR daño Perforante que ignora su defensa, Herido-1 y sangrado.",
-          "empower": "Afecta a un objetivo adicional que lleve metal en distancia media del primero."
+          "desc": "Un objetivo que lleve un objeto de metal clavado o armadura metálica debe superar un tiro de salvación de Voluntad o sufre 3d8 + SAB/CAR daño Fuerza y Herido I. No afecta a seres incorpóreos.",
+          "empower": "Afecta a un objetivo adicional que lleve metal encima, o aumenta el daño por un dado."
         },
         {
           "name": "Ferrokinesia",
@@ -155,11 +154,11 @@
             "Duradera",
             "Agarre"
           ],
-          "desc": "Un objetivo con armadura metálica o cantidad suficiente de metal clavado queda enredado y debe tener éxito en un tiro de salvación Físico o queda Agarrado. Mientras esté agarrado, puedes moverlo un paso como Acción o Reacción para que reciba ataques dirigidos contra ti o emplee Acciones que no supongan un coste (como moverse o hacer ataques básicos). El afectado podrá repetir el tiro gastando una Acción para intentar escapar.",
+          "desc": "Un objetivo con armadura metálica o cantidad suficiente de metal clavado queda enredado y debe tener éxito en un tiro de salvación Físico o queda Agarrado. Mientras esté agarrado, puedes moverlo un paso como Acción o Reacción para que reciba ataques dirigidos contra ti. El afectado podrá repetir el tiro gastando una Acción para intentar escapar.",
           "cost": "1 Acción/Reacción, 2 Chi",
           "duration": "Concentración",
           "range": "Medio",
-          "empower": "Afecta a un objetivo adicional con esta habilidad"
+          "empower": "Afecta a un objetivo adicional que puedas alcanzar."
         }
       ]
     },
