@@ -64,7 +64,7 @@
       "draft": false,
       "abilities": [
         {
-          "name": "Difícil de Matar",
+          "name": "Duro de Pelar",
           "tags": [
             "Innata",
             "Pasiva"
@@ -160,7 +160,7 @@
       "draft": true,
       "abilities": [
         {
-          "name": "Sanación Rápida",
+          "name": "Imposible de Matar",
           "tags": [
             "Innata",
             "Pasiva",
