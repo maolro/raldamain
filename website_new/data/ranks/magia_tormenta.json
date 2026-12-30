@@ -131,17 +131,16 @@
           "cost": "2 Acciones, 2 Chi",
           "area": "Radio grande",
           "duration": "Concentración",
-          "desc": "Cargas el aire a tu alrededor de electricidad estática, desatando una tormenta contenida. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Tormenta y recibes un dado de daño adicional en tus ataques. Puedes lanzar hechizos de Tormenta contra cualquier punto dentro del área afectada, haciendo así que los rayos caigan directamente del cielo y no pueden ser bloqueados por barreras o muros."
+          "desc": "Cargas el aire a tu alrededor de electricidad estática, desatando una tormenta contenida. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Tormenta y recibes un dado de daño adicional en tus ataques. Además, puedes lanzar hechizos de Tormenta contra cualquier punto dentro del área afectada, haciendo así que los rayos caigan directamente del cielo y no pueden ser bloqueados por barreras o muros."
         },
         {
-          "name": "Velocidad del Rayo",
+          "name": "Jinete del Relámpago",
           "tags": [
             "Tormenta",
             "Reacción",
             "Eléctrico"
           ],
-          "cost": "1 Reacción, 1 chi",
-          "duration": "Instantáneo",
+          "cost": "1 Reacción, 1 Chi",
           "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande.",
           "empower": "Al reaparecer, realizas un ataque de Toque Chispeante gratuito contra un objetivo adyacente."
         },
@@ -152,12 +151,11 @@
             "Ataque",
             "Área"
           ],
-          "cost": "1 Acción, 2 chi",
+          "cost": "1 Acción, 2 Chi",
           "duration": "Instantáneo",
-          "crit": "Los afectados quedan con Aturdido-2 durante una ronda.",
-          "empower": "Aumenta el área de efecto de este hechizo por un paso y el daño por un dado adicional, o ataca de nuevo a todas las criaturas en el área afectada.",
+          "empower": "Aumenta el daño por un dado adicional y el área por un paso, o lanza de nuevo este hechizo sin la necesidad de pagar chi. ",
           "area": "Esfera pequeña",
-          "desc": "Crea una explosión centrada en ti que inflige 3d8 + CAR daño Eléctrico y Sónico al impactar y ensordece durante una ronda.Todos los objetivos con armadura metálica solo podrán defenderse con un tiro de Voluntad."
+          "desc": "Crea una explosión centrada en ti que provoca 3d8 + CAR daño Eléctrico. Todos los objetivos con armadura metálica solo podrán defenderse con un tiro de salvación de Voluntad."
         }
       ]
     },
