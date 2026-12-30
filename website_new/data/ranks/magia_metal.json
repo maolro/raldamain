@@ -70,7 +70,6 @@
       "rank": "II",
       "title": "Rango II",
       "draft": false,
-      "passive": "Aumenta tu estadística de Destreza por 1.",
       "abilities": [
         {
           "name": "Nube de Cuchillas",
@@ -80,9 +79,8 @@
             "Área",
             "Duradera"
           ],
-          "cost": "1 Acción, 1 chi",
+          "cost": "1 Acción, 1 Chi",
           "area": "Esfera pequeña",
-          "duration": "Concentración",
           "empower": "Mantienes este efecto durante el resto de la ronda, pudiendo atacar con ella a cada objetivo que entre en su posición por primera vez.",
           "range": "Medio",
           "damage": "2d6 + SAB/CAR",
@@ -115,6 +113,18 @@
       "passive": "Todos tus hechizos de Metal sustituyen sus dados de daño por d8.",
       "abilities": [
         {
+          "name": "Maestría del Metal",
+          "tags": [
+            "Metal",
+            "Duradera",
+            "Mejora"
+          ],
+          "cost": "2 Acciones, 2 chi",
+          "duration": "Concentración",
+          "desc": "Amplías tu dominio sobre el metal cercano, agudizando tu control hasta la perfección. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Metal y recibes un dado de daño adicional en tus ataques. Puedes atacar con objetos metálicos contra cualquier punto que puedas ver a distancia lejana.",
+          "empower": "Reduce el coste en acciones del siguiente hechizo de Metal en 1 (mínimo 1)."
+        },
+        {
           "name": "Espina Metálica",
           "tags": [
             "Metal",
@@ -129,28 +139,17 @@
           "empower": "Afecta a un objetivo adicional que lleve metal en distancia media del primero."
         },
         {
-          "name": "Maestría del Metal",
+          "name": "Ferrokinesia",
           "tags": [
             "Metal",
             "Duradera",
-            "Mejora"
+            "Agarre"
           ],
-          "cost": "2 Acciones, 2 chi",
+          "desc": "Un objetivo con armadura metálica o cantidad suficiente de metal clavado queda enredado y debe tener éxito en un tiro de salvación Físico o queda Agarrado. Mientras esté agarrado, puedes moverlo un paso como Acción o Reacción para que reciba ataques dirigidos contra ti o emplee Acciones que no supongan un coste (como moverse o hacer ataques básicos). El afectado podrá repetir el tiro gastando una Acción para intentar escapar.",
+          "cost": "1 Acción/Reacción, 2 Chi",
           "duration": "Concentración",
-          "desc": "Amplías tu dominio sobre el metal cercano, agudizando tu control hasta la perfección. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Metal y recibes un dado de daño adicional en tus ataques. Puedes atacar con objetos metálicos contra cualquier punto que puedas ver a distancia lejana.",
-          "empower": "Reduce el coste en acciones del siguiente hechizo de Metal en 1 (mínimo 1)."
-        },
-        {
-          "name": "Hilos de Acero",
-          "tags": [
-            "Metal",
-            "Duradera",
-            "Mejora"
-          ],
-          "cost": "1 Acción, 2 chi",
-          "duration": "Concentración",
-          "desc": "Manifiestas hilos de acero que se extienden desde tus manos. Puedes engancharte a cualquier superficie sólida o volante a distancia media para desplazarte por el entorno, obteniendo velocidad de vuelo igual a tu velocidad base y Ventaja en tus tiros de Esquiva. Como acción, puedes atacar a un objetivo a distancia media con los hilos, haciendo así que quede enredado y cuente como si estuviera rodeado de metal a efectos de tus hechizos.",
-          "empower": "Enreda a un objetivo adicional u obtienes +10 a un tiro de Esquiva y vuelas un paso."
+          "range": "Medio",
+          "empower": "Afecta a un objetivo adicional con esta habilidad"
         }
       ]
     },
@@ -158,7 +157,6 @@
       "rank": "IV",
       "title": "Rango IV",
       "draft": true,
-      "passive": "Aumenta tu estadística de Carisma por 1.",
       "abilities": [
         {
           "name": "Armadura de Hierro",
@@ -167,9 +165,9 @@
             "Defensivo",
             "Duradera"
           ],
-          "cost": "2 acciones, 2 chi",
+          "cost": "2 Acciones, 2 Chi",
           "duration": "Concentración",
-          "desc": "Te recubres de placas de hierro y acero que te otorga contadores de escudo iguales a tu Rango. Cada vez que gastes un contador de escudo por un ataque cuerpo a cuerpo, puedes infligir 2d8 daño Cortante al atacante (máximo 6d8). Si esta reducción anula el daño por completo, el arma del atacante queda rota. ",
+          "desc": "Te cubres de placas de hierro y acero que te otorgan RANGO contadores de escudoo. Cada vez que gastes un contador de escudo por un ataque cuerpo a cuerpo, puedes infligir 2d8 daño Cortante al atacante (máximo 6d8). Si esta reducción anula el daño por completo, el arma del atacante queda rota. ",
           "empower": "Recuperas la mitad de tus contadores de escudo (redondeando hacia abajo). "
         },
         {
@@ -180,26 +178,23 @@
             "Área",
             "Duradera"
           ],
-          "cost": "2 acciones, 2 chi",
+          "cost": "2 Acciones, 2 Chi",
           "area": "Radio Medio",
           "duration": "Instantáneo",
-          "crit": "Los afectados sufren Herido-1.",
-          "desc": "Genera un pulso magnético que destruye todos los objetos metálicos en el área afectada y ocasiona el efecto de estado roto a los objetos mágicos de ese material que no sean artefactos. Aquellos que estén llevando objetos que se van a romper deben tener éxito en un tiro de salvación Físico o sufren 3d8 + SAB/CAR daño Perforante y se les clavan fragmentos de metal.",
-          "empower": "Aumenta el radio por un paso y el daño de la fragmentación por un dado adicional."
+          "desc": "Genera un pulso magnético que destruye todos los objetos metálicos en el área afectada y ocasiona el efecto de estado Roto a los objetos mágicos hechos de metal (esto no afecta a artefactos). Aquellos que estén llevando objetos que se van a romper deben tener éxito en un tiro de salvación Físico o sufren 3d8 + SAB/CAR daño Perforante y se les clavan fragmentos de metal, sufriendo Herido I.",
+          "empower": "Aumenta el radio por un paso y el daño de fragmentación por un dado adicional."
         },
         {
-          "name": "Ferrokinesia",
+          "name": "Hilos de Acero",
           "tags": [
             "Metal",
             "Duradera",
-            "Agarre"
+            "Mejora"
           ],
-          "desc": "Un objetivo con armadura metálica o cantidad suficiente de metal clavado queda enredado y debe tener éxito en un tiro de salvación Físico o queda agarrado. Mientras esté agarrado puedes moverlo un paso como Acción o Reacción para que reciba ataques dirigidos contra ti o emplee Acciones que no supongan un coste (como moverse o hacer ataques básicos). El afectado podrá repetir el tiro gastando una Acción para intentar escapar.",
-          "cost": "1 Acción/Reacción, 2 chi",
+          "cost": "1 Acción, 2 Chi",
           "duration": "Concentración",
-          "crit": "El objetivo queda agarrado",
-          "range": "Medio",
-          "empower": "Afecta a un objetivo adicional con esta habilidad"
+          "desc": "Manifiestas hilos de acero que se extienden desde tus manos. Puedes engancharte a cualquier superficie sólida o volante a distancia media para desplazarte por el entorno, obteniendo velocidad de vuelo igual a tu velocidad base. Como acción, puedes atacar a un objetivo a distancia media con los hilos, haciendo así que quede enredado y cuente como si estuviera rodeado de metal a efectos de tus hechizos.",
+          "empower": "Enreda a un objetivo adicional u obtienes +10 a un tiro de Esquiva y vuelas un paso."
         }
       ]
     },
@@ -217,12 +212,12 @@
             "Área",
             "Físico"
           ],
-          "cost": "2 acciones, 3 chi",
+          "cost": "2 Acciones, 3 Chi",
           "area": "Radio grande",
-          "duration": "Instantáneo",
-          "crit": "Los afectados sufren Herido-3 y sangrado grave.",
-          "desc": "Desatas una tempestad de fragmentos metálicos que inflige 5d10 + SAB/CAR daño Cortante o Perforante a todos los que alcance, Herido-2 y sangrado. Los proyectiles quedan clavados en el terreno, creando terreno difícil, y la armadura metálica de los afectados queda dañada, reduciendo su efectividad hasta ser reparada.",
-          "empower": "Vuelve a atacar el mismo área o amplía el radio un paso."
+          "desc": "Los proyectiles quedan clavados en el terreno, creando terreno difícil, y provoca Roto I a la armadura de los objetivos.",
+          "damage": "5d10 + SAB/CAR",
+          "damage_type": "Cortante/Perforante",
+          "empower": "Aumenta el daño por un dado o haz un segundo ataque con este hechizo al mismo área."
         },
         {
           "name": "Polvo Metálico",
@@ -232,25 +227,12 @@
             "Área",
             "Duradera"
           ],
-          "cost": "2 acciones, 3 chi",
+          "cost": "2 Acciones, 3 chi",
           "range": "Medio",
           "area": "Esfera mediana",
           "duration": "Concentración",
-          "desc": "Crea una nube de partículas de metal que otorga ocultamiento y ciega a todos en ella. Cada objetivo que se encuentre ahí debe tener éxito en un tiro de Voluntad o sufre 3d10 + SAB/CAR daño Perforante que ignora defensa y el metal entrará en su cuerpo, haciendo así que cuenten como si llevasen armadura metálica además de estar enfermados una ronda. Este efecto permanecerá hasta que pierdas la concentración y puedes reactivarlo gastando una acción. ",
-          "empower": "Aumenta el tamaño un paso y el daño por un dado.",
-          "crit": "Los afectados sufren Enfermado-1 durante una ronda."
-        },
-        {
-          "tags": [
-            "Metal",
-            "Reacción",
-            "Duradera"
-          ],
-          "cost": "1 Acción/Reacción, 2 chi",
-          "duration": "Una ronda",
-          "desc": "Te transformas en metal líquido y fluido. Obtienes Inmunidad a efectos Físicos no mágicos, Agarres, Mentales y Aflicciones, pero pierdes toda tu Defensa y recibes Vulnerabilidad a daño Eléctrico y Ácido. Solo puedes emplear Magia de Metal mientras estés en esta forma. Esta habilidad puede emplearse como reacción para evitar automáticamente un efecto.",
-          "empower": "Extiende este efecto durante una ronda adicional.",
-          "name": "Metal Líquido"
+          "desc": "Crea una nube de partículas de metal que otorga ocultamiento y ciega a todos en ella. Cada objetivo que se encuentre ahí debe tener éxito en un tiro de salvación de Voluntad o sufre 3d10 + SAB/CAR daño Fuerza y el metal entrará en su cuerpo, haciendo así que cuenten como si llevasen armadura metálica además de estar enfermados una ronda. Este efecto permanecerá hasta que pierdas la concentración y puedes reactivarlo gastando una acción. ",
+          "empower": "Aumenta el tamaño un paso y el daño por un dado."
         }
       ]
     },
@@ -258,7 +240,6 @@
       "rank": "VI",
       "title": "Rango VI",
       "draft": true,
-      "passive": "Aumenta tu estadística de Carisma por 1.",
       "abilities": [
         {
           "name": "Forma Elemental",
