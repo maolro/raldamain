@@ -210,7 +210,7 @@
     {
       "rank": "V",
       "title": "Rango V",
-      "draft": true,
+      "draft": false,
       "passive": "Todos tus hechizos de Metal sustituyen sus dados de daño por d10.",
       "abilities": [
         {
