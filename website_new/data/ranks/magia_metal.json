@@ -122,7 +122,17 @@
           "cost": "2 Acciones, 2 chi",
           "duration": "Concentración",
           "desc": "Amplías tu dominio sobre el metal cercano, agudizando tu control hasta la perfección. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Metal y recibes un dado de daño adicional en tus ataques. Puedes atacar con objetos metálicos contra cualquier punto que puedas ver a distancia lejana.",
-          "empower": "Reduce el coste en acciones del siguiente hechizo de Metal en 1 (mínimo 1)."
+          "empower": "Reduce el coste en acciones del siguiente hechizo de Metal en 1 (mínimo 1).",
+          "toggle": {
+            "label": "Maestría del Metal",
+            "damage": "+1 dado",
+            "damage_tags": [
+              "Metal"
+            ],
+            "adv_tags": [
+              "Metal"
+            ]
+          }
         },
         {
           "name": "Espina Metálica",
