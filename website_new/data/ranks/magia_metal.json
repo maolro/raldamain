@@ -271,9 +271,28 @@
             "Mejora",
             "Duradera"
           ],
-          "cost": "1 acción, 5 chi",
+          "cost": "1 Acción, 5 Chi",
           "duration": "Seis rondas",
-          "desc": "Obtienes +40 Vitalidad temporal. Tus estadísticas físicas y SAB/CAR pasan a 12, tu Defensa base pasa a ser 20 y añades +1 dado de daño a tus hechizos. Obtienes Inmunidad a Aflicciones y efectos de Toque, y tienes activos los hechizos Hilos de Acero y Armadura de Hierro, recibiendo así velocidad de vuelo igual a tu velocidad base, Ventaja en Esquiva y contadores de escudo iguales a tu Rango. Tus hechizos de Magia de Metal de Rango III o menos no te costarán chi para ser lanzados."
+          "desc": "Obtienes 6 Impactos Temporales y seis Contadores de Escudo. Tus estadísticas físicas, SAB y CAR pasan a 12, aumentas tus umbrales por RANGO+2 y tienes activo el hechizo Maestría del Metal. Además, recibes velocidad de vuelo 2 y tus hechizos de Magia de Metal de Rango III o menos no te costarán chi para ser lanzados.",
+          "toggle": {
+            "label": "Forma Elemental",
+            "damage": "+1 dado",
+            "damage_tags": [
+              "Metal"
+            ],
+            "adv_tags": [
+              "Metal"
+            ],
+            "stat_min": 12,
+            "stat_min_list": [
+              "str",
+              "dex",
+              "con",
+              "wis",
+              "cha"
+            ],
+            "ce": 6
+          }
         }
       ]
     }
