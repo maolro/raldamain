@@ -60,7 +60,7 @@
     "image": "mente_desencadenada.jpg",
     "description": "Conectas tu mente con un plano superior para alcanzar un estado cognitivo absoluto. Obtienes poderes psíquicos y resistencia mental a costa de tu propia cordura.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "rastrear",
