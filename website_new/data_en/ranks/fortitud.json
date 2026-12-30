@@ -1,0 +1,185 @@
+{
+  "id": "fortitud",
+  "title": "Fortitude",
+  "category": "Combate",
+  "draft": true,
+  "image": "fortitud.jpg",
+  "stats": [
+    "Constitución",
+    "Chi"
+  ],
+  "description": "Tu resistencia física es superior a la media. Eres capaz de soportar climas adversos, resistir el dolor y seguir luchando cuando otros caerían.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Constitución superior:</strong> Bonificador de (Rango + 1) en tiros defensivos de CON.",
+    "<strong>Absolutamente innato:</strong> No puede ser suprimido o contrarrestado."
+  ],
+  "rules_refs": [
+    "Contadores de Escudo (ver manual_core.md § Valores Defensivos)",
+    "Resistencias e Inmunidades (ver manual_core.md § El Combate)"
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Armadura Natural",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aumenta todos sus umbrales por RANGO+1 (ya incluido).",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "General"
+            }
+          ]
+        },
+        {
+          "name": "Segundo Aliento",
+          "tags": [
+            "Innata",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "desc": "Aumenta sus umbrales por RANGO+2 contra el siguiente ataque que recibas o reduces un efecto de estado por un paso.",
+          "toggle": {
+            "label": "Segundo Aliento",
+            "umbrales": [
+              {
+                "value": "RANGO+2",
+                "categories": "General"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Difícil de Matar",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Ventaja en tiros de salvación de Voluntad y puedes seguir actuando una vez caigas a 0 impactos, solo muriendo o cayendo inconsciente cuando acabe la ronda.",
+          "saves": [
+            "Voluntad"
+          ]
+        },
+        {
+          "name": "Constitución Férrea",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes aumenta tu umbral al daño Necrótico y Veneno por RANGO + 2, y todo veneno, herida o enfermedad que recibas tardará una ronda adicional en hacer efecto.",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Necrótico, Veneno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Resiliencia",
+          "tags": [
+            "Innata",
+            "Reacción"
+          ],
+          "desc": "Divide la cantidad de impactos recibidos por un ataque a la mitad, redondeando hacia abajo.",
+          "cost": "1 Reacción, 1 Chi"
+        },
+        {
+          "name": "Muro Viviente",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes RANGO contadores de escudo, los cuales permanecerán activos durante el resto del combate.",
+          "cost": "2 Acciones, 2 Chi",
+          "toggle": {
+            "label": "Muro Viviente",
+            "ce": "Rango"
+          },
+          "empower": "Recupera la mitad de sus contadores de escudo (redondeando hacia abajo)"
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Regeneración Rápida",
+          "tags": [
+            "Innata",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "desc": "Recuperas inmediatamente un impacto o te curas de un efecto de estado entre Herido, Fatigado, Ralentizado o Enfermado.",
+          "empower": "Recupera un impacto adicional o te curas de otro efecto.",
+          "toggle": {
+            "label": "Muro Viviente",
+            "ce": "rango"
+          }
+        },
+        {
+          "name": "Resistir los Elementos",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aumenta tus Umbrales al daño Fuego, Frío, Eléctrico, Sónico y Ácido por RANGO + 2. ",
+          "umbrales": [
+            {
+              "value": "RANGO+2",
+              "categories": "Fuego, Frío, Eléctrico, Sónico, Ácido"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Sanación Rápida",
+          "tags": [
+            "Innata",
+            "Pasiva",
+            "Sanación"
+          ],
+          "desc": "Al inicio de tu turno, recuperas (Rango + 2) de Vitalidad. Si tienes Herido (permanente), en su lugar reduces su nivel en un paso.",
+          "empower": "Reduce el nivel de Herido (permanente) (no crítica) en un paso."
+        },
+        {
+          "name": "Una Última Resistencia",
+          "tags": [
+            "Innata",
+            "Sanación"
+          ],
+          "cost": "3 chi",
+          "desc": "Al caer a 0 PV, recuperas toda tu Vitalidad y la mitad de tus PV máximos. Usos por descanso largo: 1."
+        }
+      ]
+    }
+  ]
+}

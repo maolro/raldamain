@@ -1,0 +1,1398 @@
+{
+  "id": "elfos",
+  "name": "Elfos",
+  "description": "",
+  "format": "{name} {surname}",
+  "names": [
+    {
+      "name": "Aaltheon",
+      "gender": "m",
+      "meaning": "«hijo de las olas» · élfico"
+    },
+    {
+      "name": "Aethvel",
+      "gender": "m",
+      "meaning": "«hermano del vínculo del alma» · élfico"
+    },
+    {
+      "name": "Afonael",
+      "gender": "m",
+      "meaning": "«el del río» · élfico"
+    },
+    {
+      "name": "Amuel",
+      "gender": "m",
+      "meaning": "«el del alba» · élfico"
+    },
+    {
+      "name": "Arnion",
+      "gender": "m",
+      "meaning": "«hijo del bosque antiguo» · élfico"
+    },
+    {
+      "name": "Arvoth",
+      "gender": "m",
+      "meaning": "«el de gran dignidad» · élfico"
+    },
+    {
+      "name": "Aurivel",
+      "gender": "m",
+      "meaning": "«hermano del oro» · élfico"
+    },
+    {
+      "name": "Belentil",
+      "gender": "m",
+      "meaning": "«el brillante» · élfico arcaico"
+    },
+    {
+      "name": "Branuil",
+      "gender": "m",
+      "meaning": "«cuervo de la brisa» · élfico"
+    },
+    {
+      "name": "Calonmel",
+      "gender": "m",
+      "meaning": "«el de corazón y mente» · élfico"
+    },
+    {
+      "name": "Caneldos",
+      "gender": "m",
+      "meaning": "«el de las melodías» · élfico"
+    },
+    {
+      "name": "Derwain",
+      "gender": "m",
+      "meaning": "«roble sereno» · élfico"
+    },
+    {
+      "name": "Eiravel",
+      "gender": "m",
+      "meaning": "«hermano de la nevada» · élfico"
+    },
+    {
+      "name": "Eiru",
+      "gender": "m",
+      "meaning": "«luz interior» · élfico"
+    },
+    {
+      "name": "Eirvel",
+      "gender": "m",
+      "meaning": "«hermano de la luz interior» · élfico"
+    },
+    {
+      "name": "Elaivel",
+      "gender": "m",
+      "meaning": "«hermano del aliento» · élfico"
+    },
+    {
+      "name": "Glasvel",
+      "gender": "m",
+      "meaning": "«hermano del azul» · élfico"
+    },
+    {
+      "name": "Haeain",
+      "gender": "m",
+      "meaning": "«el plateado» · élfico"
+    },
+    {
+      "name": "Halvadel",
+      "gender": "m",
+      "meaning": "«el de la escarcha» · élfico"
+    },
+    {
+      "name": "Haradel",
+      "gender": "m",
+      "meaning": "«el gris» · élfico"
+    },
+    {
+      "name": "Helvuar",
+      "gender": "m",
+      "meaning": "«guardián del sol» · élfico"
+    },
+    {
+      "name": "Ilmavel",
+      "gender": "m",
+      "meaning": "«hermano del aire» · élfico"
+    },
+    {
+      "name": "Iltar",
+      "gender": "m",
+      "meaning": "«el del atardecer» · élfico"
+    },
+    {
+      "name": "Ilvaren",
+      "gender": "m",
+      "meaning": "«guardián del aire» · élfico"
+    },
+    {
+      "name": "Jaalor",
+      "gender": "m",
+      "meaning": "«señor del hielo» · élfico"
+    },
+    {
+      "name": "Jarvion",
+      "gender": "m",
+      "meaning": "«hijo del lago» · élfico"
+    },
+    {
+      "name": "Jolvar",
+      "gender": "m",
+      "meaning": "«guardián de la corriente» · élfico"
+    },
+    {
+      "name": "Jotsar",
+      "gender": "m",
+      "meaning": "«el del cisne» · élfico"
+    },
+    {
+      "name": "Kaentel",
+      "gender": "m",
+      "meaning": "«el arpista» · élfico"
+    },
+    {
+      "name": "Kaislin",
+      "gender": "m",
+      "meaning": "«el que se dobla como el junco» · élfico"
+    },
+    {
+      "name": "Karthion",
+      "gender": "m",
+      "meaning": "«hijo del oso» · élfico"
+    },
+    {
+      "name": "Kelain",
+      "gender": "m",
+      "meaning": "«reflejo de la luna» · élfico"
+    },
+    {
+      "name": "Kesiar",
+      "gender": "m",
+      "meaning": "«el del verano» · élfico"
+    },
+    {
+      "name": "Kevaleth",
+      "gender": "m",
+      "meaning": "«el de las primaveras» · élfico"
+    },
+    {
+      "name": "Kiveth",
+      "gender": "m",
+      "meaning": "«el de las piedras» · élfico"
+    },
+    {
+      "name": "Koivel",
+      "gender": "m",
+      "meaning": "«el del abedul» · élfico"
+    },
+    {
+      "name": "Koskar",
+      "gender": "m",
+      "meaning": "«el de los rápidos» · élfico"
+    },
+    {
+      "name": "Kotkar",
+      "gender": "m",
+      "meaning": "«el del águila» · élfico"
+    },
+    {
+      "name": "Kultaren",
+      "gender": "m",
+      "meaning": "«nacido del ámbar» · élfico"
+    },
+    {
+      "name": "Kunvar",
+      "gender": "m",
+      "meaning": "«guardián de la luna» · élfico"
+    },
+    {
+      "name": "Kunvel",
+      "gender": "m",
+      "meaning": "«hermano de la luna» · élfico"
+    },
+    {
+      "name": "Laasken",
+      "gender": "m",
+      "meaning": "«el del valle» · élfico"
+    },
+    {
+      "name": "Lainaur",
+      "gender": "m",
+      "meaning": "«espuma dorada» · élfico"
+    },
+    {
+      "name": "Laorvel",
+      "gender": "m",
+      "meaning": "«hermano del corazón del bosque» · élfico"
+    },
+    {
+      "name": "Larnaval",
+      "gender": "m",
+      "meaning": "«el del gran árbol» · élfico"
+    },
+    {
+      "name": "Laulin",
+      "gender": "m",
+      "meaning": "«el que canta» · élfico"
+    },
+    {
+      "name": "Linnuvien",
+      "gender": "m",
+      "meaning": "«pájaro del remanso» · élfico"
+    },
+    {
+      "name": "Llhoerion",
+      "gender": "m",
+      "meaning": "«hijo del plenilunio» · élfico"
+    },
+    {
+      "name": "Luenvain",
+      "gender": "m",
+      "meaning": "«arroyo sereno» · élfico"
+    },
+    {
+      "name": "Lughain",
+      "gender": "m",
+      "meaning": "«el luminoso» · élfico arcaico"
+    },
+    {
+      "name": "Luneth",
+      "gender": "m",
+      "meaning": "«el de las nieves» · élfico"
+    },
+    {
+      "name": "Meldar",
+      "gender": "m",
+      "meaning": "«el de la estrella» · élfico"
+    },
+    {
+      "name": "Merivel",
+      "gender": "m",
+      "meaning": "«hermano del mar abierto» · élfico"
+    },
+    {
+      "name": "Merunvel",
+      "gender": "m",
+      "meaning": "«hermano de la marea» · élfico"
+    },
+    {
+      "name": "Metsavel",
+      "gender": "m",
+      "meaning": "«hermano de la espesura» · élfico"
+    },
+    {
+      "name": "Morval",
+      "gender": "m",
+      "meaning": "«luz del mar» · élfico"
+    },
+    {
+      "name": "Naelvar",
+      "gender": "m",
+      "meaning": "«guardián de la mente» · élfico"
+    },
+    {
+      "name": "Nantovel",
+      "gender": "m",
+      "meaning": "«hermano de la cañada» · élfico"
+    },
+    {
+      "name": "Nuadan",
+      "gender": "m",
+      "meaning": "«el que alcanza» · élfico arcaico"
+    },
+    {
+      "name": "Nuithar",
+      "gender": "m",
+      "meaning": "«el de la noche» · élfico"
+    },
+    {
+      "name": "Oigeth",
+      "gender": "m",
+      "meaning": "«el de la justicia» · élfico"
+    },
+    {
+      "name": "Omand",
+      "gender": "m",
+      "meaning": "«el consciente» · élfico"
+    },
+    {
+      "name": "Paivan",
+      "gender": "m",
+      "meaning": "«el del día» · élfico"
+    },
+    {
+      "name": "Pilavel",
+      "gender": "m",
+      "meaning": "«hermano de las nubes» · élfico"
+    },
+    {
+      "name": "Pilhar",
+      "gender": "m",
+      "meaning": "«el del serbal» · élfico"
+    },
+    {
+      "name": "Puhnor",
+      "gender": "m",
+      "meaning": "«señor de los árboles» · élfico"
+    },
+    {
+      "name": "Rahvel",
+      "gender": "m",
+      "meaning": "«hermano del pueblo» · élfico"
+    },
+    {
+      "name": "Rantaval",
+      "gender": "m",
+      "meaning": "«el de la orilla» · élfico"
+    },
+    {
+      "name": "Revon",
+      "gender": "m",
+      "meaning": "«el de la aurora» · élfico"
+    },
+    {
+      "name": "Rhosvel",
+      "gender": "m",
+      "meaning": "«hermano del brezal» · élfico"
+    },
+    {
+      "name": "Rundel",
+      "gender": "m",
+      "meaning": "«el de las runas» · élfico"
+    },
+    {
+      "name": "Saarion",
+      "gender": "m",
+      "meaning": "«hijo de la isla» · élfico"
+    },
+    {
+      "name": "Sammelin",
+      "gender": "m",
+      "meaning": "«el que crece como el musgo» · élfico"
+    },
+    {
+      "name": "Sateron",
+      "gender": "m",
+      "meaning": "«nacido de la lluvia» · élfico"
+    },
+    {
+      "name": "Seruvel",
+      "gender": "m",
+      "meaning": "«hermano del lucero» · élfico"
+    },
+    {
+      "name": "Sielvain",
+      "gender": "m",
+      "meaning": "«alma serena» · élfico"
+    },
+    {
+      "name": "Sielvarren",
+      "gender": "m",
+      "meaning": "«guardián de las almas» · élfico"
+    },
+    {
+      "name": "Susael",
+      "gender": "m",
+      "meaning": "«el del lobo» · élfico"
+    },
+    {
+      "name": "Syksel",
+      "gender": "m",
+      "meaning": "«el del otoño» · élfico"
+    },
+    {
+      "name": "Tahijar",
+      "gender": "m",
+      "meaning": "«lago de los astros» · élfico"
+    },
+    {
+      "name": "Tahtion",
+      "gender": "m",
+      "meaning": "«hijo de los astros» · élfico"
+    },
+    {
+      "name": "Taivalor",
+      "gender": "m",
+      "meaning": "«señor de las travesías» · élfico"
+    },
+    {
+      "name": "Taivoren",
+      "gender": "m",
+      "meaning": "«nacido del cielo» · élfico"
+    },
+    {
+      "name": "Talvion",
+      "gender": "m",
+      "meaning": "«hijo del invierno» · élfico"
+    },
+    {
+      "name": "Tanuul",
+      "gender": "m",
+      "meaning": "«fuego y brisa» · élfico"
+    },
+    {
+      "name": "Taran",
+      "gender": "m",
+      "meaning": "«el del trueno» · élfico arcaico"
+    },
+    {
+      "name": "Thalvar",
+      "gender": "m",
+      "meaning": "«el que cabalga el viento» · élfico"
+    },
+    {
+      "name": "Thalven",
+      "gender": "m",
+      "meaning": "«el ventoso» · élfico"
+    },
+    {
+      "name": "Thulion",
+      "gender": "m",
+      "meaning": "«hijo de la brisa» · élfico"
+    },
+    {
+      "name": "Tulvain",
+      "gender": "m",
+      "meaning": "«llama serena» · élfico"
+    },
+    {
+      "name": "Unel",
+      "gender": "m",
+      "meaning": "«el soñador» · élfico"
+    },
+    {
+      "name": "Usvel",
+      "gender": "m",
+      "meaning": "«el de la niebla» · élfico"
+    },
+    {
+      "name": "Vallien",
+      "gender": "m",
+      "meaning": "«el libre» · élfico"
+    },
+    {
+      "name": "Valoren",
+      "gender": "m",
+      "meaning": "«nacido de la luz» · élfico"
+    },
+    {
+      "name": "Vearnion",
+      "gender": "m",
+      "meaning": "«hijo de lo sagrado» · élfico"
+    },
+    {
+      "name": "Velmor",
+      "gender": "m",
+      "meaning": "«hermano del mar» · élfico"
+    },
+    {
+      "name": "Vesiron",
+      "gender": "m",
+      "meaning": "«nacido del agua» · élfico"
+    },
+    {
+      "name": "Vuorel",
+      "gender": "m",
+      "meaning": "«el del monte» · élfico"
+    },
+    {
+      "name": "Aaltia",
+      "gender": "f",
+      "meaning": "«la ola» · élfico"
+    },
+    {
+      "name": "Aamuviel",
+      "gender": "f",
+      "meaning": "«doncella del alba» · élfico"
+    },
+    {
+      "name": "Aarnia",
+      "gender": "f",
+      "meaning": "«la del bosque antiguo» · élfico"
+    },
+    {
+      "name": "Aethirna",
+      "gender": "f",
+      "meaning": "«la del vínculo del alma» · élfico"
+    },
+    {
+      "name": "Afonia",
+      "gender": "f",
+      "meaning": "«la del río» · élfico"
+    },
+    {
+      "name": "Amuna",
+      "gender": "f",
+      "meaning": "«el alba» · élfico"
+    },
+    {
+      "name": "Aranvesi",
+      "gender": "f",
+      "meaning": "«agua de plata» · élfico"
+    },
+    {
+      "name": "Arvenna",
+      "gender": "f",
+      "meaning": "«la digna» · élfico"
+    },
+    {
+      "name": "Auria",
+      "gender": "f",
+      "meaning": "«la de oro» · élfico"
+    },
+    {
+      "name": "Braneula",
+      "gender": "f",
+      "meaning": "«cuerva de la brisa» · élfico"
+    },
+    {
+      "name": "Caenelle",
+      "gender": "f",
+      "meaning": "«la cancioncilla» · élfico"
+    },
+    {
+      "name": "Calonna",
+      "gender": "f",
+      "meaning": "«la del corazón» · élfico"
+    },
+    {
+      "name": "Daenu",
+      "gender": "f",
+      "meaning": "«madre de las aguas» · élfico arcaico"
+    },
+    {
+      "name": "Derwia",
+      "gender": "f",
+      "meaning": "«la del roble» · élfico"
+    },
+    {
+      "name": "Eiranne",
+      "gender": "f",
+      "meaning": "«la de la nevada» · élfico"
+    },
+    {
+      "name": "Eirenviel",
+      "gender": "f",
+      "meaning": "«doncella de la luz interior» · élfico"
+    },
+    {
+      "name": "Elainna",
+      "gender": "f",
+      "meaning": "«cada aliento» · élfico"
+    },
+    {
+      "name": "Glasaine",
+      "gender": "f",
+      "meaning": "«la azul» · élfico"
+    },
+    {
+      "name": "Haepha",
+      "gender": "f",
+      "meaning": "«la del álamo temblón» · élfico"
+    },
+    {
+      "name": "Haephela",
+      "gender": "f",
+      "meaning": "«la de los álamos plateados» · élfico"
+    },
+    {
+      "name": "Hallaine",
+      "gender": "f",
+      "meaning": "«la escarcha» · élfico"
+    },
+    {
+      "name": "Helvesiel",
+      "gender": "f",
+      "meaning": "«doncella del agua soleada» · élfico"
+    },
+    {
+      "name": "Heulaine",
+      "gender": "f",
+      "meaning": "«la del sol» · élfico"
+    },
+    {
+      "name": "Ileria",
+      "gender": "f",
+      "meaning": "«la que busca más allá» · élfico"
+    },
+    {
+      "name": "Ilmaine",
+      "gender": "f",
+      "meaning": "«la del aire» · élfico"
+    },
+    {
+      "name": "Iltaine",
+      "gender": "f",
+      "meaning": "«la del atardecer» · élfico"
+    },
+    {
+      "name": "Iltaviel",
+      "gender": "f",
+      "meaning": "«doncella del atardecer» · élfico"
+    },
+    {
+      "name": "Jaekelle",
+      "gender": "f",
+      "meaning": "«la pequeña corriente» · élfico"
+    },
+    {
+      "name": "Jaelle",
+      "gender": "f",
+      "meaning": "«el carámbano» · élfico"
+    },
+    {
+      "name": "Jaervina",
+      "gender": "f",
+      "meaning": "«la del lago» · élfico"
+    },
+    {
+      "name": "Jathsenna",
+      "gender": "f",
+      "meaning": "«la del cisne» · élfico"
+    },
+    {
+      "name": "Kaislenna",
+      "gender": "f",
+      "meaning": "«la del junco» · élfico"
+    },
+    {
+      "name": "Kantela",
+      "gender": "f",
+      "meaning": "«el arpa» · élfico"
+    },
+    {
+      "name": "Kesaine",
+      "gender": "f",
+      "meaning": "«la del verano» · élfico"
+    },
+    {
+      "name": "Keukaine",
+      "gender": "f",
+      "meaning": "«la flor» · élfico"
+    },
+    {
+      "name": "Kevaita",
+      "gender": "f",
+      "meaning": "«la primavera» · élfico"
+    },
+    {
+      "name": "Koivenna",
+      "gender": "f",
+      "meaning": "«la del abedul» · élfico"
+    },
+    {
+      "name": "Koskaine",
+      "gender": "f",
+      "meaning": "«la de los rápidos» · élfico"
+    },
+    {
+      "name": "Kultaine",
+      "gender": "f",
+      "meaning": "«la del ámbar» · élfico"
+    },
+    {
+      "name": "Kunelle",
+      "gender": "f",
+      "meaning": "«la lunita» · élfico"
+    },
+    {
+      "name": "Kusenna",
+      "gender": "f",
+      "meaning": "«la del abeto» · élfico"
+    },
+    {
+      "name": "Kutela",
+      "gender": "f",
+      "meaning": "«la de la luna» · élfico"
+    },
+    {
+      "name": "Lainelle",
+      "gender": "f",
+      "meaning": "«la pequeña espuma» · élfico"
+    },
+    {
+      "name": "Laksia",
+      "gender": "f",
+      "meaning": "«la del valle» · élfico"
+    },
+    {
+      "name": "Laornia",
+      "gender": "f",
+      "meaning": "«corazón del bosque» · élfico"
+    },
+    {
+      "name": "Laulaine",
+      "gender": "f",
+      "meaning": "«la canción» · élfico"
+    },
+    {
+      "name": "Linnua",
+      "gender": "f",
+      "meaning": "«el pájaro» · élfico"
+    },
+    {
+      "name": "Lloeria",
+      "gender": "f",
+      "meaning": "«la del plenilunio» · élfico"
+    },
+    {
+      "name": "Luenna",
+      "gender": "f",
+      "meaning": "«el arroyo» · élfico"
+    },
+    {
+      "name": "Lumetta",
+      "gender": "f",
+      "meaning": "«la pequeña nieve» · élfico"
+    },
+    {
+      "name": "Lumiviel",
+      "gender": "f",
+      "meaning": "«doncella de la nieve» · élfico"
+    },
+    {
+      "name": "Mansia",
+      "gender": "f",
+      "meaning": "«la fresa silvestre» · élfico"
+    },
+    {
+      "name": "Maraine",
+      "gender": "f",
+      "meaning": "«la baya» · élfico"
+    },
+    {
+      "name": "Meldaine",
+      "gender": "f",
+      "meaning": "«la de la estrella» · élfico"
+    },
+    {
+      "name": "Meldaviel",
+      "gender": "f",
+      "meaning": "«doncella de las estrellas» · élfico"
+    },
+    {
+      "name": "Merivaine",
+      "gender": "f",
+      "meaning": "«el mar abierto en calma» · élfico"
+    },
+    {
+      "name": "Merunna",
+      "gender": "f",
+      "meaning": "«la marea» · élfico"
+    },
+    {
+      "name": "Metsaine",
+      "gender": "f",
+      "meaning": "«la de la espesura» · élfico"
+    },
+    {
+      "name": "Mielaine",
+      "gender": "f",
+      "meaning": "«la pensativa» · élfico"
+    },
+    {
+      "name": "Morvaina",
+      "gender": "f",
+      "meaning": "«el mar en calma» · élfico"
+    },
+    {
+      "name": "Nantelle",
+      "gender": "f",
+      "meaning": "«la pequeña cañada» · élfico"
+    },
+    {
+      "name": "Nuithanna",
+      "gender": "f",
+      "meaning": "«la de la noche» · élfico"
+    },
+    {
+      "name": "Oigenna",
+      "gender": "f",
+      "meaning": "«la justa» · élfico"
+    },
+    {
+      "name": "Omandia",
+      "gender": "f",
+      "meaning": "«la consciente» · élfico"
+    },
+    {
+      "name": "Paivia",
+      "gender": "f",
+      "meaning": "«la del día» · élfico"
+    },
+    {
+      "name": "Pihlaine",
+      "gender": "f",
+      "meaning": "«la del serbal» · élfico"
+    },
+    {
+      "name": "Pilvia",
+      "gender": "f",
+      "meaning": "«la nube» · élfico"
+    },
+    {
+      "name": "Rahvaine",
+      "gender": "f",
+      "meaning": "«la del pueblo» · élfico"
+    },
+    {
+      "name": "Rantaine",
+      "gender": "f",
+      "meaning": "«la de la orilla» · élfico"
+    },
+    {
+      "name": "Revona",
+      "gender": "f",
+      "meaning": "«la aurora» · élfico"
+    },
+    {
+      "name": "Rhosaine",
+      "gender": "f",
+      "meaning": "«la del brezal» · élfico"
+    },
+    {
+      "name": "Runelle",
+      "gender": "f",
+      "meaning": "«la pequeña runa» · élfico"
+    },
+    {
+      "name": "Rusenna",
+      "gender": "f",
+      "meaning": "«la rosa» · élfico"
+    },
+    {
+      "name": "Sammela",
+      "gender": "f",
+      "meaning": "«la del musgo» · élfico"
+    },
+    {
+      "name": "Sarelle",
+      "gender": "f",
+      "meaning": "«la isleta» · élfico"
+    },
+    {
+      "name": "Satella",
+      "gender": "f",
+      "meaning": "«la llovizna» · élfico"
+    },
+    {
+      "name": "Serenna",
+      "gender": "f",
+      "meaning": "«el lucero» · élfico"
+    },
+    {
+      "name": "Seruliel",
+      "gender": "f",
+      "meaning": "«doncella del lucero y la brisa» · élfico"
+    },
+    {
+      "name": "Sieluna",
+      "gender": "f",
+      "meaning": "«el alma» · élfico"
+    },
+    {
+      "name": "Sielvaine",
+      "gender": "f",
+      "meaning": "«la del alma serena» · élfico"
+    },
+    {
+      "name": "Silvaina",
+      "gender": "f",
+      "meaning": "«luz plena y serena» · élfico"
+    },
+    {
+      "name": "Tahtarviel",
+      "gender": "f",
+      "meaning": "«doncella del lago de los astros» · élfico"
+    },
+    {
+      "name": "Tahtinne",
+      "gender": "f",
+      "meaning": "«el astro» · élfico"
+    },
+    {
+      "name": "Tahvaine",
+      "gender": "f",
+      "meaning": "«astro sereno» · élfico"
+    },
+    {
+      "name": "Taivelle",
+      "gender": "f",
+      "meaning": "«el cielito» · élfico"
+    },
+    {
+      "name": "Talvenne",
+      "gender": "f",
+      "meaning": "«la del invierno» · élfico"
+    },
+    {
+      "name": "Tannuliel",
+      "gender": "f",
+      "meaning": "«doncella del fuego y la brisa» · élfico"
+    },
+    {
+      "name": "Thalvenna",
+      "gender": "f",
+      "meaning": "«la del viento» · élfico"
+    },
+    {
+      "name": "Thulia",
+      "gender": "f",
+      "meaning": "«la brisa» · élfico"
+    },
+    {
+      "name": "Unelva",
+      "gender": "f",
+      "meaning": "«la soñadora» · élfico"
+    },
+    {
+      "name": "Usvaelle",
+      "gender": "f",
+      "meaning": "«la pequeña niebla» · élfico"
+    },
+    {
+      "name": "Usvanne",
+      "gender": "f",
+      "meaning": "«la niebla» · élfico"
+    },
+    {
+      "name": "Valda",
+      "gender": "f",
+      "meaning": "«la luz» · élfico"
+    },
+    {
+      "name": "Vallinne",
+      "gender": "f",
+      "meaning": "«la libre» · élfico"
+    },
+    {
+      "name": "Vearnelle",
+      "gender": "f",
+      "meaning": "«la consagrada» · élfico"
+    },
+    {
+      "name": "Velenna",
+      "gender": "f",
+      "meaning": "«la hermana» · élfico"
+    },
+    {
+      "name": "Vesinna",
+      "gender": "f",
+      "meaning": "«la del agua» · élfico"
+    },
+    {
+      "name": "Vienaine",
+      "gender": "f",
+      "meaning": "«la del remanso» · élfico"
+    },
+    {
+      "name": "Vuorenna",
+      "gender": "f",
+      "meaning": "«la del monte» · élfico"
+    }
+  ],
+  "surnames": [
+    {
+      "name": "ap Aamuna",
+      "meaning": "«de la estirpe de Amuna» · élfico"
+    },
+    {
+      "name": "ap Aarnia",
+      "meaning": "«de la estirpe de Aarnia» · élfico"
+    },
+    {
+      "name": "ap Aarnion",
+      "meaning": "«de la estirpe de Arnion» · élfico"
+    },
+    {
+      "name": "ap Aethirna",
+      "meaning": "«de la estirpe de Aethirna» · élfico"
+    },
+    {
+      "name": "ap Arvenna",
+      "meaning": "«de la estirpe de Arvenna» · élfico"
+    },
+    {
+      "name": "ap Arvoth",
+      "meaning": "«de la estirpe de Arvoth» · élfico"
+    },
+    {
+      "name": "ap Belentil",
+      "meaning": "«de la estirpe de Belentil» · élfico arcaico"
+    },
+    {
+      "name": "ap Branul",
+      "meaning": "«de la estirpe de Braneula» · élfico"
+    },
+    {
+      "name": "ap Caesenna",
+      "meaning": "«de la estirpe de Jathsenna» · élfico"
+    },
+    {
+      "name": "ap Calonmel",
+      "meaning": "«de la estirpe de Calonmel» · élfico"
+    },
+    {
+      "name": "ap Calonna",
+      "meaning": "«de la estirpe de Calonna» · élfico"
+    },
+    {
+      "name": "ap Carhion",
+      "meaning": "«de la estirpe de Karthion» · élfico"
+    },
+    {
+      "name": "ap Carviena",
+      "meaning": "«de la estirpe de Jaervina» · élfico"
+    },
+    {
+      "name": "ap Ceutela",
+      "meaning": "«de la estirpe de Kutela» · élfico"
+    },
+    {
+      "name": "ap Coivenna",
+      "meaning": "«de la estirpe de Koivenna» · élfico"
+    },
+    {
+      "name": "ap Cothkar",
+      "meaning": "«de la estirpe de Kotkar» · élfico"
+    },
+    {
+      "name": "ap Cultaine",
+      "meaning": "«de la estirpe de Kultaine» · élfico"
+    },
+    {
+      "name": "ap Culvel",
+      "meaning": "«de la estirpe de Kunvel» · élfico"
+    },
+    {
+      "name": "ap Danun",
+      "meaning": "«de la estirpe de Daenu» · élfico arcaico"
+    },
+    {
+      "name": "ap Hallaine",
+      "meaning": "«de la estirpe de Hallaine» · élfico"
+    },
+    {
+      "name": "ap Hepelia",
+      "meaning": "«de la estirpe de Haephela» · élfico"
+    },
+    {
+      "name": "ap Heulaine",
+      "meaning": "«de la estirpe de Heulaine» · élfico"
+    },
+    {
+      "name": "ap Heulvar",
+      "meaning": "«de la estirpe de Helvuar» · élfico"
+    },
+    {
+      "name": "ap Ileria",
+      "meaning": "«de la estirpe de Ileria» · élfico"
+    },
+    {
+      "name": "ap Lainelle",
+      "meaning": "«de la estirpe de Lainelle» · élfico"
+    },
+    {
+      "name": "ap Laornia",
+      "meaning": "«de la estirpe de Laornia» · élfico"
+    },
+    {
+      "name": "ap Laulaine",
+      "meaning": "«de la estirpe de Laulaine» · élfico"
+    },
+    {
+      "name": "ap Lloeria",
+      "meaning": "«de la estirpe de Lloeria» · élfico"
+    },
+    {
+      "name": "ap Luenna",
+      "meaning": "«de la estirpe de Luenna» · élfico"
+    },
+    {
+      "name": "ap Lughain",
+      "meaning": "«de la estirpe de Lughain» · élfico arcaico"
+    },
+    {
+      "name": "ap Meldaine",
+      "meaning": "«de la estirpe de Meldaine» · élfico"
+    },
+    {
+      "name": "ap Meldaro",
+      "meaning": "«de la estirpe de Meldar» · élfico"
+    },
+    {
+      "name": "ap Merivaine",
+      "meaning": "«de la estirpe de Merivaine» · élfico"
+    },
+    {
+      "name": "ap Mielaine",
+      "meaning": "«de la estirpe de Mielaine» · élfico"
+    },
+    {
+      "name": "ap Morvain",
+      "meaning": "«de la estirpe de Morvaina» · élfico"
+    },
+    {
+      "name": "ap Morval",
+      "meaning": "«de la estirpe de Morval» · élfico"
+    },
+    {
+      "name": "ap Nuadan",
+      "meaning": "«de la estirpe de Nuadan» · élfico arcaico"
+    },
+    {
+      "name": "ap Nuithanna",
+      "meaning": "«de la estirpe de Nuithanna» · élfico"
+    },
+    {
+      "name": "ap Pihlaine",
+      "meaning": "«de la estirpe de Pihlaine» · élfico"
+    },
+    {
+      "name": "ap Raenelle",
+      "meaning": "«de la estirpe de Runelle» · élfico"
+    },
+    {
+      "name": "ap Revona",
+      "meaning": "«de la estirpe de Revona» · élfico"
+    },
+    {
+      "name": "ap Rusenna",
+      "meaning": "«de la estirpe de Rusenna» · élfico"
+    },
+    {
+      "name": "ap Serenna",
+      "meaning": "«de la estirpe de Serenna» · élfico"
+    },
+    {
+      "name": "ap Serul",
+      "meaning": "«de la estirpe de Seruliel» · élfico"
+    },
+    {
+      "name": "ap Sieluna",
+      "meaning": "«de la estirpe de Sieluna» · élfico"
+    },
+    {
+      "name": "ap Sielvarren",
+      "meaning": "«de la estirpe de Sielvarren» · élfico"
+    },
+    {
+      "name": "ap Silvaina",
+      "meaning": "«de la estirpe de Silvaina» · élfico"
+    },
+    {
+      "name": "ap Tahtin",
+      "meaning": "«de la estirpe de Tahtinne» · élfico"
+    },
+    {
+      "name": "ap Taivel",
+      "meaning": "«de la estirpe de Taivelle» · élfico"
+    },
+    {
+      "name": "ap Taivoren",
+      "meaning": "«de la estirpe de Taivoren» · élfico"
+    },
+    {
+      "name": "ap Thalvenn",
+      "meaning": "«de la estirpe de Thalvenna» · élfico"
+    },
+    {
+      "name": "ap Thulia",
+      "meaning": "«de la estirpe de Thulia» · élfico"
+    },
+    {
+      "name": "ap Vearnel",
+      "meaning": "«de la estirpe de Vearnelle» · élfico"
+    },
+    {
+      "name": "ap Velenna",
+      "meaning": "«de la estirpe de Velenna» · élfico"
+    },
+    {
+      "name": "ap Vienain",
+      "meaning": "«de la estirpe de Vienaine» · élfico"
+    },
+    {
+      "name": "iin Aarniel",
+      "meaning": "«del bosque antiguo» · élfico"
+    },
+    {
+      "name": "iin Afonac",
+      "meaning": "«de la ribera» · élfico"
+    },
+    {
+      "name": "iin Amuvar",
+      "meaning": "«de la atalaya del alba» · élfico"
+    },
+    {
+      "name": "iin Anwen",
+      "meaning": "«del otro mundo» · élfico arcaico"
+    },
+    {
+      "name": "iin Coivul",
+      "meaning": "«del abedular» · élfico"
+    },
+    {
+      "name": "iin Craesic",
+      "meaning": "«del abetal» · élfico"
+    },
+    {
+      "name": "iin Cuurant",
+      "meaning": "«de la orilla de la luna» · élfico"
+    },
+    {
+      "name": "iin Derwikko",
+      "meaning": "«del robledal» · élfico"
+    },
+    {
+      "name": "iin Eirenlaorn",
+      "meaning": "«de la luz interior del bosque» · élfico arcaico"
+    },
+    {
+      "name": "iin Glasvuor",
+      "meaning": "«del monte azul» · élfico"
+    },
+    {
+      "name": "iin Hanphal",
+      "meaning": "«del bosque de álamos» · élfico"
+    },
+    {
+      "name": "iin Helunman",
+      "meaning": "«de la tierra del sol» · élfico"
+    },
+    {
+      "name": "iin Iltaneth",
+      "meaning": "«de los atardeceres» · élfico"
+    },
+    {
+      "name": "iin Javanmar",
+      "meaning": "«de la llanura de los lagos» · élfico"
+    },
+    {
+      "name": "iin Kaislic",
+      "meaning": "«del juncal» · élfico"
+    },
+    {
+      "name": "iin Koskela",
+      "meaning": "«de los rápidos» · élfico"
+    },
+    {
+      "name": "iin Laacadin",
+      "meaning": "«de la fortaleza del valle» · élfico"
+    },
+    {
+      "name": "iin Laornith",
+      "meaning": "«del corazón del bosque» · élfico"
+    },
+    {
+      "name": "iin Larneth",
+      "meaning": "«del gran árbol» · élfico"
+    },
+    {
+      "name": "iin Lloervin",
+      "meaning": "«del remanso del plenilunio» · élfico"
+    },
+    {
+      "name": "iin Luenith",
+      "meaning": "«de los arroyos» · élfico"
+    },
+    {
+      "name": "iin Lumil",
+      "meaning": "«de las nieves» · élfico"
+    },
+    {
+      "name": "iin Meldas",
+      "meaning": "«de las estrellas» · élfico"
+    },
+    {
+      "name": "iin Meldavuor",
+      "meaning": "«del monte de las estrellas» · élfico"
+    },
+    {
+      "name": "iin Morvaar",
+      "meaning": "«de la colina del mar» · élfico"
+    },
+    {
+      "name": "iin Nantola",
+      "meaning": "«de la cañada» · élfico"
+    },
+    {
+      "name": "iin Neronvain",
+      "meaning": "«de Neronvain» · élfico"
+    },
+    {
+      "name": "iin Nuith",
+      "meaning": "«de la noche» · élfico"
+    },
+    {
+      "name": "iin Pihladan",
+      "meaning": "«del recinto de los serbales» · élfico"
+    },
+    {
+      "name": "iin Pohdol",
+      "meaning": "«del prado del norte» · élfico arcaico"
+    },
+    {
+      "name": "iin Rantal",
+      "meaning": "«de la orilla» · élfico"
+    },
+    {
+      "name": "iin Revontaival",
+      "meaning": "«de la travesía de la aurora» · élfico"
+    },
+    {
+      "name": "iin Rhoslac",
+      "meaning": "«del brezal» · élfico"
+    },
+    {
+      "name": "iin Saarel",
+      "meaning": "«de la isla» · élfico"
+    },
+    {
+      "name": "iin Sammal",
+      "meaning": "«del musgal» · élfico"
+    },
+    {
+      "name": "iin Serurant",
+      "meaning": "«de la orilla de los luceros» · élfico"
+    },
+    {
+      "name": "iin Silir",
+      "meaning": "«de la luz plena» · élfico"
+    },
+    {
+      "name": "iin Tahtimor",
+      "meaning": "«del mar de los astros» · élfico"
+    },
+    {
+      "name": "iin Taranogh",
+      "meaning": "«de Taranogh» · élfico arcaico"
+    },
+    {
+      "name": "iin Thalvel",
+      "meaning": "«del viento» · élfico"
+    },
+    {
+      "name": "iin Thiamashte",
+      "meaning": "«de Thiamashte» · élfico"
+    },
+    {
+      "name": "iin Tuuliel",
+      "meaning": "«del lugar de las brisas» · élfico"
+    },
+    {
+      "name": "iin Usdalac",
+      "meaning": "«del valle de la niebla» · élfico"
+    },
+    {
+      "name": "iin Vearnul",
+      "meaning": "«del lugar sagrado» · élfico"
+    },
+    {
+      "name": "iin Vuorel",
+      "meaning": "«del monte» · élfico"
+    }
+  ],
+  "surname_rules": [],
+  "patronymic_rules": [],
+  "places": []
+}

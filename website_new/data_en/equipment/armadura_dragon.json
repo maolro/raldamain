@@ -1,0 +1,30 @@
+{
+  "id": "armadura_dragon",
+  "name": "Armadura de Escamas de Dragón",
+  "type": "Armadura Mágica",
+  "subtype": "Medium Armor",
+  "rarity": "Muy Rara",
+  "image": "armadura_dragon.jpg",
+  "description": "Una armadura excepcional forjada con las escamas de un dragón rojo antiguo. Las escamas brillan con un resplandor carmesí y emiten un calor constante pero no incómodo.",
+  "defense": "10",
+  "price": "4 CR",
+  "properties": [
+    "<strong>Reserva Adicional:</strong> El portador aumenta su reserva de chi por 2",
+    "<strong>Resistencia al Fuego:</strong> El portador obtiene resistencia al daño por fuego",
+    "<strong>Inmunidad al miedo dragónico:</strong> Inmune al efecto de Presencia Aterradora de dragones",
+    "<strong>Adaptable:</strong> La armadura se ajusta automáticamente al tamaño del portador"
+  ],
+  "abilities": [
+    {
+      "name": "Aliento Dragónico",
+      "cost": "1 Acción + 1 Chi",
+      "description": "Puedes exhalar fuego en un cono de 9 metros, haciendo así un ataque de tiro igual a tu CON o CAR + 4 contra cada criautra en dicho espacio que inflige 3d6+CON de daño por fuego si falla, o la mitad si tiene éxito."
+    },
+    {
+      "name": "Escamas Endurecidas",
+      "cost": "1 Reacción + 1 chi",
+      "description": "Cuando sufres un golpe crítico, puedes usar tu reacción para convertirlo en un golpe normal. Las escamas de dragón absorben el impacto adicional."
+    }
+  ],
+  "requirements": "Sintonización. Mínimo 15 de Fuerza. Competencia con armaduras medias."
+}

@@ -1,0 +1,186 @@
+{
+  "id": "ascendencia_akhasica",
+  "title": "Akashic Ancestry",
+  "category": "Ascendencias",
+  "draft": true,
+  "image": "ascendencia_akhasica.jpg",
+  "stats": [
+    "Inteligencia",
+    "Chi",
+    "Chi"
+  ],
+  "description": "Conectas tu mente con la inteligencia colectiva del universo. Obtienes conocimiento absoluto, poderes psíquicos y la capacidad de alterar el destino.",
+  "fundamentals": [
+    "<strong>Poder innato:</strong> Incrementa tu reserva de Chi por un valor igual a tu Rango x 2.",
+    "<strong>Estadística principal:</strong> Inteligencia + Rango."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Vínculo Akhásico",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Repite un tiro de ataque, defensa o salvación y te quedas con el resultado que más te convenga. Esta habilidad puede emplearse RANGO+2 veces por combate.",
+          "empower": "Recuperas un uso gastado de esta habilidad."
+        },
+        {
+          "name": "Sentido Mágico",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Eres capaz de deteectar la posición y fuerza de criaturas y auras mágicas a distancia media. Además, al interactuar con un objeto o lugar mágico eres capaz de identificar sus propiedades."
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "passive": "Incrementa tu estadística de INT y su limitador máximo en 1",
+      "abilities": [
+        {
+          "name": "Meditación Iluminada",
+          "tags": [
+            "Innata",
+            "Duradera"
+          ],
+          "duration": "Focus",
+          "desc": "Entras en un estado de trance meditativo, recibiendo Ventaja en todos tus tiros relacionados con tu estadística de Inteligencia. ",
+          "cost": "3 Acciones, 1 Chi",
+          "toggle": {
+            "label": "Meditación Iluminada",
+            "adv_stats": [
+              "INT"
+            ]
+          }
+        },
+        {
+          "name": "Hipercognición",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "spell_grants": [
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "cat:Arcano",
+                "rank:magia_mental",
+                "rank:magia_evocacion",
+                "rank:magia_protectora",
+                "rank:magia_temporal",
+                "rank:magia_espacial",
+                "rank:magia_transmutacion"
+              ]
+            }
+          ],
+          "desc": "Obtienes Ventaja en tiros de salvación Mentales y eres capaz de aprender cualquier idioma en 1 mes. Aprendes dos hechizos de Rango I pertenecientes a Magia Arcana o Mental, para los cuales puedes emplear tu modificador de Ascendencia Akhásica. "
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": true,
+      "passive": "Aprendes 2 hechizos (Mentales o Arcanos) adicionales de Rango II o menos (usan Chi).",
+      "abilities": [
+        {
+          "name": "Forma Astral",
+          "tags": [
+            "Innata",
+            "Duradera"
+          ],
+          "cost": "3 acciones, 2 chi",
+          "duration": "Focus",
+          "range": "100m",
+          "desc": "Proyectas un cuerpo astral incorpóreo con Vuelo 1 e Inmunidad a daño Físico y Elemental. Tu cuerpo físico queda inconsciente mientras mantengas la proyección. A Rango V, permite viajar a otros planos."
+        },
+        {
+          "name": "Psicomagia",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Puedes lanzar hechizos sin componentes verbales ni somáticos. Además, puedes reducir tu Cordura en 2 para recuperar 1 chi (máximo 3 veces por ronda)."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "passive": "Incrementa tu estadística de SAB y su limitador en +1.",
+      "abilities": [
+        {
+          "name": "Abrir el Tercer Ojo",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Inmunidad a Ilusiones, lo que te permite percibir seres invisibles y las formas verdaderas de cambiaformas. Obtienes Ventaja en tiros de Averiguar Intenciones."
+        },
+        {
+          "name": "Fortaleza del Pensamiento",
+          "tags": [
+            "Innata",
+            "Defensiva"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "duration": "Indefinida",
+          "desc": "Obtienes contadores de escudo iguales a tu Rango y Resistencia a efectos Mentales y Arcanos. El efecto dura hasta que pierdas la concentración o todos los contadores de escudo.",
+          "empower": "Recuperas la mitad de tus contadores de escudo perdidos."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "passive": "Aprendes 2 hechizos (Mentales o Arcanos) adicionales de Rango III o menos (usan Chi).",
+      "abilities": [
+        {
+          "name": "Palacio de la Mente",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Creas un demiplano mental impenetrable donde 1 minuto subjetivo equivale a 1 segundo en el mundo real. Esto te permite realizar acciones mentales extensas de forma prácticamente instantánea."
+        },
+        {
+          "name": "Mente Iluminada",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Inmunidad a efectos Mentales y Omniglotismo (comprendes todos los idiomas). Usas tu mejor bonificador de magia para cualquier tiro de magia, independientemente de la escuela."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Ascended",
+      "draft": true,
+      "passive": "Incrementa tu estadística de CAR y su limitador en +1.",
+      "abilities": [
+        {
+          "name": "Árbitro del Destino",
+          "tags": [
+            "Innata",
+            "Transformación"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "duration": "6 Rondas",
+          "desc": "Te transformas en un avatar del destino. Obtienes +20 Vitalidad temporal, tus estadísticas mentales suben a 12 y tu DEF sube a 20. Se activa Fortaleza del Pensamiento automáticamente. Obtienes Ventaja en tiros Mentales y +1d6 daño Arcano a tus ataques. Los hechizos de Ascendencia no cuestan chi. Aprendes 6 hechizos nuevos de Rango IV o inferior."
+        }
+      ]
+    }
+  ]
+}

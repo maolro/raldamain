@@ -1,0 +1,147 @@
+{
+  "id": "elemental_fuego",
+  "name": "Elemental de Fuego",
+  "type": "Espíritu",
+  "size": "Large",
+  "image": "creatures/elemental_fuego.jpg",
+  "hits": 2,
+  "saves": {
+    "FÍS": "+7+2d6",
+    "VOL": "+7+2d6",
+    "MEN": "+7"
+  },
+  "damageThreshold": {
+    "magic": 12,
+    "other": 8
+  },
+  "immune": [
+    "Physical",
+    "Poison",
+    "Necrotic",
+    "Mental",
+    "Fear",
+    "Fire"
+  ],
+  "senses": "Sentido Vital",
+  "speed": "Paso 1, Vuelo 1",
+  "combat": {
+    "reacciones": 1,
+    "acciones": 2
+  },
+  "traits": [
+    {
+      "desc": "Puede colarse por cualquier abertura, por pequeña que sea. Es inmune a todos los efectos Físicos, Fuego, Aflicciones, Mentales y Miedo (ya incluido en sus inmunidades) e incendia todos los espacios que ocupa. Todas las criaturas que entren en un espacio que ocupa o le toquen sufrirán LOW  daño Fuego de manera automática. Los ataques de agua lo dañan con normalidad, y si queda completamente sumergido, sufre 1 impacto automáticamente. No obstante, al estar hecho de Fuego un elementalista puede manipularlo forzosamente, lo cual le afecta de igual manera que un Exorcismo. Puede también obtener la habilidad Absorber Fuego sin importar su nivel, pero perderá todos sus Umbrales.",
+      "name": "Cuerpo de Fuego",
+      "tags": [
+        "Fuego"
+      ],
+      "ability_id": "cuerpo-de-fuego_1778692691656",
+      "mod_tpl": {
+        "desc": "Puede colarse por cualquier abertura, por pequeña que sea. Es inmune a todos los efectos Físicos, Fuego, Aflicciones, Mentales y Miedo (ya incluido en sus inmunidades) e incendia todos los espacios que ocupa. Todas las criaturas que entren en un espacio que ocupa o le toquen sufrirán LOW  daño Fuego de manera automática. Los ataques de agua lo dañan con normalidad, y si queda completamente sumergido, sufre 1 impacto automáticamente. No obstante, al estar hecho de Fuego un elementalista puede manipularlo forzosamente, lo cual le afecta de igual manera que un Exorcismo."
+      },
+      "type": "passive"
+    }
+  ],
+  "actions": [
+    {
+      "area": "Radio Corto",
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Fuego",
+      "damage_tier": "MID",
+      "desc": "Quema los objetos inflamables en el área afectada.",
+      "name": "Bola de Fuego",
+      "range": "Medium",
+      "tags": [
+        "Fuego",
+        "Ataque",
+        "Area"
+      ],
+      "ability_id": "ab_1793280610420",
+      "damage": "2d6 + 5 Fuego",
+      "bonus": "+7 + 2d6"
+    },
+    {
+      "area": "Cono pequeño",
+      "bonus_scaled": true,
+      "cost": 2,
+      "damage_base_type": "Fuego",
+      "damage_tier": "HIGH",
+      "desc": "Quema los objetos inflamables en el área afectada. ",
+      "name": "Aliento de Fuego",
+      "tags": [
+        "Fuego",
+        "Ataque",
+        "Area"
+      ],
+      "ability_id": "aliento-de-fuego_1778692098257",
+      "damage": "3d6 + 5 Fuego",
+      "bonus": "+7 + 2d6"
+    },
+    {
+      "attacks": 0,
+      "bonus_scaled": false,
+      "cost": 2,
+      "desc": "Hace tres ataques de cualquier tipo con coste de una Acción.",
+      "name": "Secuencia de Ataques",
+      "tags": [
+        "Mejora",
+        "Marcial",
+        "Duelo"
+      ],
+      "ability_id": "ab_1791817340811"
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry / Dodge",
+      "bonus": "+7 + 2d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": "1",
+      "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren LOW daño Fuego.",
+      "name": "Muro de Fuego",
+      "tags": [
+        "Fuego"
+      ],
+      "ability_id": "ab_1793280741893",
+      "mod_tpl": {
+        "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren LOW daño Fuego."
+      },
+      "type": "reaction",
+      "bonus": "",
+      "range": "",
+      "area": "",
+      "damage": "",
+      "damage_tier": "",
+      "damage_base_type": "",
+      "save": "",
+      "move": ""
+    },
+    {
+      "name": "Absorber Fuego",
+      "desc": "Recupera 1 Impacto y se cura de un efecto de estado si se encuentra un lugar en llamas o es impactado por un efecto de Fuego que atraviese su umbral.",
+      "cost": 1
+    }
+  ],
+  "lore": "Los elementales de fuego son espíritus convocados al mundo material mediante rituales de invocación de gran potencia. Su forma fluctúa sin cesar, adoptando vagamente la silueta de un humanoide envuelto en llamas vivas. Son criaturas de instinto puro con tendencias a destruir todo cuanto alcanzan y resultan extraordinariamente peligrosas para los invocadores sin experiencia.",
+  "tags": [],
+  "level": 5,
+  "umbrales": [
+    {
+      "value": 8,
+      "categories": "General"
+    }
+  ],
+  "published": true,
+  "save_scale": {
+    "MEN": "low",
+    "VOL": "bonus",
+    "FÍS": "bonus"
+  },
+  "image_v": "44aefa3b60",
+  "tier": "Esbirro Élite"
+}

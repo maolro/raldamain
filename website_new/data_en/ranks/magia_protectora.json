@@ -1,0 +1,282 @@
+{
+  "id": "magia_protectora",
+  "title": "Protection Magic",
+  "category": "Arcana",
+  "draft": true,
+  "image": "magia_protectora.jpg",
+  "stats": [
+    "Inteligencia",
+    "Chi"
+  ],
+  "description": "Te especializas en la defensa mágica, desviando o cerrando los conductos de chi para impedir el uso de magia hostil. Creas campos de fuerza, disipas hechizos, anulas objetos mágicos y proteges contra criaturas extraplanarias.",
+  "parry": {
+    "name": "Magic Parry",
+    "tag": "Protectora",
+    "against": "habilidades Arcanas"
+  },
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Inteligencia + Rango.",
+    "<strong>Parada mágica:</strong> Usas Magia Protectora para tiros de parada y salvaciones contra habilidades Arcanas."
+  ],
+  "rules_refs": [
+    "Concentración (ver manual_core.md § El Combate)",
+    "Resistencias e Inmunidades (ver manual_core.md § El Combate)"
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Armadura del Mago",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Duradera"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "desc": "Aumenta los umbrales Físico y Mágico del objetivo por un valor igual a tu Rango + 1 durante el resto del combate. Este hechizo no es acumulable.",
+          "duration": "6 Rondas",
+          "toggle": {
+            "label": "Armadura del Mago",
+            "umbrales": [
+              {
+                "value": "RANGO+1",
+                "categories": "Físico"
+              },
+              {
+                "value": "RANGO+1",
+                "categories": "Mágico"
+              }
+            ]
+          },
+          "range": "Adyacente"
+        },
+        {
+          "name": "Contrahechizo",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Reacción"
+          ],
+          "desc": "Tira para contrarrestar cualquier hechizo lanzado a distancia media de ti, teniendo así que superar el tiro de magia del objetivo para lograrlo. ",
+          "empower": "Suma +5 a tu tiro o emplea esta habilidad sin que te cueste reacciones. ",
+          "cost": "1 Reacción",
+          "range": "Distancia Media"
+        },
+        {
+          "name": "Disrupción Mágica",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Toque"
+          ],
+          "cost": "1 acción",
+          "range": "Distancia Media",
+          "duration": "Instantáneo",
+          "desc": "Un objeto mágico o glifo objetivo queda deshabilitado durante una ronda. Para lograrlo debes tirar contra una dificultad determinada por el DJ según el nivel del objeto, y no funciona en artefactos.",
+          "empower": "Aumenta el área afectada a un radio pequeño, o medio si gastas 2 chi.",
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Eliminar Magia",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Mejora"
+          ],
+          "desc": "Al impactar con un ataque, el objetivo debe tener éxito en un tiro de salvación Mental o anula inmediatamente un hechizo Duradero o reacción defensiva Mágica. ",
+          "cost": "1 Chi"
+        },
+        {
+          "name": "Glifo de Protección",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Duradera",
+            "Mejora"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "range": "Adyacente",
+          "duration": "Un día o hasta que se active",
+          "desc": "Inscribes un Glifo en una superficie de tu elección. Dicho Glifo tendrá guardado un hechizo que conozcas y puedes hacer que se active cuando tú desees o si se cumple cierta condición, lanzando entonces el hechizo (puede llegar a contar como Ataque Sorpresa). Una misma superficie o persona no puede tener más de cuatro glifos inscritos a la vez, y debes seguir pagando el coste de chi del hechizo infundido."
+        },
+        {
+          "name": "Barrera de Fuerza",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Reacción"
+          ],
+          "desc": "Crea un muro que protege a todos en su área, absorbiendo RANGO x 6 puntos de daño. Es capaz de impedir el paso a criaturas incorpóreas y no se puede afectar con magia a las criaturas al otro lado.",
+          "range": "Medium",
+          "area": "Línea media o Radio pequeño"
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Retener Persona",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Agarre"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medium",
+          "duration": "Focus",
+          "empower": "Afecta a un objetivo adicional.",
+          "desc": "El objetivo pasa a estar Enredado (Agarrado en el caso que ya esté Enredado). Mientras se encuentre Enredado o Agarrado por este efecto no podrá lanzar hechizos ni emplear habilidades mágicas, y aquellas habilidades que ya tenga activas se desactivarán. ",
+          "show_mod": true
+        },
+        {
+          "name": "Absorber Chi",
+          "tags": [
+            "Protectora",
+            "Pasiva"
+          ],
+          "desc": "Recuperas 1 Chi cada vez que anulas un hechizo de manera exitosa con Contrahechizo, o afectas exitosamente a un objetivo con un hechizo de Magia Protectora."
+        },
+        {
+          "name": "Esfera de Fuerza",
+          "tags": [
+            "Protectora",
+            "Duradera"
+          ],
+          "desc": "Crea una esfera a tu alrededor que te otorga RANGO contadores de escudo. Puedes también emplear un contador para evitar automáticamente un hechizo que requiera contacto físico.",
+          "cost": "2 Acciones, 2 Chi",
+          "show_mod": false,
+          "duration": "Focus",
+          "empower": "Recuperas la mitad de tus contadores de escudo, redondeando hacia abajo."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "passive": "Hechizos Protectores Rango II reducen coste -1 acción.",
+      "abilities": [
+        {
+          "name": "Campo Antimágico",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "area": "Esfera pequeña",
+          "duration": "Focus",
+          "desc": "Anulas toda magia Arcana dentro del área. Impide el lanzamiento de hechizos y la activación de objetos mágicos. Tú también sufres Desventaja en Arcana y no puedes mantener hechizos duraderos ni recibir efectos mágicos externos.",
+          "empower": "Centras el campo alrededor de otra criatura (puede intentar Esquivar para evitarlo)."
+        },
+        {
+          "name": "Exilio",
+          "tags": [
+            "Protectora",
+            "Arcana"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "range": "Medium",
+          "duration": "Instantáneo",
+          "desc": "Devuelves a una criatura extraplanaria a su plano de origen (Dificultad Nivel + 3). No afecta a criaturas míticas ni nativas del plano actual.",
+          "empower": "Afecta a una criatura extraplanaria adicional."
+        },
+        {
+          "name": "Esfera de Fuerza",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "range": "Medium",
+          "area": "Esfera pequeña",
+          "duration": "Focus",
+          "desc": "Creas una barrera impenetrable con PV iguales a Rango x 6 y DEF igual a Rango + 4. Es inmune a efectos de Toque, ataques gaseosos y daño no mágico. Puedes atrapar a enemigos dentro (el objetivo puede intentar Esquivar).",
+          "empower": "Recuperas todos los PV de la esfera (solo si tiene al menos 1 PV restante)."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Hechizos Protectores Rango III reducen coste -1 acción.",
+      "abilities": [
+        {
+          "name": "Disyunción",
+          "tags": [
+            "Protectora",
+            "Arcana"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "range": "Medium",
+          "duration": "Instantáneo",
+          "desc": "Eliminas todos los hechizos Arcanos duraderos del objetivo y anulas sus objetos mágicos durante el resto del combate. Solo es evitable con Magia Protectora.",
+          "empower": "Afecta a un objetivo adicional."
+        },
+        {
+          "name": "Ligación Planar",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Duradera"
+          ],
+          "cost": "3 acciones, 3 chi",
+          "range": "Medium",
+          "duration": "Focus",
+          "desc": "Sometes a una criatura extraplanaria a tu voluntad (Dificultad Nivel + 3). Puedes controlar un máximo de 4 criaturas ligadas simultáneamente. Todas se liberan al perder la concentración.",
+          "empower": "Afecta a una criatura adicional."
+        },
+        {
+          "name": "Invertir Chi",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Toque"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "range": "Melee",
+          "crit": "Objetivo con Aturdido-2 durante 1 ronda.",
+          "duration": "Instantáneo",
+          "desc": "Sobrecargas los conductos de chi del objetivo (tiro de salvación de CON contra tu Magia Protectora). La reserva de chi del objetivo aumenta en +3 y recibe daño igual a su reserva de chi total. El objetivo puede gastar chi para reducir el daño recibido.",
+          "empower": "Aumenta el alcance a medio."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "passive": "Hechizos Protectores Rango IV reducen coste -1 acción.",
+      "abilities": [
+        {
+          "name": "Sello Extraplanario",
+          "tags": [
+            "Protectora",
+            "Arcana",
+            "Duradera"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "duration": "Hasta que termine",
+          "desc": "Absorbes una criatura extraplanaria ligada (Dificultad Nivel + 3). Ganas sus habilidades, ataques, resistencias y estadísticas (+1 estadística o limitador por cada 4 niveles de la criatura). Si la criatura se libera, sufres los efectos de Disyunción e Invertir Chi simultáneamente.",
+          "empower": "N/A"
+        }
+      ]
+    }
+  ]
+}

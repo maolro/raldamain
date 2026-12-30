@@ -1,0 +1,250 @@
+{
+  "name": "Mago (niv 5)",
+  "level": 5,
+  "race": {},
+  "stats": {
+    "str": {
+      "name": "STR",
+      "value": 2
+    },
+    "dex": {
+      "name": "DEX",
+      "value": 1
+    },
+    "con": {
+      "name": "CON",
+      "value": 3
+    },
+    "itl": {
+      "name": "INT",
+      "value": 5
+    },
+    "wis": {
+      "name": "WIS",
+      "value": 2
+    },
+    "cha": {
+      "name": "CHA",
+      "value": 2
+    }
+  },
+  "talents": {
+    "acrobatics": {
+      "name": "Acrobatics",
+      "stat": "dex",
+      "level": 0
+    },
+    "performance": {
+      "name": "Performance",
+      "stat": "cha",
+      "level": 0
+    },
+    "arcana": {
+      "name": "Arcana",
+      "stat": "itl",
+      "level": 0
+    },
+    "athletics": {
+      "name": "Athletics",
+      "stat": "str",
+      "level": 0
+    },
+    "insight": {
+      "name": "Insight",
+      "stat": "wis",
+      "level": 0
+    },
+    "focus": {
+      "name": "Focus",
+      "stat": "itl",
+      "level": 0
+    },
+    "wreck": {
+      "name": "Wreck",
+      "stat": "str",
+      "level": 0
+    },
+    "deception": {
+      "name": "Deception",
+      "stat": "cha",
+      "level": 0
+    },
+    "heroics": {
+      "name": "Heroics",
+      "stat": "str",
+      "level": 0
+    },
+    "intimidate": {
+      "name": "Intimidation",
+      "stat": "str/cha",
+      "level": 0
+    },
+    "sleight-of-hand": {
+      "name": "Sleight of Hand",
+      "stat": "dex",
+      "level": 0
+    },
+    "perception": {
+      "name": "Perception",
+      "stat": "wis",
+      "level": 0
+    },
+    "persuasion": {
+      "name": "Persuasion",
+      "stat": "cha",
+      "level": 0
+    },
+    "first-aid": {
+      "name": "First Aid",
+      "stat": "wis",
+      "level": 0
+    },
+    "health": {
+      "name": "Health",
+      "stat": "con",
+      "level": 0
+    },
+    "stealth": {
+      "name": "Stealth",
+      "stat": "dex",
+      "level": 0
+    },
+    "survival": {
+      "name": "Survival",
+      "stat": "wis",
+      "level": 0
+    },
+    "tinker": {
+      "name": "Tinker",
+      "stat": "itl",
+      "level": 0
+    },
+    "willpower": {
+      "name": "Willpower",
+      "stat": "cha",
+      "level": 0
+    }
+  },
+  "ranks": [
+    {
+      "id": "magia_evocacion",
+      "name": "Evocation Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Arcana",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 2,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_evocacion--1--rayo-arcano,magia_evocacion--1--transformacion-elemental,magia_evocacion--1--descarga-de-energia,magia_evocacion--2--muro-de-energia,magia_evocacion--2--infundir-arma,magia_evocacion--2--metamagia,magia_evocacion--3--meteoros-de-chi,magia_evocacion--3--combinar-hechizos,magia_evocacion--4--rayo-desintegrador,magia_evocacion--4--irradiacion-de-chi,magia_evocacion--5--canon-de-chi,magia_evocacion--5--maestro-elemental,magia_evocacion--6--aniquilacion-magica",
+      "parry_tag": "Evocación",
+      "parry_name": "Magic Parry",
+      "parry_against": "Fuego, Frío, Radiante, Madera, Tierra o Agua"
+    },
+    {
+      "id": "magia_espacial",
+      "name": "Space Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Arcana",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_espacial--1--salto-espacial,magia_espacial--1--redirigir-ataque,magia_espacial--1--bolsillo-interdimensional,magia_espacial--2--puerta-dimensional,magia_espacial--2--ancla-dimensional,magia_espacial--2--distorsion-espacial,magia_espacial--3--brecha-espacial,magia_espacial--3--portal-multiple,magia_espacial--3--invocar-extraplanario,magia_espacial--4--agujero-de-gusano,magia_espacial--4--cambio-de-posicion,magia_espacial--4--cierre-dimensional,magia_espacial--5--crear-demiplano,magia_espacial--5--puerta-interdimensional,magia_espacial--5--desfase-espacial,magia_espacial--6--extension-de-dominio",
+      "parry_tag": "Espacial",
+      "parry_name": "Parada Espacial",
+      "parry_against": ""
+    },
+    {
+      "id": "mente_desencadenada",
+      "name": "Unleashed Mind",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Combate",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 2,
+      "freeranks": 0,
+      "max": 5,
+      "attributes": "mente_desencadenada--1--mente-desencadenada,mente_desencadenada--1--agilidad-mental,mente_desencadenada--2--poder-del-dolor,mente_desencadenada--2--conocimiento-arcano,mente_desencadenada--3--concentracion-superior,mente_desencadenada--3--expoliar-la-mente,mente_desencadenada--4--sentido-arcano,mente_desencadenada--4--psique-retorcida,mente_desencadenada--5--division-mental,mente_desencadenada--5--mente-sobre-cuerpo"
+    },
+    {
+      "id": "magia_protectora",
+      "name": "Protection Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Arcana",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_protectora--1--armadura-del-mago,magia_protectora--1--contrahechizo,magia_protectora--1--disrupcion-magica,magia_protectora--2--eliminar-magia,magia_protectora--2--circulo-de-sellado,magia_protectora--2--sello-protector,magia_protectora--3--retener-persona,magia_protectora--3--glifo-magico,magia_protectora--3--absorber-chi,magia_protectora--4--campo-antimagico,magia_protectora--4--exilio,magia_protectora--4--esfera-de-fuerza,magia_protectora--5--disyuncion,magia_protectora--5--ligacion-planar,magia_protectora--5--invertir-chi,magia_protectora--6--sello-extraplanario",
+      "parry_tag": "Protectora",
+      "parry_name": "Magic Parry",
+      "parry_against": "habilidades Arcanas"
+    }
+  ],
+  "spells": {
+    "patron": {
+      "name": "",
+      "domains": [],
+      "damage_type": ""
+    },
+    "picks": {
+      "mente_desencadenada--2--conocimiento-arcano#0": [
+        "magia_temporal--1--premonicion",
+        "magia_mental--1--asalto-mental"
+      ]
+    }
+  },
+  "equipment": {
+    "armor": {
+      "eqab": "",
+      "name": "Media",
+      "penalty": -2,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 4
+        }
+      ]
+    },
+    "mainHand": {},
+    "secondHand": {},
+    "head": {},
+    "bag": []
+  },
+  "archetypes": []
+}

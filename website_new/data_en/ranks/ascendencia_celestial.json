@@ -1,0 +1,214 @@
+{
+  "id": "ascendencia_celestial",
+  "title": "Celestial Ancestry",
+  "category": "Ascendencias",
+  "draft": true,
+  "image": "ascendencia_celestial.jpg",
+  "stats": [
+    "Sabiduría",
+    "Carisma",
+    "Innata"
+  ],
+  "description": "Canalizas el poder de los seres superiores para convertirte en luz y guía. Obtienes poderes de sanación, vuelo y la capacidad de invocar fuerzas celestiales para erradicar el mal.",
+  "fundamentals": [
+    "<strong>Poder innato:</strong> Incrementa tu reserva de Chi por un valor igual a tu Rango x 2.",
+    "<strong>Modificador:</strong> Sabiduría o Carisma + Rango.",
+    "<strong>Precio de Ascensión:</strong> Muchas habilidades en este rango reducirán tu Vitalidad máxima. Esto significa que tu valor de Vitalidad máximo bajará por dicha cantidad pero NO te hará daño ni repercutirá en tu Vitalidad actual. Todas las reducciones se recuperarán tras un descanso largo y no pueden eliminarse con otros efectos."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Nacido de los Cielos",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Ventaja en tiros de salvación de Voluntad y Resistencia Rango + 1 al daño Radiante y Fuego (ya incluido). Además, los Celestiales serán naturalmente amistosos hacia ti.",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Fuego"
+            },
+            {
+              "value": "RANGO+1",
+              "categories": "Radiante"
+            }
+          ],
+          "saves": [
+            "Voluntad"
+          ]
+        },
+        {
+          "name": "Canalización Celestial",
+          "tags": [
+            "Innata",
+            "Mejora"
+          ],
+          "cost": "1 Acción",
+          "duration": "Max 6 Rondas",
+          "desc": "Recibes Ventaja en todos tus tiros de ataque, defensa, salvación y habilidad. Este efecto dura hasta 6 rondas y cuando acabe reduces tu chi o tus impactos máximos por 1 por cada 2 rondas que hayas pasado en él.",
+          "toggle": {
+            "label": "Canalización Celestial",
+            "adv_all": true
+          }
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "passive": "Incrementa tu estadística de CAR y su limitador máximo en +1.",
+      "abilities": [
+        {
+          "name": "Fuerza Vital",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Al entrar en Canalización Celestial, aumenta tus umbrales Físicos y Mágicos por un valor igual a tu Rango + 1 además que recibes Inmunidad a Fatigado y Enfermado.",
+          "condition": "Canalización Celestial",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Físico, Mágico"
+            }
+          ]
+        },
+        {
+          "name": "Magia Bendita",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aprendes dos hechizos de Rango I relacionados con tu patrón celestial. Puedes emplear Ascendencia Celestial para lanzarlos. ",
+          "spell_grants": [
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "patron"
+              ],
+              "from_rank": 2
+            },
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "patron"
+              ],
+              "from_rank": 4
+            },
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "patron"
+              ],
+              "from_rank": 6
+            }
+          ]
+        },
+        {
+          "name": "Cuerpo Puro",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Al activar Canalización Celestial, obtienes PV temporales iguales a Rango x 5 y tu Defensa aumenta en un valor igual a Rango + 1.",
+          "empower": "Repites un tiro de muerte y te quedas con el mejor resultado."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Ángel Protector",
+          "tags": [
+            "Innata",
+            "Invocación"
+          ],
+          "cost": "3 Acciones, 2 Chi",
+          "duration": "1 Hora",
+          "desc": "Invoca un Celestial de nivel 5, el cual permanecerá en el campo de batalla durante una hora. El nivel de la invocación aumentará por 3 por cada Rango adicional que reciba y no puede tener activas más de 4 invocaciones.",
+          "empower": "Invoca una criatura adicional."
+        },
+        {
+          "name": "Alas Angelicales",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Al entrar en Canalización Celestial, recibes velocidad de vuelo 2. Este rasgo puede convertirse en otro equivalente siempre y cuando lo permita el DJ."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "passive": "Incrementa tu estadística de CON y su limitador en +1.",
+      "abilities": [
+        {
+          "name": "Visión Verdadera",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Visión Verdadera, la cual te otorga Inmunidad a Ilusiones y te permite percibir a seres invisibles y las formas verdaderas de seres cambiaformas. ",
+          "empower": "Obtienes +10 en un tiro de Averiguar Intenciones o de salvación Mental."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "passive": "Aprendes los hechizos 'Sanación superior' y 'Luz viviente' (usan Chi).",
+      "abilities": [
+        {
+          "name": "Regeneración Celestial",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Al inicio de tu turno, recuperas Rango + 2 Vitalidad y reduces Herido (permanente) o aflicción un paso. Este efecto se anula durante 1 ronda si recibes daño de material anti-celestial.",
+          "empower": "Reduces el nivel de Herido (permanente) o aflicción adicional."
+        },
+        {
+          "name": "Alma Ascendida",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Resistencia a efectos Arcanos y Divinos. Obtienes Resistencia Superior a Aflicciones, daño Necrótico, Radiante y efectos de Miedo. Puedes comunicarte con cualquier celestial."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Ascended",
+      "draft": true,
+      "passive": "Incrementa tu estadística de SAB y su limitador en +1. ",
+      "abilities": [
+        {
+          "name": "Ángel Vengador",
+          "tags": [
+            "Innata",
+            "Transformación"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "duration": "6 Rondas",
+          "desc": "Te transformas en un avatar celestial vengador. Obtienes +20 Vitalidad temporal, FUE/CON/CAR suben a 12 y DEF sube a 20. Obtienes Inmunidad a efectos Mentales, de Miedo, Aflicciones y de Toque. Tu tamaño aumenta en un paso, recibes Velocidad de Vuelo 2. Tus habilidades de Sanación curan el doble y tus ataques físicos y mágicos reciben un dado de daño adicional."
+        }
+      ]
+    }
+  ]
+}

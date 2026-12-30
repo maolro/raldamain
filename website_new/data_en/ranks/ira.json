@@ -1,0 +1,204 @@
+{
+  "id": "ira",
+  "title": "Rage",
+  "category": "Combate",
+  "draft": true,
+  "image": "ira.jpg",
+  "stats": [
+    "Fuerza",
+    "Constitución",
+    "Chi"
+  ],
+  "description": "Canalizas tu furia para superar los límites físicos. Entras en un trance de combate que incrementa tu fuerza y resistencia a costa de tu defensa y racionalidad.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Voluntad para luchar:</strong> Requiere estar en combate y tener motivación. Si pierdes la voluntad, pierdes los beneficios.",
+    "<strong>Completamente innato:</strong> Habilidades físicas naturales que no pueden ser suprimidas ni contrarrestadas."
+  ],
+  "rules_refs": [
+    "Concentración (ver manual_core.md § El Combate)",
+    "Empoderar (ver manual_core.md § El Combate)"
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Ira de Combate",
+          "tags": [
+            "Ira",
+            "Innata",
+            "Mejora"
+          ],
+          "duration": "Max 6 rondas",
+          "desc": "Recibes Ventaja en todos sus tiros relacionados con estadísticas Físicas, incluyendo ataque, defensa, habilidad y salvación, además que aumentas su daño base por un dado. Este efecto dura hasta 6 rondas y cuando acabe pierdes tanto Chi como rondas en Ira. Si esto te baja a chi negativo, recibirás el efecto Fatiga II. No afecta a las Armas de Fuego.",
+          "toggle": {
+            "label": "Rage",
+            "damage": "+1 dado",
+            "adv_tags": [
+              "Físico"
+            ],
+            "damage_tags": [
+              "Ataque+Físico"
+            ],
+            "adv_stats": [
+              "FUE",
+              "DES",
+              "CON"
+            ]
+          },
+          "cost": "1 Acción"
+        },
+        {
+          "name": "Demostración Terrorífica",
+          "tags": [
+            "Innata",
+            "Miedo"
+          ],
+          "duration": "1 Ronda",
+          "desc": "Todos tus enemigos deben tener éxito en un tiro de salvación de Voluntad o sufren Miedo I. Aquellos que tengan éxito no pueden volver a ser afectados por esta habilidad.",
+          "area": "Radio medio",
+          "cost": "1 Acción, 1 Chi",
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Frenesí de Batalla",
+          "tags": [
+            "Ira",
+            "Mejora",
+            "Pasiva"
+          ],
+          "cost": "1 chi",
+          "desc": "Puedes recibir Ventaja en todos sus tiros de ataque esta ronda a costa de recibir Desventaja en todos sus tiros defensivos. No afecta a las Armas de Fuego.",
+          "toggle": {
+            "label": "Frenesí de Batalla",
+            "adv": [
+              "Ataque"
+            ]
+          }
+        },
+        {
+          "name": "Resistencia Salvaje",
+          "tags": [
+            "Ira",
+            "Pasiva"
+          ],
+          "desc": "Mientras te encuentres en Ira, aumentas todos sus umbrales por RANGO e ignoras los efectos Herido I y II.",
+          "condition": "Rage",
+          "umbrales": [
+            {
+              "value": "RANGO",
+              "categories": "General"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Ira Temeraria",
+          "tags": [
+            "Ira",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Ventaja en tiros de salvación Mentales, además que ignoras los efectos Miedo y Deconcertado mientras te encuentres en Ira.",
+          "immunities": [
+            "Fear",
+            "Dazed"
+          ],
+          "saves": [
+            "Mental"
+          ],
+          "empower": "Recibes +10 en un tiro de salvación contra un efecto Mental."
+        },
+        {
+          "name": "Hasta el Límite",
+          "tags": [
+            "Pasiva",
+            "Innata"
+          ],
+          "desc": "Puedes reducir tus impactos máximos por 1 para recuperar 3 chi. Esta habilidad no puede usarse más de una vez por ronda, y te recuperarás hasta que hagas un descanso largo."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Golpe de Adrenalina",
+          "tags": [
+            "Ira",
+            "Pasiva"
+          ],
+          "desc": "Al entrar en Ira, recibes una Acción adicional y aumentas todas tus velocidades por un paso.",
+          "condition": "Rage"
+        },
+        {
+          "name": "Voluntad Indomable",
+          "tags": [
+            "Ira",
+            "Reacción"
+          ],
+          "cost": "2 chi",
+          "desc": "Obtienes +10 en un tiro de Salvación de cualquier tipo. Esta habilidad solo puede usarse si te encuentras en Ira."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Superar los Límites",
+          "tags": [
+            "Ira",
+            "Mejora"
+          ],
+          "cost": "1 Acción, 3 chi",
+          "duration": "6 Rondas",
+          "desc": "Entras en un estado que te otorga 6 Impactos temporales, aumenta tus tres estadísticas físicas a 12 y aumenta tu umbral físico por un valor igual a tu Rango. Esta habilidad durará hasta que salgas de Ira y no puede volver a activarse hasta que pasen seis rondas.",
+          "toggle": {
+            "label": "Superar los Límites",
+            "stat_min": 12,
+            "stat_min_list": [
+              "str",
+              "dex",
+              "con"
+            ],
+            "umbrales": [
+              {
+                "value": "RANGO",
+                "categories": "General"
+              }
+            ],
+            "hits": 6
+          }
+        },
+        {
+          "name": "Furia Invulnerable",
+          "tags": [
+            "Ira",
+            "Pasiva"
+          ],
+          "desc": "Mientras permanezcas en Ira, puede seguir luchando incluso a impactos negativos. No obstante, morirás instsantáneamente si sales de Ira con menos de 0 impactos o llegas a RANGO impactos negativos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "ascendencia_infernal",
+  "title": "Infernal Ancestry",
+  "category": "Ascendencias",
+  "draft": true,
+  "image": "ascendencia_infernal.jpg",
+  "stats": [
+    "Inteligencia",
+    "Carisma",
+    "Chi",
+    "Chi"
+  ],
+  "description": "Una voz del más allá clama tu nombre, prometiéndote poder y alterando tu cuerpo para asemejarlo al de los demonios. Rechazas tu humanidad para apostar con los regentes del infierno, obteniendo resistencias, poderes mágicos, carisma sobrenatural y la capacidad de invocar huestes infernales o transformarte en un Señor de la Sima.",
+  "fundamentals": [
+    "<strong>Poder innato:</strong> Tu rango mejora las reservas de chi en Rango x 2. Se acumula con otras habilidades.",
+    "<strong>Estadística principal:</strong> Inteligencia o Carisma + Rango.",
+    "<strong>Hechizos Innatos:</strong> Los hechizos aprendidos son Innatos y pueden usar tu modificador de Ascendencia Infernal y estadística (INT/CAR) para daño y efectos."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Aspecto Infernal",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Ventaja en tiros de salvación Mentales y aumenta tus umbrales al daño Fuego y Frío por RANGO+1. Las criaturas infernales son amistosas hacia ti, y puedes ver en oscuridad mágica y no-mágica sin dificultades.",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Fuego, Frío"
+            }
+          ],
+          "saves": [
+            "Mental"
+          ]
+        },
+        {
+          "name": "Fuerza del Diablo",
+          "tags": [
+            "Innata",
+            "Mejora"
+          ],
+          "desc": "Recibes Ventaja en todos tus tiros de ataque, defensa, salvación y habilidad. Este efecto dura hasta 6 rondas y cuando acabe reduces tu chi o tu cordura en 1 por cada 2 rondas que hayas pasado en él.",
+          "duration": "Max 6 Rondas",
+          "cost": "1 Acción",
+          "toggle": {
+            "label": "Fuerza del Diablo",
+            "adv_all": true
+          }
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "passive": "Aumenta tu estadística de CAR y su limitador por 1.",
+      "abilities": [
+        {
+          "name": "Arma Profana",
+          "tags": [
+            "Innata",
+            "Mejora",
+            "Maldición"
+          ],
+          "cost": "1 Chi",
+          "desc": "Tu siguiente impacto causa una herida infernal, haciendo así que reduzca los impactos máximos del objetivo y provoque el efecto de estado Herido I. Solo puede curarse con Magia de Vida u otras habilidades mágicas de fuerza equivalente. No puede aplicarse a Armas de Fuego."
+        },
+        {
+          "name": "Magia Negra",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aprendes dos hechizos de Rango I relacionados con tu patrón infernal, para los cuales puedes emplear tu modificador de Ascendencia. Además, tus hechizos Mentales no podrán ser detectados cuando los lances, sean fracasos o éxitos.",
+          "spell_grants": [
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "patron"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": true,
+      "passive": "Aprendes dos hechizos de Rango II o menos relacionados con tu patrón (puedes usar chi).",
+      "abilities": [
+        {
+          "name": "Alas Demoníacas",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Manifiestas alas demoníacas al activar Fuerza del Diablo, las cuales te otorgan Vuelo 2 y Ventaja en tiros de Esquiva. Como acción bonus, puedes hacer aparecer o desaparecer las alas. Si pierdes la concentración, las alas se desvanecen durante 1 ronda.",
+          "condition": "Fuerza del Diablo"
+        },
+        {
+          "name": "Siervos del Contrato",
+          "tags": [
+            "Innata",
+            "Invocación"
+          ],
+          "cost": "3 acciones, 2 chi",
+          "duration": "Una hora",
+          "desc": "Invocas una criatura abisal con un Nivel máximo igual a 5. Este nivel aumentará en 3 cada vez que obtengas un Rango adicional, y no puedes tener más de 4 criaturas invocadas a la vez.",
+          "empower": "Invoca una criatura adicional."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "passive": "Aumenta tu estadística de INT y su limitador por 1.",
+      "abilities": [
+        {
+          "name": "Presencia Majestuosa",
+          "tags": [
+            "Innata",
+            "Miedo",
+            "Duradera"
+          ],
+          "cost": "1 acción, 2 chi",
+          "duration": "Focus",
+          "desc": "Obtienes Ventaja en todos los tiros de Carisma. Tus hechizos Mentales son indetectables e ignoran las resistencias de criaturas que no sean hostiles hacia ti.",
+          "empower": "N/A"
+        },
+        {
+          "name": "Cadenas del Contrato",
+          "tags": [
+            "Innata",
+            "Mejora"
+          ],
+          "cost": "3 acciones, 2 chi",
+          "desc": "Estableces un vínculo vital voluntario con hasta 2 criaturas. Cualquier cantidad de daño recibido por un vinculado puede transferirse a otro vinculado."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Aprendes dos hechizos de Rango III o menos relacionados con tu patrón (puedes usar chi).",
+      "abilities": [
+        {
+          "name": "Corrupción Demoníaca",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Resistencia a efectos Arcanos y Divinos. Obtienes Resistencia Superior a efectos Mentales, Aflicciones, daño de Fuego, Hielo y efectos de Miedo. Puedes comunicarte con criaturas infernales (las menores te obedecen).",
+          "empower": "N/A"
+        },
+        {
+          "name": "Puertas del Infierno",
+          "tags": [
+            "Innata",
+            "Divina",
+            "Ambiental",
+            "Espacial"
+          ],
+          "cost": "3 acciones, 3 chi",
+          "area": "Radio grande",
+          "duration": "6 rondas",
+          "desc": "Abres un portal al infierno que crea Tierra Consagrada Infernal en el área. Impide la sanación enemiga dentro del área. Los enemigos deben superar un tiro de salvación de Voluntad cada ronda o aumentan su nivel de Miedo. Puedes usar Siervos del Contrato como acción bonus (máximo 10 invocaciones simultáneas)."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "passive": "Incrementa tu CON por 1.",
+      "abilities": [
+        {
+          "name": "Señor de la Sima",
+          "tags": [
+            "Innata",
+            "Mejora"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "duration": "Seis rondas",
+          "desc": "Te transformas en un Señor de la Sima. Obtienes +20 Vitalidad temporal, FUE/CON/CAR suben a 12 y DEF sube a 20. Obtienes Inmunidad a efectos Mentales, Aflicciones, de Miedo y de Toque. Tus ataques aplican el efecto de Arma Profana. Obtienes Vuelo 2, 6 contadores de escudo, los hechizos de Ascendencia no cuestan chi y Presencia Majestuosa se activa automáticamente."
+        }
+      ]
+    }
+  ]
+}

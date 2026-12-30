@@ -1,0 +1,257 @@
+{
+  "name": "Paladín (niv 2)",
+  "level": 2,
+  "race": {},
+  "stats": {
+    "str": {
+      "name": "STR",
+      "value": 4
+    },
+    "dex": {
+      "name": "DEX",
+      "value": 0
+    },
+    "con": {
+      "name": "CON",
+      "value": 3
+    },
+    "itl": {
+      "name": "INT",
+      "value": 1
+    },
+    "wis": {
+      "name": "WIS",
+      "value": 1
+    },
+    "cha": {
+      "name": "CHA",
+      "value": 3
+    }
+  },
+  "talents": {
+    "acrobatics": {
+      "name": "Acrobatics",
+      "stat": "dex",
+      "level": 0
+    },
+    "performance": {
+      "name": "Performance",
+      "stat": "cha",
+      "level": 0
+    },
+    "arcana": {
+      "name": "Arcana",
+      "stat": "itl",
+      "level": 0
+    },
+    "athletics": {
+      "name": "Athletics",
+      "stat": "str",
+      "level": 0
+    },
+    "insight": {
+      "name": "Insight",
+      "stat": "wis",
+      "level": 0
+    },
+    "focus": {
+      "name": "Focus",
+      "stat": "itl",
+      "level": 0
+    },
+    "wreck": {
+      "name": "Wreck",
+      "stat": "str",
+      "level": 0
+    },
+    "deception": {
+      "name": "Deception",
+      "stat": "cha",
+      "level": 0
+    },
+    "heroics": {
+      "name": "Heroics",
+      "stat": "str",
+      "level": 0
+    },
+    "intimidate": {
+      "name": "Intimidation",
+      "stat": "str/cha",
+      "level": 0
+    },
+    "sleight-of-hand": {
+      "name": "Sleight of Hand",
+      "stat": "dex",
+      "level": 0
+    },
+    "perception": {
+      "name": "Perception",
+      "stat": "wis",
+      "level": 0
+    },
+    "persuasion": {
+      "name": "Persuasion",
+      "stat": "cha",
+      "level": 0
+    },
+    "first-aid": {
+      "name": "First Aid",
+      "stat": "wis",
+      "level": 0
+    },
+    "health": {
+      "name": "Health",
+      "stat": "con",
+      "level": 0
+    },
+    "stealth": {
+      "name": "Stealth",
+      "stat": "dex",
+      "level": 0
+    },
+    "survival": {
+      "name": "Survival",
+      "stat": "wis",
+      "level": 0
+    },
+    "tinker": {
+      "name": "Tinker",
+      "stat": "itl",
+      "level": 0
+    },
+    "willpower": {
+      "name": "Willpower",
+      "stat": "cha",
+      "level": 0
+    }
+  },
+  "ranks": [
+    {
+      "id": "estilo_coloso",
+      "name": "Colossus Style",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Marcial",
+      "stat": "str",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 5,
+      "attributes": "estilo_coloso--1--ataque-poderoso,estilo_coloso--1--golpe-desestabilizador,estilo_coloso--1--proteger-aliado,estilo_coloso--2--gran-barrido,estilo_coloso--2--reposicion-forzosa,estilo_coloso--2--lanzamiento,estilo_coloso--3--golpe-demoledor,estilo_coloso--3--carga-salvaje,estilo_coloso--3--golpe-aturdidor,estilo_coloso--4--golpe-ascendente,estilo_coloso--4--golpe-por-golpe,estilo_coloso--4--maestria-de-estilo,estilo_coloso--4--secuencia-de-golpes,estilo_coloso--5--impacto-meteoro,estilo_coloso--5--impacto-mortal,estilo_coloso--5--proyeccion-de-chi"
+    },
+    {
+      "id": "ascendencia_celestial",
+      "name": "Celestial Ancestry",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Ascendencias",
+      "stat": "wis/cha",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "ascendencia_celestial--1--nacido-de-los-cielos,ascendencia_celestial--1--canalizacion-celestial,ascendencia_celestial--2--golpe-trascendente,ascendencia_celestial--2--sentido-vital,ascendencia_celestial--2--cuerpo-puro,ascendencia_celestial--3--angel-protector,ascendencia_celestial--3--alma-indomable,ascendencia_celestial--4--alas-angelicales,ascendencia_celestial--4--vision-verdadera,ascendencia_celestial--5--regeneracion-celestial,ascendencia_celestial--5--alma-ascendida,ascendencia_celestial--6--angel-vengador",
+      "stats": [
+        {
+          "stat": "cha",
+          "rank": 2,
+          "boost": 1
+        },
+        {
+          "stat": "con",
+          "rank": 4,
+          "boost": 1
+        },
+        {
+          "stat": "wis",
+          "rank": 6,
+          "boost": 1
+        }
+      ]
+    },
+    {
+      "id": "guerrero_divino",
+      "name": "Divine Warrior",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Religión",
+      "stat": "cha",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "guerrero_divino--1--azote-divino,guerrero_divino--1--sentido-divino,guerrero_divino--1--canalizar-divinidad,guerrero_divino--2--guerrero-de-la-fe,guerrero_divino--2--milagro-menor,guerrero_divino--2--azote-castigador,guerrero_divino--3--presencia-divina,guerrero_divino--3--aura-protectora,guerrero_divino--4--hueste-divina,guerrero_divino--4--aliento-de-vida,guerrero_divino--4--golpe-exiliante,guerrero_divino--5--azote-ejecutor,guerrero_divino--5--explosion-divina,guerrero_divino--6--avatar-divino"
+    }
+  ],
+  "spells": {
+    "patron": {
+      "name": "Ithanatron",
+      "domains": [
+        "magia_fuego",
+        "magia_vida",
+        "magia_metal"
+      ],
+      "damage_type": "Radiante"
+    },
+    "picks": {
+      "guerrero_divino--1--canalizar-divinidad#0": [
+        "magia_vida--1--halo-cegador",
+        "magia_vida--1--toque-sanador"
+      ]
+    }
+  },
+  "equipment": {
+    "armor": {
+      "eqab": "",
+      "name": "Heavy",
+      "penalty": -4,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 6
+        }
+      ]
+    },
+    "mainHand": {
+      "ep": 1,
+      "eqab": "espada-larga",
+      "name": "Espada Larga",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "secondHand": {
+      "eqab": "escudo,parada-con-escudo",
+      "name": "Shield",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "head": {},
+    "bag": []
+  },
+  "archetypes": []
+}

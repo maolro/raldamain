@@ -1,0 +1,217 @@
+{
+  "name": "Médium Espiritual (Niv 2)",
+  "level": 2,
+  "race": {
+    "name": "Human",
+    "ranks": 1
+  },
+  "stats": {
+    "str": {
+      "name": "STR",
+      "value": 0
+    },
+    "dex": {
+      "name": "DEX",
+      "value": 1
+    },
+    "con": {
+      "name": "CON",
+      "value": 2
+    },
+    "itl": {
+      "name": "INT",
+      "value": 4
+    },
+    "wis": {
+      "name": "WIS",
+      "value": 1
+    },
+    "cha": {
+      "name": "CHA",
+      "value": 4
+    }
+  },
+  "talents": {
+    "acrobatics": {
+      "name": "Acrobatics",
+      "stat": "dex",
+      "level": 0
+    },
+    "performance": {
+      "name": "Performance",
+      "stat": "cha",
+      "level": 0
+    },
+    "arcana": {
+      "name": "Arcana",
+      "stat": "itl",
+      "level": 0
+    },
+    "athletics": {
+      "name": "Athletics",
+      "stat": "str",
+      "level": 0
+    },
+    "insight": {
+      "name": "Insight",
+      "stat": "wis",
+      "level": 0
+    },
+    "focus": {
+      "name": "Focus",
+      "stat": "itl",
+      "level": 0
+    },
+    "wreck": {
+      "name": "Wreck",
+      "stat": "str",
+      "level": 0
+    },
+    "deception": {
+      "name": "Deception",
+      "stat": "cha",
+      "level": 0
+    },
+    "heroics": {
+      "name": "Heroics",
+      "stat": "str",
+      "level": 0
+    },
+    "intimidate": {
+      "name": "Intimidation",
+      "stat": "str/cha",
+      "level": 0
+    },
+    "sleight-of-hand": {
+      "name": "Sleight of Hand",
+      "stat": "dex",
+      "level": 0
+    },
+    "perception": {
+      "name": "Perception",
+      "stat": "wis",
+      "level": 0
+    },
+    "persuasion": {
+      "name": "Persuasion",
+      "stat": "cha",
+      "level": 0
+    },
+    "first-aid": {
+      "name": "First Aid",
+      "stat": "wis",
+      "level": 0
+    },
+    "health": {
+      "name": "Health",
+      "stat": "con",
+      "level": 0
+    },
+    "stealth": {
+      "name": "Stealth",
+      "stat": "dex",
+      "level": 0
+    },
+    "survival": {
+      "name": "Survival",
+      "stat": "wis",
+      "level": 0
+    },
+    "tinker": {
+      "name": "Tinker",
+      "stat": "itl",
+      "level": 0
+    },
+    "willpower": {
+      "name": "Willpower",
+      "stat": "cha",
+      "level": 0
+    }
+  },
+  "ranks": [
+    {
+      "id": "magia_de_almas",
+      "name": "Soul Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Ocultismo",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_de_almas--1--exorcismo,magia_de_almas--1--canalizar-anima,magia_de_almas--1--sentido-de-muerte"
+    },
+    {
+      "id": "magia_divina",
+      "name": "Divine Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Religión",
+      "stat": "itl/wis",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_divina--1--milagro-menor,magia_divina--1--enviado-de-los-dioses,magia_divina--1--oracion,magia_divina--2--manifestacion-divina,magia_divina--2--consagrar-la-tierra,magia_divina--2--canalizar-divinidad,magia_divina--3--adivinacion,magia_divina--3--guardian-de-la-fe,magia_divina--4--castigo-divino,magia_divina--4--llamar-a-los-dioses,magia_divina--5--palabra-divina,magia_divina--5--exaltado,magia_divina--6--ira-de-dios"
+    },
+    {
+      "id": "magia_protectora",
+      "name": "Protection Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Arcana",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_protectora--1--armadura-del-mago,magia_protectora--1--contrahechizo,magia_protectora--1--disrupcion-magica,magia_protectora--2--eliminar-magia,magia_protectora--2--glifo-de-proteccion,magia_protectora--2--barrera-de-fuerza,magia_protectora--3--retener-persona,magia_protectora--3--absorber-chi,magia_protectora--3--esfera-de-fuerza,magia_protectora--4--campo-antimagico,magia_protectora--4--exilio,magia_protectora--4--esfera-de-fuerza,magia_protectora--5--disyuncion,magia_protectora--5--ligacion-planar,magia_protectora--5--invertir-chi,magia_protectora--6--sello-extraplanario",
+      "parry_tag": "Protectora",
+      "parry_name": "Magic Parry",
+      "parry_against": "habilidades Arcanas"
+    }
+  ],
+  "spells": {
+    "patron": {
+      "name": "",
+      "domains": [],
+      "damage_type": ""
+    },
+    "picks": {
+      "magia_de_almas--1--canalizar-anima#0": [
+        "magia_temporal--1--alteracion-temporal",
+        "magia_gravitatoria--1--lanzamiento-telekinetico"
+      ]
+    }
+  },
+  "equipment": {
+    "armor": {},
+    "mainHand": {},
+    "secondHand": {},
+    "head": {},
+    "bag": []
+  },
+  "archetypes": []
+}

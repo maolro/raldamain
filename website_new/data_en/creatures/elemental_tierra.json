@@ -1,0 +1,162 @@
+{
+  "id": "elemental_tierra",
+  "name": "Elemental de Tierra",
+  "type": "Espíritu",
+  "size": "Large",
+  "image": "creatures/elemental_tierra.jpg",
+  "hits": 2,
+  "saves": {
+    "FÍS": "+7+2d6",
+    "VOL": "+7+2d6",
+    "MEN": "+7"
+  },
+  "damageThreshold": {
+    "magic": 8,
+    "other": 16,
+    "note": "en contacto con tierra aumenta a 20"
+  },
+  "immune": [
+    "Poison",
+    "Necrotic",
+    "Mental",
+    "Fear",
+    "Wounded"
+  ],
+  "senses": "Sentir Vibraciones",
+  "speed": "Paso 1, Excavar 1, Escalada 1",
+  "combat": {
+    "acciones": 1,
+    "reacciones": 1
+  },
+  "traits": [
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "desc": "Tiene Inmunidad a Aflicciones, Heridas, Necrótico, Mentales y Miedo, además que aumenta su Umbral Mágico por un paso. Recibe velocidad de Excavar y Escalada 1, puede pasar a través de superficies rocosas como si no estuvieran además que tiene Vista a Ciegas a distancia media con todo objetivo en contacto con la tierra. No obstante, reducirá su umbral al daño Sónico por un paso. Desbloquea también Vínculo con la Tierra sin importar su nivel.",
+      "name": "Cuerpo de Roca",
+      "tags": [
+        "Tierra"
+      ],
+      "ability_id": "ab_1793623155656"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "desc": "Al principio de su turno, recupera 1 Impacto y se sana de un efecto de estado negativo si se encuentra en contacto con la tierra.",
+      "name": "Vínculo con la Tierra",
+      "tags": [
+        "Tierra"
+      ],
+      "ability_id": "ab_1793623479776"
+    }
+  ],
+  "actions": [
+    {
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Contundente",
+      "damage_tier": "MID",
+      "desc": "Puede emplear una Acción para aumentar el daño por un dado y el área a un radio corto.",
+      "name": "Pedrada",
+      "range": "Medium",
+      "tags": [
+        "Tierra",
+        "Ataque",
+        "Fisico"
+      ],
+      "ability_id": "ab_1793622955763",
+      "damage": "3d6 + 5 Contundente",
+      "bonus": "+7 + 2d6"
+    },
+    {
+      "area": "Radio Corto",
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 2,
+      "damage_base_type": "Contundente",
+      "damage_tier": "HIGH",
+      "desc": "Los afectados son empujados y tropezados. Este ataque destruye las estructuras frágiles en el área afectada. Solo afecta a objetivos en contacto con la tierra.",
+      "name": "Erupción de Tierra",
+      "range": "Medium",
+      "save": "FÍS +7 + 2d6",
+      "tags": [
+        "Tierra"
+      ],
+      "ability_id": "ab_1793623009993",
+      "mod_tpl": {
+        "save": "FÍS +MOD"
+      },
+      "damage": "4d6 + 5 Contundente"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Contundente",
+      "damage_tier": "MID",
+      "desc": "El objetivo queda Enredado hasta que escape. Si impacta a un objetivo volador, este deberá tener éxito en un tiro FÍS +7 + 2d6 o caerá al suelo, y no podrá volver a volar hasta que escape.",
+      "name": "Abrazo de la Tierra",
+      "range": "Medium",
+      "tags": [
+        "Tierra",
+        "Ataque",
+        "Agarre"
+      ],
+      "ability_id": "ab_1793623101268",
+      "mod_tpl": {
+        "desc": "El objetivo queda Enredado hasta que escape. Si impacta a un objetivo volador, este deberá tener éxito en un tiro FÍS +MOD o caerá al suelo, y no podrá volver a volar hasta que escape."
+      },
+      "damage": "3d6 + 5 Contundente",
+      "bonus": "+7 + 2d6"
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "bonus": "+7+2d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo 12 puntos de daño. Si es impactado por un arma no-mágica, esta se romperá.",
+      "name": "Muro de Piedra",
+      "tags": [
+        "Tierra"
+      ],
+      "ability_id": "ab_1793294428604",
+      "mod_tpl": {
+        "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo TIER x 6 puntos de daño. Si es impactado por un arma no-mágica, esta se romperá."
+      }
+    }
+  ],
+  "lore": "Los elementales de tierra son colosos de piedra y arcilla convocados desde el Plano Elemental de la Tierra. Lentos pero absolutamente implacables, absorben castigos que destrozarían a cualquier otra criatura y devuelven cada golpe con fuerza aplastante. Su conexión con el suelo les otorga una resistencia casi indestructible mientras permanecen en contacto con la tierra firme.",
+  "tags": [],
+  "level": 5,
+  "umbrales": [
+    {
+      "value": 16,
+      "categories": "Físico",
+      "tier_tpl": "T+2"
+    },
+    {
+      "value": 12,
+      "categories": "Magia",
+      "tier_tpl": "T+1"
+    },
+    {
+      "value": 8,
+      "categories": "General",
+      "tier_tpl": "T"
+    }
+  ],
+  "published": true,
+  "save_scale": {
+    "FÍS": "bonus",
+    "VOL": "bonus",
+    "MEN": "low"
+  },
+  "image_v": "90d15bdc10",
+  "tier": "Esbirro Élite"
+}

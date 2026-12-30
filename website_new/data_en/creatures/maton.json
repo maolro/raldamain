@@ -1,0 +1,98 @@
+{
+  "id": "maton",
+  "name": "Matón",
+  "type": "Humanoide",
+  "size": "Medium",
+  "level": 2,
+  "description": "",
+  "hits": 2,
+  "saves": {
+    "FÍS": "+5+1d6",
+    "VOL": "+5+1d6",
+    "MEN": "+2"
+  },
+  "umbrales": [
+    {
+      "value": 4,
+      "categories": "General",
+      "tier_tpl": "T"
+    },
+    {
+      "value": 12,
+      "categories": "Físico",
+      "tier_tpl": "T+2"
+    }
+  ],
+  "immune": [],
+  "senses": "",
+  "speed": "Paso 1",
+  "combat": {
+    "acciones": 2,
+    "reacciones": 1
+  },
+  "traits": [],
+  "actions": [
+    {
+      "name": "Garrote",
+      "desc": "",
+      "cost": 1,
+      "tags": [
+        "Coloso",
+        "Ataque",
+        "Físico"
+      ],
+      "bonus": "+5 + 1d6",
+      "range": "Adyacente",
+      "damage": "2d6 + 4 Contundente",
+      "mod_tpl": {
+        "damage": "MID Contundente",
+        "bonus": "+MOD"
+      }
+    },
+    {
+      "name": "Grapple",
+      "desc": "El objetivo está Agarrado (+5 + 1d6 FÍS para escapar)",
+      "tags": [
+        "Coloso",
+        "Ataque",
+        "Físico",
+        "Agarre"
+      ],
+      "cost": 1,
+      "bonus": "+5 + 1d6",
+      "range": "Adyacente",
+      "mod_tpl": {
+        "bonus": "+MOD",
+        "desc": "El objetivo está Agarrado (+MOD FÍS para escapar)"
+      }
+    },
+    {
+      "attacks": 0,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Si combate junto a un aliado, hace un ataque de coste 1 con Ventaja, y le otorga una Ventaja también a su aliado en su siguiente ataque. Estas mejoras no se acumulan con Voz del Comandante",
+      "name": "Combate en Equipo",
+      "tags": [
+        "Presencia",
+        "Mejora"
+      ],
+      "ability_id": "ab_1793014528491"
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry / Dodge",
+      "desc": "",
+      "bonus": "+5+1d6"
+    }
+  ],
+  "lore": "",
+  "tags": [],
+  "published": true,
+  "save_scale": {
+    "FÍS": "bonus",
+    "VOL": "bonus",
+    "MEN": "low"
+  },
+  "tier": "Esbirro"
+}

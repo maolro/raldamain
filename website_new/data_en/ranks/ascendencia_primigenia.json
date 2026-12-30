@@ -1,0 +1,216 @@
+{
+  "id": "ascendencia_primigenia",
+  "title": "Primal Ancestry",
+  "category": "Ascendencias",
+  "draft": true,
+  "image": "ascendencia_primigenia.jpg",
+  "stats": [
+    "Sabiduría",
+    "Chi",
+    "Chi"
+  ],
+  "description": "Te conviertes en un guardián de la naturaleza, conectando con los espíritus y las fuerzas primordiales del mundo. Adoptas formas bestiales, invocas espíritus, sanas heridas con energía vital y caminas entre el plano material y el espiritual.",
+  "fundamentals": [
+    "<strong>Poder innato:</strong> Incrementa tu reserva de Chi por un valor igual a tu Rango x 2.",
+    "<strong>Estadística principal:</strong> Sabiduría/Constitución + Rango."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Beast Form",
+          "tags": [
+            "Innata",
+            "Mejora"
+          ],
+          "cost": "1 Acción",
+          "duration": "Max 6 Rondas",
+          "desc": "Recibes Ventaja en todos tus tiros relacionados con estadísticas físicas y Sabiduría además que aumentas tus umbrales por Rango + 1. Este efecto dura hasta 6 rondas y cuando acabe reduces tu cordura por 1 por cada 2 rondas que hayas pasado en él.",
+          "toggle": {
+            "label": "Beast Form",
+            "umbrales": [
+              {
+                "value": "RANGO+1",
+                "categories": "General"
+              }
+            ],
+            "adv_stats": [
+              "FUE",
+              "DES",
+              "CON",
+              "SAB"
+            ],
+            "dice_up": [
+              "Natural"
+            ]
+          }
+        },
+        {
+          "name": "Aspecto Primigenio",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes visión nocturna y olfato agudo a distancia media. Los animales salvajes y espíritus te reconocen como aliado."
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Fuerza Animal",
+          "tags": [
+            "Innata",
+            "Mejora"
+          ],
+          "show_mod": false,
+          "desc": "Mientras te encuentres en Forma de la Bestia, aumentas el daño de tus ataques naturales por un dado y estos contarán como Mágicos para los propósitos de Umbrales.",
+          "condition": "Beast Form",
+          "toggle": {
+            "label": ""
+          }
+        },
+        {
+          "name": "Comunión con la Naturaleza",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "range": "Medium",
+          "desc": "Eres capaz de detectar presencias mágicas y espirituales a distancia media. Aprendes dos hechizos de Rango I relacionados con tu patrón espiritual, para los cuales puedes emplear Ascendencia Primigenia para lanzarlos.",
+          "spell_grants": [
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "patron"
+              ]
+            },
+            {
+              "count": 2,
+              "spell_rank": 2,
+              "from_rank": 4,
+              "sources": [
+                "patron"
+              ]
+            },
+            {
+              "count": 2,
+              "spell_rank": 3,
+              "from_rank": 6,
+              "sources": [
+                "patron"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Transformación Primigenia",
+          "tags": [
+            "Innata",
+            "Transmutación"
+          ],
+          "cost": "1 Acción, 2 Chi",
+          "duration": "1 hora",
+          "desc": "Te transformas en un Animal o Espíritu de nivel 5 o menos, recibiendo así 2 Impactos Temporales y adoptando sus estadísticas y habilidades. Esta habilidad solo puede usarse en Forma de la Bestia y terminará cuando se te acaben los impactos temporales. El nivel máximo de tu Forma de la Bestia aumenta por 3 en cada Rango adicional que obtengas, y puedes montar estadísticas nuevas de animales u otras criaturas fantásticas bajo permiso del DJ."
+        },
+        {
+          "name": "Llamar a los Espíritus",
+          "tags": [
+            "Divina",
+            "Invocación"
+          ],
+          "cost": "3 Acciones, 2 Chi",
+          "duration": "1 hora",
+          "desc": "Invoca un Espíritu de nivel 5 o inferior, el cual obedecerá tus órdenes. El nivel de la invocación aumentará por 3 por cada Rango adicional que reciba, y no puedes tener activas más de 4 invocaciones.",
+          "empower": "Invocas una criatura adicional con esta habilidad. "
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Vínculo Primigenio",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aumenta tus Umbrales al daño Fuego, Frío, Eléctrico, Sónico y Radiante por Rango + 2. ",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Fuego, Frío, Eléctrico, Sónico, Radiante"
+            }
+          ]
+        },
+        {
+          "name": "Sanación Espiritual",
+          "tags": [
+            "Innata",
+            "Sanación"
+          ],
+          "desc": "Al empezar una ronda en Forma de la Bestia, te recuperas de un impacto o reduces un efecto de estado por un paso. Este efecto se anula durante una ronda si eres herido por un arma de Hierro Frío."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Aura Primigenia",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Ventaja en tiros de salvación contra efectos Arcanos. Los objetos mágicos y glifos enemigos cercanos a ti tienen un 50% de probabilidad de fallar al activarse.",
+          "empower": "Anulas un efecto Arcano de Rango II o menos lanzado a distancia cercana a ti. Este efecto no consume Reacciones."
+        },
+        {
+          "name": "Paso Espiritual",
+          "tags": [
+            "Innata",
+            "Espacial"
+          ],
+          "cost": "1 acción",
+          "desc": "Entras o sales del plano espiritual. Puedes llevar contigo a otras criaturas voluntarias o inconscientes que estén en contacto contigo.",
+          "empower": "Entras al plano espiritual para esquivar un ataque dirigido a ti. Esto consumirá una Reccción."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Despertar la Bestia",
+          "tags": [
+            "Innata",
+            "Transformación"
+          ],
+          "cost": "1 acción, 5 chi",
+          "duration": "6 rondas",
+          "desc": "Te transformas en un avatar primigenio de poder devastador. Obtienes +20 Vitalidad temporal y 6 contadores de escudo. Tus estadísticas físicas (FUE, DES, CON) suben a 12 y tu DEF sube a 20. Obtienes Inmunidad a efectos Mentales, de Miedo, Aflicciones y de Toque. Tu tamaño aumenta en un paso, tus ataques naturales infligen 1d10 de daño adicional y cuentan como material superior III. Obtienes también Velocidad de Vuelo 1 u otra característica similar. Mientras dure la transformación, las habilidades de Rango III o menos de un rango de tu elección no cuestan chi (salvo para empoderar)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "magia_fuego",
+  "title": "Fire Magic",
+  "category": "Elementalismo",
+  "draft": true,
+  "image": "magia_fuego.jpg",
+  "stats": [
+    "Carisma",
+    "Elementalismo",
+    "Innato"
+  ],
+  "description": "Controlas las llamas para causar destrucción, alterar el campo de batalla y protegerte.",
+  "parry": {
+    "name": "Magic Parry",
+    "tag": "Fuego",
+    "against": "Fuego, Frío, Radiante, Agua y Naturaleza"
+  },
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Carisma + Rango.",
+    "<strong>Parada mágica:</strong> Usas Magia de Fuego para defensa. Protege contra Fuego, Frío, Radiante, Agua y Naturaleza."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Llamarada",
+          "tags": [
+            "Fuego",
+            "Ataque",
+            "A distancia",
+            "Magia"
+          ],
+          "cost": "1+ Acciones",
+          "range": "Medium",
+          "desc": "Puedes emplear una acción adicional aumentar el daño base de este ataque por 1d6 (máx 2 veces).",
+          "empower": "Ataca a un objetivo adicional.",
+          "damage": "1d6 + CAR",
+          "damage_type": "Fuego"
+        },
+        {
+          "name": "Aliento de Fuego",
+          "tags": [
+            "Fuego",
+            "Ataque",
+            "Área",
+            "Magia"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "area": "Cono pequeño",
+          "desc": "Este ataque prende objetos inflambales y elimina efectos de Hielo, Agua o Naturaleza.",
+          "empower": "Aumenta el daño base por un dado. Si has empoderado dos veces, aumenta el área por un paso.",
+          "damage": "2d6 + CAR",
+          "damage_type": "Fuego"
+        },
+        {
+          "name": "Fuego Interno",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aumenta tus Umbrales al daño Fuego y Frío por Rango + 1, además de Inmunidad al calor y frío extremo. Tienes también visión térmica a distancia media.",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Fuego"
+            },
+            {
+              "value": "RANGO+1",
+              "categories": "Frío"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Muro de Llamas",
+          "tags": [
+            "Fuego",
+            "Duradero",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "range": "Medium",
+          "area": "Esfera pequeña / Línea media",
+          "duration": "Una ronda",
+          "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo RANGOx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren 1d6 + CAR daño Fuego que quema objetos inflamables."
+        },
+        {
+          "name": "Bola de Fuego",
+          "tags": [
+            "Fuego",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "1+ Acciones, 1 Chi",
+          "range": "Medium",
+          "area": "Radio pequeño",
+          "crit": "Afectados sufren quemadura media.",
+          "desc": "Prende objetos inflamables en el área afectada. Puedes emplear una Acción para aumentar el daño por un dado.",
+          "empower": "Lanza una bola adicional con la misma carga a otro objetivo.",
+          "damage": "1d6",
+          "damage_type": "Fuego"
+        },
+        {
+          "name": "Infusión de Fuego",
+          "tags": [
+            "Fuego",
+            "Pasiva"
+          ],
+          "desc": "Puedes emplear tu modificador de Magia de Fuego para tus tiros de ataque con armas y esquiva, o aplicar técnicas de armas a ataques de Magia de Fuego. No puede aplicarse a Armas de Fuego.",
+          "replace_mod": [
+            "Parada",
+            "Arma"
+          ],
+          "empower": "Un ataque de arma provoca 2d6 daño Fuego adicional al impactar. Este daño aumenta por un dado por cada Rango adicional que recibas",
+          "toggle": {
+            "label": "Infusión de Fuego",
+            "damage": "+(RANGO)d6",
+            "damage_type": "Fuego",
+            "damage_tags": [
+              "Ataque+Físico"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Maestro de las Llamas",
+          "tags": [
+            "Fuego",
+            "Duradera"
+          ],
+          "desc": "Recibes Ventaja en todos tus tiros relacionados con Magia de Fuego y aumentas su daño base por un dado. El área a distancia media de ti cuenta como calor extremo, prendiendo objetos inflamables y contrarrestando efectos de Frío.",
+          "duration": "6 rondas",
+          "cost": "2 Acciones, 2 Chi"
+        },
+        {
+          "name": "Erupción Abrasadora",
+          "tags": [
+            "Fuego",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "1 Acción, 2 chi",
+          "area": "Esfera pequeña",
+          "desc": "Creas una explosión centrada en ti que inflige 3d8 + CAR daño Fuego al impactar. Si el objetivo ya está en llamas, solo puede defenderse con un tiro de salvación de Voluntad y sufrirá la mitad de daño en caso de éxito.",
+          "empower": "Aumenta el daño de este hechizo por un dado adicional, o ataca de nuevo a todas las criaturas en el área afectada. Si empoderas dos veces, el radio del efecto aumenta a medio."
+        },
+        {
+          "name": "Propulsión",
+          "tags": [
+            "Fuego",
+            "Duradera"
+          ],
+          "cost": "1 Acción, 2 chi",
+          "duration": "Focus",
+          "desc": "Obtienes velocidad de vuelo 2 hasta que termine este efecto. Además, podrás emplear Esquiva y Parada para defenderte de ataques y quedarte con el resultado que más te convenga. Esto no se acumula con otras habilidades similares.",
+          "empower": "Obtienes +10 en un tiro de Esquiva. ",
+          "toggle": {
+            "label": "Propulsión",
+            "adv": [
+              "Esquiva"
+            ]
+          }
+        }
+      ],
+      "passive": "Todos tus hechizos de Fuego sustituyen sus dados de daño por d8."
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Renacer del Fénix",
+          "tags": [
+            "Fuego",
+            "Reacción",
+            "Sanación"
+          ],
+          "cost": "1 Chi",
+          "desc": "Te recuperas un Impacto o te curas de un efecto de estado. Para emplear esta habilidad debes estar en un lugar en llamas o sufrir un ataque de daño Fuego, cuyo daño se anula de inmediato."
+        },
+        {
+          "name": "Torbellino de Fuego",
+          "tags": [
+            "Fuego",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "1 Acción, 2 chi",
+          "range": "Medium",
+          "area": "Columna grande",
+          "duration": "Focus",
+          "crit": "Afectados sufren quemadura media.",
+          "desc": "Este ataque prende objetos inflamables en su área afectada. Mientras mantengas la concentración, puedes emplear una Acción para mover este efecto un paso y atacar a cada objetivo en su camino. ",
+          "empower": "Crea un torbellino adicional en otra posición. Cuando gastes una acción para controlar un torbellino, puedes mover ambos y atacar a cada objetivo a su paso.",
+          "damage": "3d8 + CAR",
+          "damage_type": "Fuego"
+        },
+        {
+          "name": "Elemento del Poder",
+          "tags": [
+            "Pasiva",
+            "Fuego"
+          ],
+          "desc": "Una vez por ronda, puedes reducir tus Impactos máximos por 1 para recuperar 3 chi de tu reserva."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "passive": "Los dados de daño base aumentan a d10.",
+      "abilities": [
+        {
+          "name": "Lluvia de Brasas",
+          "tags": [
+            "Fuego",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "range": "Medium",
+          "area": "4 Esferas pequeñas",
+          "crit": "Afectados sufren quemadura grave.",
+          "desc": "Lanza 4 explosiones simultáneas que infligen 4d10 + CAR daño Fuego. Puedes dejar bolas suspendidas para lanzarlas en un turno posterior.",
+          "empower": "Crea una bola de fuego adicional, atacando a otra localización o al mismo punto otra vez."
+        },
+        {
+          "name": "Rayo de Plasma",
+          "tags": [
+            "Fuego",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "1 acción, 3 chi",
+          "range": "Lejano",
+          "area": "Línea grande",
+          "crit": "Herido-3 (permanente).",
+          "desc": "Rayo que inflige 4d10 + CAR daño Radiante. Ignora muros, armadura y escudos.",
+          "empower": "Afecta a un objetivo adicional que puedas alcanzar o lanza de nuevo este hechizo sin la necesidad de pagar chi."
+        },
+        {
+          "name": "Llama Viviente",
+          "tags": [
+            "Fuego",
+            "Duradera",
+            "Reacción"
+          ],
+          "cost": "1 Acción/Reacción, 2 chi",
+          "duration": "1 Ronda",
+          "desc": "Te transformas en fuego. Obtienes Inmunidad a efectos Físicos no-mágicos, Agarres, Mentales, Fuego y Aflicciones, pero pierdes toda tu Defensa y recibes Vulnerabilidad a efectos de Agua y Hielo. Esta habilidad puede emplearse como reacción para evitar automáticamente un efecto.",
+          "toggle": {
+            "label": "Llama Viviente",
+            "immunities": [
+              "Físico no-mágico",
+              "Grapple",
+              "Mental",
+              "Fire",
+              "Affliction"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Ascended",
+      "draft": true,
+      "passive": "Aumenta estadística de Constitución por 1.",
+      "abilities": [
+        {
+          "name": "Forma Elemental",
+          "tags": [
+            "Fuego",
+            "Duradera"
+          ],
+          "cost": "1 acción, 5 chi",
+          "duration": "Seis rondas",
+          "desc": "Obtienes 6 Impactos Temporales. Tus estadísticas físicas y CAR pasan a 12, aumentas tus umbrales por Rango+2 y añades un dado de daño a tus hechizos. Además, tienes activos los hechizos Aura Abrasadora y Propulsión, recibiendo así velocidad de vuelo 2 y contadores de escudo iguales a tu Rango. Tus hechizos de Magia de Fuego de Rango III o menos no te costarán chi para ser lanzados.",
+          "toggle": {
+            "label": "Forma Elemental",
+            "stat_min": 12,
+            "stat_min_list": [
+              "str",
+              "dex",
+              "con",
+              "cha"
+            ],
+            "damage": "+1 dado",
+            "ce": "rango",
+            "damage_tags": [
+              "Fuego"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

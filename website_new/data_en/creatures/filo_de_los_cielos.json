@@ -1,0 +1,169 @@
+{
+  "id": "filo_de_los_cielos",
+  "name": "Filo de los Cielos",
+  "type": "Humanoide",
+  "size": "Medium",
+  "level": 17,
+  "description": "",
+  "hits": 6,
+  "saves": {
+    "FÍS": "+15+3d6",
+    "VOL": "+15+2d6",
+    "MEN": "+15+1d6"
+  },
+  "umbrales": [
+    {
+      "value": 18,
+      "categories": "Interno"
+    },
+    {
+      "value": 24,
+      "categories": "General"
+    },
+    {
+      "value": 30,
+      "categories": "Mágico, Físico"
+    },
+    {
+      "value": 36,
+      "categories": "Fuego"
+    },
+    {
+      "value": 42,
+      "categories": "Eléctrico, Sónico"
+    }
+  ],
+  "immune": [],
+  "senses": "",
+  "speed": "Paso 16, Vuelo 24",
+  "combat": {
+    "acciones": 3,
+    "reacciones": 2
+  },
+  "traits": [],
+  "actions": [
+    {
+      "name": "Tajo de los Vientos",
+      "desc": "Empuja un paso al impactar. Si impacta con ambos ataques, derriba al objetivo del aire.",
+      "attacks": 2,
+      "cost": 1,
+      "bonus": "+15+4d6",
+      "range": "Medium",
+      "area": "Línea Media",
+      "damage": "5d10 + 9 Cortante",
+      "tags": [
+        "Ataque",
+        "Aire",
+        "Area"
+      ]
+    },
+    {
+      "name": "Relámpago en Cadena",
+      "desc": "Los objetivos con armadura metálica tienen Desventaja defendiéndose.",
+      "tags": [
+        "Ataque",
+        "Tormenta"
+      ],
+      "attacks": 2,
+      "cost": 1,
+      "area": "Línea Media",
+      "range": "Lejano",
+      "bonus": "+15+4d6",
+      "damage": "4d10 + 9 Eléctrico"
+    },
+    {
+      "name": "Apuntar Ataque",
+      "desc": "Recibe +6 en su siguiente tiro de ataque.",
+      "cost": 1
+    },
+    {
+      "name": "Torbellino",
+      "tags": [
+        "Aire",
+        "Duradero",
+        "Agarre"
+      ],
+      "area": "Radio medio",
+      "range": "Medium",
+      "bonus": "+15+4d6",
+      "desc": "Los afectados quedan enredados y deben tener éxito en un tiro de salvación Físico contra +15+3d6 o quedan agarrados hasta que escapen. Pueden repetir el tiro cada turno hasta lograrlo.",
+      "cost": 1,
+      "damage": "4d10 + 9 Contundente"
+    },
+    {
+      "name": "Huracán",
+      "desc": "Empuja dos pasos, derriba a todos los objetivos voladores y destruye todas las estructuras en el área afectada. ",
+      "tags": [
+        "Ataque",
+        "Aire",
+        "Area"
+      ],
+      "cost": 2,
+      "bonus": "+15+4d6",
+      "area": "Cono grande",
+      "damage": "6d10 + 9 Contundente"
+    },
+    {
+      "name": "Voltio Cruel",
+      "desc": "El afectado tiene Desventaja defendiéndose. Si falla, debe tener éxito en un tiro de salvación de Voluntad contra +15+3d6 o queda Aturdido, Herido y recibe un impacto adicional.",
+      "cost": 2,
+      "tags": [
+        "Ataque",
+        "Tormenta"
+      ],
+      "move": 8,
+      "range": "1",
+      "bonus": "+15+4d6",
+      "damage": "6d10 + 9 Eléctrico",
+      "area": "Línea media"
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Evasión",
+      "tags": [
+        "Reflejos",
+        "Defensiva"
+      ],
+      "cost": 1,
+      "desc": "Suma +10 a su tiro defensivo.",
+      "move": 8
+    },
+    {
+      "name": "Muro de Aire",
+      "cost": 1,
+      "desc": "Aumenta todos sus umbrales de daño en 6. Los atacantes cuerpo a cuerpo sufren 3d10 + 9 daño Cortante y son empujados.",
+      "id": "muro-de-aire_1778707098298",
+      "type": "reaction",
+      "tags": [
+        "Aire",
+        "Defensiva"
+      ]
+    },
+    {
+      "name": "Absorber Aire",
+      "desc": "Recupera 1 Impacto y se sana de un efecto de estado negativo si es impactado por un efecto de Aire o Tormenta que no atraviese su umbral.",
+      "cost": 1,
+      "id": "absorber-aire_1778748254508",
+      "type": "reaction",
+      "tags": [
+        "Aire",
+        "Sanacion"
+      ]
+    },
+    {
+      "name": "Uno con los Vientos",
+      "desc": "Se vuelve Incorpóreo hasta el final de ronda, recibiendo Inmunidad a efectos Físicos, Fuego, Mentales y Aflicciones a costa de recibir Desventaja contra efectos de Aire. Solo podrá emplear efectos de Aire en esta forma y puede salir antes si lo desea.",
+      "cost": 1,
+      "tags": [
+        "Aire",
+        "Defensiva"
+      ],
+      "id": "forma-de-fuego_1783973232927",
+      "type": "reaction"
+    }
+  ],
+  "lore": "",
+  "tags": [],
+  "image_v": "77d22717ca"
+}

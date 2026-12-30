@@ -1,0 +1,334 @@
+{
+  "arco": {
+    "cost": "2 Acciones",
+    "damage": "2d6",
+    "damage_type": "Perforante",
+    "description": "",
+    "name": "Arco",
+    "range": "Distancia lejana",
+    "skill": "armas-a-distancia",
+    "tags": "Físico, Ataque, A Distancia",
+    "type": "Accion"
+  },
+  "armadura-del-mago": {
+    "description": "",
+    "name": "Armadura del Mago",
+    "tags": "Objeto",
+    "type": "Pasiva",
+    "umbrales": [
+      {
+        "categories": "Físico",
+        "value": 3
+      },
+      {
+        "categories": "Mágico",
+        "value": 3
+      }
+    ]
+  },
+  "bateria-de-chi": {
+    "chi": 3,
+    "description": "Tiene una batería de chi que aumenta su reserva máxima de chi por 3. (ya incluida)",
+    "name": "Batería de Chi",
+    "tags": "Objeto, Arcano",
+    "type": "Pasiva"
+  },
+  "bomba": {
+    "area": "Radio Corto",
+    "cost": "1 Acción",
+    "damage": "2d6",
+    "damage_type": "Fuego",
+    "description": "",
+    "name": "Bomba",
+    "range": "Medium",
+    "tags": "Objeto",
+    "type": "Accion"
+  },
+  "bomba-2": {
+    "area": "Radio Corto",
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Fuego",
+    "description": "",
+    "name": "Bomba",
+    "range": "Medium",
+    "tags": "Físico, Ataque, Asesino",
+    "type": "Accion"
+  },
+  "cadena": {
+    "cost": "1 Acción",
+    "damage": "1d8",
+    "damage_type": "Contundente",
+    "description": "En lugar de hacer daño, puede Enredar al objetivo.",
+    "name": "Chain",
+    "range": "Cercana",
+    "skill": "cadenas",
+    "tags": "Físico, Ataque",
+    "type": "Accion"
+  },
+  "daga": {
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Perforante",
+    "description": "",
+    "name": "Daga",
+    "range": "Adyacente o Distancia media",
+    "skill": "armas-ligeras",
+    "tags": "Físico, Ataque, A Distancia",
+    "type": "Accion"
+  },
+  "escopeta": {
+    "area": "Cono Pequeño",
+    "cost": "2 Acciones",
+    "damage": "3d8",
+    "damage_type": "Perforante",
+    "description": "",
+    "name": "Escopeta",
+    "range": "Adyacente",
+    "tags": "Físico, Ataque, Duelo, Coloso, Arma de Fuego",
+    "type": "Accion"
+  },
+  "escudo": {
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Contundente",
+    "description": "",
+    "name": "Shield",
+    "range": "Adyacente",
+    "skill": "escudo",
+    "tags": "Físico, Ataque, Escudo",
+    "type": "Accion"
+  },
+  "espada-larga": {
+    "cost": "1 Acción",
+    "damage": "1d8",
+    "damage_type": "Cortante",
+    "name": "Espada Larga",
+    "range": "Adyacente",
+    "skill": "armas-de-duelo",
+    "tags": "Físico, Ataque",
+    "type": "Accion"
+  },
+  "espada-ropera": {
+    "cost": "1 Acción",
+    "damage": "1d8",
+    "damage_type": "Perforante",
+    "description": "",
+    "name": "Espada Ropera",
+    "range": "Adyacente",
+    "skill": "armas-de-duelo",
+    "tags": "Físico, Ataque",
+    "type": "Accion"
+  },
+  "garra": {
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Cortante",
+    "name": "Garra",
+    "range": "Adyacente",
+    "skill": "estilo-salvaje",
+    "tags": "Físico, Ataque, Marcial, Natural",
+    "type": "Accion"
+  },
+  "garrote": {
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Contundente",
+    "description": "",
+    "name": "Garrote",
+    "range": "Adyacente",
+    "skill": "armas-pesadas",
+    "tags": "Físico, Ataque, Pesada",
+    "type": "Accion"
+  },
+  "golpe": {
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Contundente",
+    "description": "",
+    "name": "Golpe",
+    "range": "Adyacente",
+    "tags": "Físico, Ataque, Marcial, Natural",
+    "type": "Accion"
+  },
+  "golpe-serpiente": {
+    "cost": "1 Acción",
+    "description": "+MOD para atacar, Adyacente, 1DD + STAT daño Contundente, Perforante o Cortante.",
+    "name": "Golpe Serpiente",
+    "skill": "estilo-serpiente",
+    "tags": "Físico, Ataque, Marcial, Serpiente",
+    "type": "Accion"
+  },
+  "gran-hacha": {
+    "cost": "2 Acciones",
+    "damage": "3d6",
+    "damage_type": "Cortante",
+    "description": "El portador recibe Desventaja en todos sus tiros de Parada con esta arma.",
+    "name": "Gran Hacha",
+    "range": "Adyacente",
+    "skill": "armas-pesadas",
+    "tags": "Físico, Ataque, Pesada",
+    "type": "Accion"
+  },
+  "gran-maza": {
+    "cost": "2 Acciones",
+    "damage": "3d6",
+    "damage_type": "Contundente",
+    "description": "El portador recibe Desventaja en todos sus tiros de Parada con esta arma.",
+    "name": "Gran Maza",
+    "range": "Adyacente",
+    "skill": "armas-pesadas",
+    "tags": "Físico, Ataque, Pesada",
+    "type": "Accion"
+  },
+  "hacha-de-batalla": {
+    "cost": "2 Acciones",
+    "damage": "2d6",
+    "damage_type": "Cortante",
+    "name": "Hacha de Batalla",
+    "range": "Adyacente",
+    "skill": "armas-pesadas",
+    "tags": "Físico, Ataque, Pesada",
+    "type": "Accion"
+  },
+  "hacha-de-mano": {
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Cortante",
+    "description": "",
+    "name": "Hacha de Mano",
+    "range": "Adyacente o Distancia Media",
+    "tags": "Físico, Ataque, Marcial",
+    "type": "Accion"
+  },
+  "jabalina": {
+    "cost": "1 Acción",
+    "damage": "1d8",
+    "damage_type": "Perforante",
+    "description": "Puede lanzarse para aumentar su alcance a distancia media.",
+    "name": "Jabalina",
+    "range": "Distancia cercana",
+    "skill": "alabardas",
+    "tags": "Físico, Ataque, Alabarda, A Distancia",
+    "type": "Accion"
+  },
+  "lanza": {
+    "cost": "2 Acciones",
+    "damage": "1d10",
+    "damage_type": "Perforante",
+    "description": "",
+    "name": "Lanza",
+    "range": "Distancia cercana",
+    "skill": "alabardas",
+    "tags": "Físico, Ataque, Alabarda",
+    "type": "Accion"
+  },
+  "latigo": {
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Contundente",
+    "description": "",
+    "name": "Látigo",
+    "range": "Distancia cercana",
+    "skill": "cadenas",
+    "tags": "Físico, Ataque, Cadena",
+    "type": "Accion"
+  },
+  "mandoble": {
+    "cost": "2 Acciones",
+    "damage": "2d6",
+    "damage_type": "Cortante",
+    "description": "",
+    "name": "Mandoble",
+    "range": "Adyacente",
+    "skill": "armas-pesadas",
+    "tags": "Físico, Ataque, Pesada",
+    "type": "Accion"
+  },
+  "martillo-de-guerra": {
+    "cost": "2 Acciones",
+    "damage": "2d6",
+    "damage_type": "Contundente",
+    "name": "Martillo de Guerra",
+    "range": "Adyacente",
+    "skill": "armas-pesadas",
+    "tags": "Físico, Ataque",
+    "type": "Accion"
+  },
+  "mordisco": {
+    "cost": "1 Acción",
+    "damage": "1d6",
+    "damage_type": "Perforante",
+    "name": "Mordisco",
+    "range": "Adyacente",
+    "skill": "estilo-salvaje",
+    "tags": "Físico, Ataque, Marcial, Natural",
+    "type": "Accion"
+  },
+  "mosqueton": {
+    "cost": "1 Acción",
+    "damage": "3d8",
+    "damage_type": "Perforante",
+    "description": "No puede ser infundida con hechizos ni recibir mejoras mágicas.",
+    "name": "Mosquetón",
+    "range": "Distancia lejana",
+    "skill": "armas-a-distancia",
+    "tags": "Físico, Ataque, A Distancia, Arma de Fuego",
+    "type": "Accion"
+  },
+  "parada-con-escudo": {
+    "description": "+MOD para defenderse. Funciona contra ataques cuerpo a cuerpo y a distancia",
+    "name": "Parada con Escudo",
+    "skill": "escudo",
+    "tags": "Físico, Defensivo, Escudo",
+    "type": "Reaccion"
+  },
+  "pistola-de-mano": {
+    "cost": "1 Acción",
+    "damage": "2d8",
+    "damage_type": "Perforante",
+    "description": "No puede ser infundida con hechizos ni recibir mejoras mágicas.",
+    "name": "Pistola de Mano",
+    "range": "Distancia media",
+    "skill": "armas-a-distancia",
+    "tags": "Físico, Ataque, A Distancia, Arma de Fuego",
+    "type": "Accion"
+  },
+  "rifle-de-asalto": {
+    "cost": "1 Acción",
+    "damage": "3d8",
+    "damage_type": "Perforante",
+    "description": "No puede ser infundida con hechizos ni recibir mejoras mágicas.",
+    "name": "Fusil",
+    "range": "Lejano",
+    "tags": "Físico, Ataque, Arma de Fuego",
+    "type": "Accion"
+  },
+  "rifle-francotirador": {
+    "cost": "1 Acción",
+    "damage": "3d8",
+    "damage_type": "Perforante",
+    "description": "Tienes Desventaja atacando a enemigos a distancia corta o inferior. No puede ser infundida con hechizos ni recibir mejoras mágicas.",
+    "name": "Rifle Francotirador",
+    "range": "Extremo",
+    "tags": "Físico, Ataque, Arma de Fuego",
+    "type": "Accion"
+  },
+  "sable": {
+    "cost": "1 Acción",
+    "damage": "1d8",
+    "damage_type": "Cortante",
+    "description": "",
+    "name": "Sable",
+    "range": "Adyacente",
+    "tags": "Físico, Ataque",
+    "type": "Accion"
+  },
+  "pocion-de-sanacion": {
+    "name": "Poción de Sanación",
+    "type": "Accion",
+    "tags": "Objeto",
+    "description": "Recuperas un Impacto y te curas de un efecto de estado. Esto consumirá el objeto.",
+    "cost": "1 Acción"
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "arshalani",
+    "name": "Arshalaní",
+    "count": {
+      "names": 76,
+      "m": 76,
+      "f": 0,
+      "surnames": 0,
+      "places": 0
+    }
+  },
+  {
+    "id": "chothgar",
+    "name": "Chothgar",
+    "count": {
+      "names": 34,
+      "m": 24,
+      "f": 10,
+      "surnames": 10,
+      "places": 0
+    }
+  },
+  {
+    "id": "elfos",
+    "name": "Elfos",
+    "count": {
+      "names": 197,
+      "m": 98,
+      "f": 99,
+      "surnames": 100,
+      "places": 0
+    }
+  },
+  {
+    "id": "iskarianos",
+    "name": "Iskarianos",
+    "count": {
+      "names": 23,
+      "m": 14,
+      "f": 9,
+      "surnames": 9,
+      "places": 0
+    }
+  },
+  {
+    "id": "kratenses",
+    "name": "Kratenses",
+    "count": {
+      "names": 429,
+      "m": 215,
+      "f": 214,
+      "surnames": 212,
+      "places": 173
+    }
+  },
+  {
+    "id": "mazarinos",
+    "name": "Mazarinos",
+    "count": {
+      "names": 200,
+      "m": 100,
+      "f": 100,
+      "surnames": 100,
+      "places": 150
+    }
+  },
+  {
+    "id": "shinri",
+    "name": "Shinri",
+    "count": {
+      "names": 200,
+      "m": 100,
+      "f": 100,
+      "surnames": 100,
+      "places": 0
+    }
+  },
+  {
+    "id": "temash",
+    "name": "Temash",
+    "count": {
+      "names": 354,
+      "m": 186,
+      "f": 168,
+      "surnames": 185,
+      "places": 190
+    }
+  },
+  {
+    "id": "ustileses",
+    "name": "Ustileses",
+    "count": {
+      "names": 294,
+      "m": 174,
+      "f": 120,
+      "surnames": 186,
+      "places": 150
+    }
+  }
+]

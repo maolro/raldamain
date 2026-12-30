@@ -1,0 +1,212 @@
+{
+  "id": "mente_desencadenada",
+  "title": "Unleashed Mind",
+  "category": "Combate",
+  "draft": true,
+  "image": "mente_desencadenada.jpg",
+  "stats": [
+    "Inteligencia",
+    "Chi"
+  ],
+  "description": "Conectas tu mente con un plano superior para alcanzar un estado cognitivo absoluto. Obtienes poderes psíquicos y resistencia mental a costa de tu propia cordura.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Poder de la mente:</strong> Usas (INT + Rango) para las habilidades de esta rama."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Unleashed Mind",
+          "tags": [
+            "Mente desencadenada",
+            "Mejora"
+          ],
+          "duration": "Max 6 rondas",
+          "desc": "Obtienes Ventaja en todos sus tiros relacionados con estadísticas mentales, incluyendo Ataque, Defensa, Habilidad y Salvación, además que aumenta su daño base con magia por un dado. Este efecto dura hasta 6 rondas y cuando acabe reduces tu cordura por 1 por cada 2 rondas que hayas pasado en él. No afecta a las Armas de Fuego.",
+          "toggle": {
+            "label": "Unleashed Mind",
+            "adv": [
+              "Ataque",
+              "Parada Mágica",
+              "Mental"
+            ],
+            "damage": "+1 dado",
+            "damage_tags": [
+              "Ataque+Magia"
+            ],
+            "adv_stats": [
+              "INT",
+              "SAB",
+              "CAR"
+            ]
+          },
+          "cost": "1 Acción"
+        },
+        {
+          "name": "Agilidad Mental",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes RANGO + 2 niveles de talento adicionales para mejorar tus habilidades.",
+          "talpoints": "RANGO+2"
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Poder del Dolor",
+          "tags": [
+            "Mente desencadenada",
+            "Mental",
+            "Pasiva"
+          ],
+          "desc": "Mientras te encuentres en Mente Desencadenada ignoras los efectos Herido I y II. además que aumentas tus umbrales por RANGO.",
+          "condition": "Unleashed Mind",
+          "umbrales": [
+            {
+              "value": "RANGO",
+              "categories": "General"
+            }
+          ],
+          "immunities": [
+            "Herido I",
+            "Herido I"
+          ]
+        },
+        {
+          "name": "Conocimiento Arcano",
+          "tags": [
+            "Mente desencadenada",
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aprendes dos hechizos nuevos de Rango I, los cuales pueden emplear tu modificador de Mente Desencadenada. ",
+          "spell_grants": [
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "cat:Arcano",
+                "cat:Ocultismo"
+              ],
+              "from_rank": 2
+            },
+            {
+              "count": 1,
+              "spell_rank": 1,
+              "sources": [
+                "cat:Arcano",
+                "cat:Ocultismo"
+              ],
+              "from_rank": 3
+            },
+            {
+              "count": 1,
+              "spell_rank": 2,
+              "sources": [
+                "cat:Arcano",
+                "cat:Ocultismo"
+              ],
+              "from_rank": 4
+            },
+            {
+              "count": 1,
+              "spell_rank": 2,
+              "sources": [
+                "cat:Arcano",
+                "cat:Ocultismo"
+              ],
+              "from_rank": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Concentración Superior",
+          "tags": [
+            "Mente desencadenada",
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Mientras te encuentres en Mente Desencadenada eres inmune a los efectos Desconcertado y Confundido, además que no perderás la concentración en efectos salvo que sufras los efectos de nivel 3 o superior."
+        },
+        {
+          "name": "Expoliar la Mente",
+          "tags": [
+            "Mente desencadenada",
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Puedes reducir tu cordura máxima por 1 para recuperar 3 chi de tu reserva. Esta habilidad solo puede usarse una vez por ronda."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Sentido Arcano",
+          "tags": [
+            "Mente desencadenada",
+            "Innata",
+            "Pasiva"
+          ],
+          "range": "Medium",
+          "desc": "Puedes identificar las propiedades de hechizos y objetos mágicos. Obtienes vista ciega a alcance medio.",
+          "empower": "Suprimes las propiedades de un objeto mágico o hechizo activo. Coste: 1 chi o 2 de Cordura."
+        },
+        {
+          "name": "Psique Retorcida",
+          "tags": [
+            "Mente desencadenada",
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Inmunidad a Miedo y efectos Mentales. Reacción: Cuando recibes un ataque mental, lo reflejas al atacante, obligándole a defenderse de su propio efecto."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "División Mental",
+          "tags": [
+            "Mente desencadenada",
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Mientras dure el estado Mente Desencadenada, obtienes un turno adicional completo con 3 acciones, a -10 de Iniciativa."
+        },
+        {
+          "name": "Mente sobre Cuerpo",
+          "tags": [
+            "Mente desencadenada",
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Puedes luchar a 0 PV o menos sin penalizadores. Ignoras Herido-1, Herido-2 y Herido-3 (permanentes). Al terminar el estado, si tus PV son inferiores a -CON, mueres instantáneamente. Además, pierdes Cordura igual al daño recibido durante el estado. [AVISO AUTOR: No queda claro si la pérdida de Cordura se refiere al daño total acumulado o solo al daño del último turno.]"
+        }
+      ]
+    }
+  ]
+}

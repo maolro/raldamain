@@ -1,0 +1,213 @@
+{
+  "id": "ascendencia_abisal",
+  "title": "Abyssal Ancestry",
+  "category": "Ascendencias",
+  "draft": true,
+  "image": "ascendencia_abisal.jpg",
+  "stats": [
+    "Carisma",
+    "Constitución",
+    "Innata"
+  ],
+  "description": "Canalizas el poder de entidades olvidadas para transformar tu cuerpo y mente. Obtienes gran poder físico y mágico a cambio de tu propia cordura y humanidad.",
+  "fundamentals": [
+    "<strong>Poder innato:</strong> Incrementa tu reserva de Chi por un valor igual a tu Rango x 2.",
+    "<strong>Modificador:</strong> Carisma o Constitución + Rango.",
+    "<strong>Naturaleza Caótica:</strong> Tus poderes provienen del abismo, lo que puede provocar locura o pérdida de control si se abusa de ellos."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Tocado por la Locura",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Ventaja en tiros de salvación Mentales y obtienes Resistencia Mágica igual a tu Rango + 1 (ya incluido). Las criaturas abisales te reconocen como aliado y adquieres una locura permanente.",
+          "saves": [
+            "Mental"
+          ],
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Mágico"
+            }
+          ]
+        },
+        {
+          "name": "Abyssal Fury",
+          "tags": [
+            "Innata",
+            "Mejora"
+          ],
+          "duration": "Max 6 Rondas",
+          "desc": "Despiertas el poder abisal en tu interior, otorgándote Ventaja en todos tus tiros. Este efecto dura hasta 6 rondas y cuando acabe reduces tu cordura por 1 por cada 2 rondas que hayas pasado en él.",
+          "toggle": {
+            "label": "Abyssal Fury",
+            "adv_all": true
+          },
+          "cost": "1 Acción"
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "passive": "Incrementa tu estadística de CAR y su limitador máximo en 1.",
+      "abilities": [
+        {
+          "name": "Mutación",
+          "tags": [
+            "Innata",
+            "Mejora"
+          ],
+          "cost": "1 chi",
+          "duration": "1 Ronda",
+          "desc": "Modificas tu cuerpo para obtener un beneficio a tu elección durante una ronda. Algunas opciones son las siguientes:\n- Obtienes la capacidad de Volar, Nadar o Excavar\n- Recibes Resistencia RANGO+1 contra un tipo de daño específico\n- Aumenta tus dados de daño base en ataques naturales por un dado"
+        },
+        {
+          "name": "Poder Antinatural",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes vista a ciegas y detectas magia a distancia media. Aprendes dos hechizos de Rango I relacionados con tu patrón abisal, los cuales pueden emplear tu modificador de Ascendencia Abisal.",
+          "spell_grants": [
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "patron"
+              ]
+            },
+            {
+              "count": 2,
+              "spell_rank": 2,
+              "sources": [
+                "patron"
+              ],
+              "from_rank": 4
+            },
+            {
+              "count": 2,
+              "spell_rank": 3,
+              "sources": [
+                "patron"
+              ],
+              "from_rank": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Abrazar la Locura",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Mientras te encuentres en Furia Abisal, puedes reducir tu Cordura máxima en 1 para recuperar 3 chi. Esta habilidad no puede usarse más de una vez por ronda, y la reducción se recuperará al cabo de un día."
+        },
+        {
+          "name": "Invocación Abisal",
+          "tags": [
+            "Innata",
+            "Invocación"
+          ],
+          "cost": "3 acciones, 2 chi",
+          "duration": "1 Hora",
+          "desc": "Invocas una criatura abisal con un Nivel máximo igual a 5. Este nivel aumentará en 3 cada vez que obtengas un Rango adicional, y no puedes tener más de 4 criaturas invocadas a la vez.",
+          "empower": "Invoca una criatura adicional"
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "passive": "Incrementa tu estadística de CON y su limitador en +1. Aprendes 2 hechizos abisales de Rango II.",
+      "abilities": [
+        {
+          "name": "Rasgo Monstruoso Superior",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Una de tus Mutaciones se vuelve permanente y no requiere coste para activarla.",
+          "empower": "Durante el combate, puedes cambiar tu mutación permanente por otra diferente (coste: 2 chi)."
+        },
+        {
+          "name": "Paso Abisal",
+          "tags": [
+            "Innata",
+            "Espacial"
+          ],
+          "cost": "1 acción, 2 chi",
+          "duration": "Instantánea",
+          "desc": "Te teletransportas a través del vacío a cualquier punto del campo de batalla o a otro plano. Puedes usarlo como reacción (cuesta 1 Reacción) para evitar un ataque."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Aura del Caos",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "range": "Short",
+          "desc": "Obtienes Resistencia a efectos Arcanos y Divinos. Los objetos mágicos y glifos cercanos tienen un 50% de probabilidad de fallo.",
+          "empower": "Éxito automático en un tiro de salvación contra magia o contrarrestas un hechizo (pagando su coste en chi)."
+        },
+        {
+          "name": "Corrupción Absoluta",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "immunities": [
+            "Fear",
+            "Illusions",
+            "Daño de Cordura"
+          ],
+          "resistances": [
+            "Afflictions",
+            "Curses"
+          ],
+          "desc": "Obtienes Inmunidad a Miedo, Ilusiones y daño a la Cordura. Obtienes Resistencia a Aflicciones y Maldiciones. Las criaturas abisales menores te obedecen. Adquieres otra locura permanente."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Ascended",
+      "draft": true,
+      "passive": "Incrementa tu estadística de DES y su limitador en +1. Aprendes 2 hechizos abisales de Rango III.",
+      "abilities": [
+        {
+          "name": "Transformación Abisal",
+          "tags": [
+            "Innata",
+            "Transformación"
+          ],
+          "duration": "6 Rondas",
+          "desc": "Te conviertes en un avatar del caos. Obtienes +20 Vitalidad temporal, tus estadísticas físicas suben a 12 y tu DEF sube a 20. Obtienes Inmunidad a efectos Mentales, de Miedo y Aflicciones. Tu tamaño aumenta en +1 y tus armas naturales infligen 1d10 daño. Conoces todas las técnicas marciales (Rango III gratis). La primera vez que lanzas un hechizo cada ronda no cuesta chi."
+        }
+      ]
+    }
+  ]
+}

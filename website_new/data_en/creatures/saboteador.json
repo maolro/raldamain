@@ -1,0 +1,100 @@
+{
+  "id": "saboteador",
+  "name": "Saboteador",
+  "type": "Humanoide",
+  "size": "Medium",
+  "level": 2,
+  "description": "",
+  "hits": 2,
+  "saves": {
+    "FÍS": "+5+2d6",
+    "VOL": "+2",
+    "MEN": "+5"
+  },
+  "umbrales": [
+    {
+      "value": 2,
+      "categories": "General"
+    },
+    {
+      "value": 4,
+      "categories": "Físico"
+    }
+  ],
+  "immune": [],
+  "senses": "",
+  "speed": "Paso 8",
+  "combat": {
+    "acciones": 2,
+    "reacciones": 1
+  },
+  "traits": [],
+  "actions": [
+    {
+      "name": "Daga",
+      "desc": "",
+      "cost": 1,
+      "tags": [
+        "Ataque",
+        "Asesino"
+      ],
+      "bonus": "+5+2d6",
+      "range": "Adyacente",
+      "damage": "2d6 + 4 Perforante"
+    },
+    {
+      "name": "Bomba",
+      "desc": "",
+      "cost": 2,
+      "bonus": "+5+2d6",
+      "range": "Medium",
+      "area": "Radio Corto",
+      "damage": "2d6 + 4 Fuego"
+    },
+    {
+      "attacks": 0,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Su siguiente ataque recibe un modificador +2, aumenta su daño base por un dado y provoca Herido I al impactar.",
+      "name": "Ataque Furtivo",
+      "tags": [
+        "Marcial",
+        "Mejora",
+        "Asesino"
+      ],
+      "ability_id": "ab_1791817547641"
+    },
+    {
+      "attacks": 0,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Si combate junto a un aliado, hace un ataque de coste 1 con Ventaja, y le otorga una Ventaja también a su aliado en su siguiente ataque. Estas mejoras no se acumulan con Voz del Comandante",
+      "name": "Combate en Equipo",
+      "tags": [
+        "Presencia",
+        "Mejora"
+      ],
+      "ability_id": "ab_1793014528491"
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Dodge",
+      "desc": "",
+      "bonus": "+5+2d6"
+    },
+    {
+      "name": "Explosión Suicida",
+      "cost": 1,
+      "desc": "Hace un ataque inmediato de Bomba. Esto le matará instantáneamente, y puede hacerse en respuesta a un golpe mortal."
+    },
+    {
+      "name": "Golpe de Fortuna",
+      "cost": 1,
+      "desc": "Repite un tiro de Salvación o anula un efecto de Repetir sobre él."
+    }
+  ],
+  "lore": "",
+  "tags": [],
+  "published": false
+}

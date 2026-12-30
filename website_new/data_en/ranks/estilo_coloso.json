@@ -1,0 +1,244 @@
+{
+  "id": "estilo_coloso",
+  "title": "Colossus Style",
+  "category": "Marcial",
+  "draft": true,
+  "image": "estilo_coloso.jpg",
+  "stats": [
+    "Fuerza",
+    "Chi"
+  ],
+  "description": "Dominas el arte de las armas a dos manos. Sacrificas velocidad y defensa a cambio de golpes devastadores capaces de romper armaduras y aturdir enemigos.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Fuerza + Rango."
+  ],
+  "rules_refs": [
+    "Contadores de Escudo (ver manual_core.md § Valores Defensivos)",
+    "Aperturas (ver manual_core.md § El Combate)",
+    "Empoderar (ver manual_core.md § El Combate)"
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Ataque Poderoso",
+          "tags": [
+            "Coloso",
+            "Mejora"
+          ],
+          "cost": "1 Acción",
+          "desc": "Tu siguiente ataque recibe un dado de daño adicional. Esta habilidad debe declararse antes de atacar.",
+          "toggle": {
+            "label": "Ataque Poderoso",
+            "damage": "+1 dado",
+            "adv_tags": [
+              "Físico"
+            ]
+          }
+        },
+        {
+          "name": "Golpe Desestabilizador",
+          "tags": [
+            "Coloso",
+            "Mejora",
+            "Maniobra"
+          ],
+          "cost": "1 chi",
+          "desc": "El objetivo debe tener éxito en un tiro de salvación Físico o es empujado y tiene Desventaja defendiéndose del siguiente ataque. Esta habilidad puede usarse incluso si el enemigo detiene exitosamente el ataque con Parada",
+          "show_mod": true
+        },
+        {
+          "name": "Proteger Aliado",
+          "tags": [
+            "Coloso",
+            "Reacción"
+          ],
+          "desc": "Te mueves hasta un paso para interceptar un ataque hecho contra un aliado tuyo, pudiendo así emplear tu tiro defensivo en lugar del suyo y recibiendo tú el daño del ataque si fallas.",
+          "cost": "1 Reacción"
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Gran Barrido",
+          "tags": [
+            "Pesado",
+            "Mejora",
+            "Área"
+          ],
+          "cost": "1 Chi",
+          "area": "Radio Corto",
+          "desc": "Tu siguiente ataque afectará a cada objetivo en un radio pequeño y aumentará su daño base por un dado. Además, al impactar empujarás un paso a los afectados.",
+          "toggle": {
+            "label": "Gran Barrido",
+            "damage": "+1 dado",
+            "adv_tags": [
+              "Físico"
+            ]
+          }
+        },
+        {
+          "name": "Reposición Forzosa",
+          "tags": [
+            "Pesado",
+            "Reacción"
+          ],
+          "cost": "1 Chi",
+          "desc": "Un enemigo que haya esquivado tu ataque debe tener éxito en un tiro de salvación Físico o recibirá Desventaja en su siguiente tiro defensivo.",
+          "show_mod": true
+        },
+        {
+          "name": "Lanzamiento",
+          "tags": [
+            "Pesado",
+            "Mejora"
+          ],
+          "cost": "1 chi",
+          "desc": "Lanzas tu arma u otro objeto a una distancia media, aumentando su daño base por un dado. Si impactas a un enemigo volador, debe tener éxito en un tiro de salvación de Voluntad o cae al suelo.",
+          "toggle": {
+            "label": "Lanzamiento",
+            "damage": "+1 dado",
+            "adv_tags": [
+              "Físico"
+            ]
+          },
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Golpe Demoledor",
+          "tags": [
+            "Pesado",
+            "Mejora"
+          ],
+          "cost": "2 chi",
+          "desc": "Tu siguiente ataque aumenta su daño base por dos dados, y al impactar provoca Roto II al objetivo. Si el objetivo logra detener tu ataque con su arma puedes romperle esa misma si es de dureza menor, lo cual se hace superando un tiro de habilidad de arma contra una dificultad escogida por el DJ.",
+          "toggle": {
+            "label": "Impacto Demoledor",
+            "damage": "+2 dado",
+            "damage_tags": [
+              "Ataque+Físico"
+            ]
+          }
+        },
+        {
+          "name": "Carga Salvaje",
+          "tags": [
+            "Pesado",
+            "Mejora"
+          ],
+          "cost": "2 chi",
+          "range": "Línea media",
+          "desc": "Te mueves tanto como tu velocidad y atacas a cada enemigo en tu camino, aumentando el daño base de tu ataque por un dado y empujando al impactar. Este ataque romperá también todas las barreras a su paso.",
+          "toggle": {
+            "label": "Carga Salvaje",
+            "damage": "+1 dado",
+            "damage_tags": [
+              "Ataque+Físico"
+            ]
+          }
+        },
+        {
+          "name": "Golpe Aturdidor",
+          "tags": [
+            "Pesado",
+            "Mejora"
+          ],
+          "cost": "1 chi",
+          "desc": "Al impactar con un ataque, el objetivo debe tener éxito en un tiro de salvación de Voluntad o quedará Desconcertado II hasta el final de ronda."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Coloso Andante",
+          "tags": [
+            "Coloso",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 chi",
+          "desc": "Recibes Ventaja en todos tus tiros relacionados con Estilo Coloso además que recibes RANGO Contadores de Escudo.",
+          "duration": "Seis Rondas",
+          "toggle": {
+            "label": "Coloso Andante",
+            "adv_tags": [
+              "Coloso"
+            ],
+            "ce": "rango"
+          }
+        },
+        {
+          "name": "Golpe por Golpe",
+          "tags": [
+            "Coloso",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 2 Chi",
+          "desc": "Puedes fallar automáticamente un tiro defensivo para hacerle un ataque a tu enemigo contra el cual no puede defenderese. No puedes emplear esta habilidad como Reacción a esta misma, y el atacante puede escoger no aceptar el golpe por golpe y fallar."
+        },
+        {
+          "name": "Presión Constante",
+          "tags": [
+            "Coloso",
+            "Mejora"
+          ],
+          "cost": "2 chi",
+          "desc": "Haz un segundo ataque con las mismas mejoras que el anterior como acción bonus. No puedes aplicar esta habilidad en ataques gratuitos o reacciones."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Impacto Meteoro",
+          "tags": [
+            "Pesado",
+            "Mejora"
+          ],
+          "cost": "3 chi",
+          "desc": "Saltas dos pasos y realizas un ataque que provoca 2d6 daño adicional a cada criatura en un radio medio. Al impactar, los objetivos caen con Ralentizado-1. Este ataque destruye estructuras frágiles y muros."
+        },
+        {
+          "name": "Impacto Mortal",
+          "tags": [
+            "Pesado",
+            "Mejora"
+          ],
+          "cost": "1 acción, 3 chi",
+          "range": "Melee",
+          "crit": "Objetivo recibe Herido-4 (Herida Crítica Incurable).",
+          "desc": "Tu siguiente ataque provoca 3d6 daño adicional al impactar, inflige Herido-3 y elimina todos los contadores de escudo o muros del objetivo, además de romper completamente su arma o armadura. Debes declarar esta habilidad antes de atacar. No funciona contra armas o armaduras de dureza superior a la de tu arma."
+        },
+        {
+          "name": "Proyección de Chi",
+          "tags": [
+            "Pesado",
+            "Pasiva"
+          ],
+          "desc": "El daño de tu arma cuenta como mágico para los propósitos de resistencias e inmunidades y tu alcance con ella aumenta a medio. Además, puedes emplear tu arma para detener ataques mágicos o de área."
+        }
+      ]
+    }
+  ]
+}

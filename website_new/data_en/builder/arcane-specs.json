@@ -1,0 +1,58 @@
+{
+  "anti-energy": {
+    "name": "Antienergía",
+    "elements": [
+      "frio",
+      "necrotico"
+    ],
+    "magics": [
+      "magia_hielo",
+      "magia_sangre"
+    ]
+  },
+  "electromagnetism": {
+    "name": "Electromagnetismo",
+    "elements": [
+      "electrico",
+      "metal"
+    ],
+    "magics": [
+      "magia_tormenta",
+      "magia_metal"
+    ]
+  },
+  "energy": {
+    "name": "Energía",
+    "elements": [
+      "fuego",
+      "electrico",
+      "radiante"
+    ],
+    "magics": [
+      "magia_fuego",
+      "magia_tormenta"
+    ]
+  },
+  "flow": {
+    "name": "Flujo",
+    "elements": [
+      "aire",
+      "agua"
+    ],
+    "magics": [
+      "magia_aire",
+      "magia_agua"
+    ]
+  },
+  "matter": {
+    "name": "Materia",
+    "elements": [
+      "naturaleza",
+      "tierra"
+    ],
+    "magics": [
+      "magia_naturaleza",
+      "magia_tierra"
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "armor": {
+    "full": {
+      "ep": 1,
+      "eqab": "",
+      "name": "Completa",
+      "penalty": -6,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 8
+        }
+      ]
+    },
+    "heavy": {
+      "eqab": "",
+      "name": "Heavy",
+      "penalty": -4,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 6
+        }
+      ]
+    },
+    "light": {
+      "eqab": "",
+      "name": "Ligera",
+      "penalty": 0,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 2
+        }
+      ]
+    },
+    "medium": {
+      "eqab": "",
+      "name": "Media",
+      "penalty": -2,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 4
+        }
+      ]
+    }
+  },
+  "bag": {
+    "bateria-chi": {
+      "ep": 2,
+      "eqab": "bateria-de-chi",
+      "name": "Batería de Chi"
+    },
+    "bomba": {
+      "eqab": "bomba",
+      "name": "Bomba"
+    },
+    "glifo-de-armadura-arcana": {
+      "ep": 1,
+      "eqab": "armadura-del-mago",
+      "name": "Glifo de Armadura Arcana II"
+    },
+    "grimorio-i": {
+      "name": "Grimorio I",
+      "eqab": "",
+      "spells": {
+        "count": 2,
+        "tier": 1,
+        "mod": 5,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo"
+        ]
+      },
+      "requires": [
+        {
+          "stat": "itl",
+          "min": 3
+        }
+      ],
+      "ep": 2
+    },
+    "grimorio-ii": {
+      "name": "Grimorio II",
+      "eqab": "",
+      "ep": 3,
+      "spells": {
+        "count": 4,
+        "tier": 2,
+        "mod": 7,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo"
+        ]
+      },
+      "requires": [
+        {
+          "stat": "itl",
+          "min": 4
+        }
+      ]
+    },
+    "pocion-de-sanacion": {
+      "name": "Poción de Sanación",
+      "eqab": "pocion-de-sanacion",
+      "ep": 1
+    }
+  },
+  "head": {
+    "": {
+      "eqab": "",
+      "name": " "
+    },
+    "mordisco": {
+      "eqab": "mordisco",
+      "name": "Mordisco"
+    }
+  },
+  "weapons": {
+    "arco": {
+      "eqab": "arco",
+      "name": "Arco",
+      "styles": [
+        "asesino"
+      ]
+    },
+    "bomba": {
+      "ep": 1,
+      "eqab": "bomba-2",
+      "name": "Bomba",
+      "styles": [
+        "asesino"
+      ]
+    },
+    "cadena": {
+      "ep": 1,
+      "eqab": "cadena",
+      "name": "Chain",
+      "styles": [
+        "duelo",
+        "asesino"
+      ]
+    },
+    "daga": {
+      "eqab": "daga",
+      "name": "Daga",
+      "styles": [
+        "asesino"
+      ]
+    },
+    "escopeta": {
+      "ep": 2,
+      "eqab": "escopeta",
+      "name": "Escopeta",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "escudo": {
+      "eqab": "escudo,parada-con-escudo",
+      "name": "Shield",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "espada-larga": {
+      "ep": 1,
+      "eqab": "espada-larga",
+      "name": "Espada Larga",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "espada-ropera": {
+      "ep": 1,
+      "eqab": "espada-ropera",
+      "name": "Espada Ropera",
+      "styles": [
+        "duelo",
+        "asesino"
+      ]
+    },
+    "garra": {
+      "eqab": "garra",
+      "name": "Garra",
+      "styles": [
+        "coloso",
+        "duelo",
+        "asesino"
+      ]
+    },
+    "garrote": {
+      "eqab": "garrote",
+      "name": "Garrote",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "golpe": {
+      "eqab": "golpe",
+      "name": "Golpe",
+      "styles": [
+        "coloso",
+        "duelo",
+        "asesino"
+      ]
+    },
+    "golpe-serpiente": {
+      "eqab": "golpe-serpiente",
+      "name": "Golpe Serpiente",
+      "styles": [
+        "coloso",
+        "duelo",
+        "asesino"
+      ]
+    },
+    "gran-hacha": {
+      "eqab": "gran-hacha",
+      "name": "Gran Hacha",
+      "styles": [
+        "coloso"
+      ]
+    },
+    "gran-maza": {
+      "eqab": "gran-maza",
+      "name": "Gran Maza",
+      "styles": [
+        "coloso"
+      ]
+    },
+    "hacha-de-batalla": {
+      "eqab": "hacha-de-batalla",
+      "name": "Hacha de Batalla",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "hacha-de-mano": {
+      "eqab": "hacha-de-mano",
+      "name": "Hacha de Mano",
+      "styles": [
+        "coloso",
+        "duelo",
+        "asesino"
+      ]
+    },
+    "jabalina": {
+      "eqab": "jabalina",
+      "name": "Jabalina",
+      "styles": [
+        "asesino"
+      ]
+    },
+    "lanza": {
+      "eqab": "lanza",
+      "name": "Lanza",
+      "styles": [
+        "duelo"
+      ]
+    },
+    "latigo": {
+      "eqab": "latigo",
+      "name": "Látigo",
+      "styles": [
+        "asesino"
+      ]
+    },
+    "mandoble": {
+      "eqab": "mandoble",
+      "name": "Mandoble",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "martillo-de-guerra": {
+      "eqab": "martillo-de-guerra",
+      "name": "Martillo de Guerra",
+      "styles": [
+        "coloso"
+      ]
+    },
+    "mosqueton": {
+      "ep": 1,
+      "eqab": "mosqueton",
+      "name": "Mosquetón",
+      "reload": {
+        "actions": 2,
+        "shots": 1
+      },
+      "styles": [
+        "duelo",
+        "asesino"
+      ]
+    },
+    "pistola-de-mano": {
+      "ep": 2,
+      "eqab": "pistola-de-mano",
+      "name": "Pistola de Mano",
+      "reload": {
+        "actions": 2,
+        "shots": 6
+      },
+      "styles": [
+        "duelo",
+        "asesino"
+      ]
+    },
+    "rifle-de-asalto": {
+      "ep": 2,
+      "eqab": "rifle-de-asalto",
+      "name": "Fusil",
+      "reload": {
+        "actions": 1,
+        "shots": 1
+      },
+      "styles": [
+        "duelo",
+        "asesino"
+      ]
+    },
+    "rifle-francotirador": {
+      "ep": 2,
+      "eqab": "rifle-francotirador",
+      "name": "Rifle Francotirador",
+      "reload": {
+        "actions": 1,
+        "shots": 1
+      },
+      "styles": [
+        "asesino"
+      ]
+    },
+    "sable": {
+      "ep": 1,
+      "eqab": "sable",
+      "name": "Sable",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    }
+  }
+}

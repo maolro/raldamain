@@ -1,0 +1,254 @@
+{
+  "name": "Mago (niv 2)",
+  "level": 2,
+  "race": {},
+  "stats": {
+    "str": {
+      "name": "STR",
+      "value": 0
+    },
+    "dex": {
+      "name": "DEX",
+      "value": 1
+    },
+    "con": {
+      "name": "CON",
+      "value": 3
+    },
+    "itl": {
+      "name": "INT",
+      "value": 4
+    },
+    "wis": {
+      "name": "WIS",
+      "value": 2
+    },
+    "cha": {
+      "name": "CHA",
+      "value": 1
+    }
+  },
+  "talents": {
+    "acrobatics": {
+      "name": "Acrobatics",
+      "stat": "dex",
+      "level": 0
+    },
+    "performance": {
+      "name": "Performance",
+      "stat": "cha",
+      "level": 0
+    },
+    "arcana": {
+      "name": "Arcana",
+      "stat": "itl",
+      "level": 0
+    },
+    "athletics": {
+      "name": "Athletics",
+      "stat": "str",
+      "level": 0
+    },
+    "insight": {
+      "name": "Insight",
+      "stat": "wis",
+      "level": 0
+    },
+    "focus": {
+      "name": "Focus",
+      "stat": "itl",
+      "level": 0
+    },
+    "wreck": {
+      "name": "Wreck",
+      "stat": "str",
+      "level": 0
+    },
+    "deception": {
+      "name": "Deception",
+      "stat": "cha",
+      "level": 0
+    },
+    "heroics": {
+      "name": "Heroics",
+      "stat": "str",
+      "level": 0
+    },
+    "intimidate": {
+      "name": "Intimidation",
+      "stat": "str/cha",
+      "level": 0
+    },
+    "sleight-of-hand": {
+      "name": "Sleight of Hand",
+      "stat": "dex",
+      "level": 0
+    },
+    "perception": {
+      "name": "Perception",
+      "stat": "wis",
+      "level": 0
+    },
+    "persuasion": {
+      "name": "Persuasion",
+      "stat": "cha",
+      "level": 0
+    },
+    "first-aid": {
+      "name": "First Aid",
+      "stat": "wis",
+      "level": 0
+    },
+    "health": {
+      "name": "Health",
+      "stat": "con",
+      "level": 0
+    },
+    "stealth": {
+      "name": "Stealth",
+      "stat": "dex",
+      "level": 0
+    },
+    "survival": {
+      "name": "Survival",
+      "stat": "wis",
+      "level": 0
+    },
+    "tinker": {
+      "name": "Tinker",
+      "stat": "itl",
+      "level": 0
+    },
+    "willpower": {
+      "name": "Willpower",
+      "stat": "cha",
+      "level": 0
+    }
+  },
+  "ranks": [
+    {
+      "id": "magia_evocacion",
+      "name": "Evocation Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Arcana",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_evocacion--1--rayo-arcano,magia_evocacion--1--transformacion-elemental,magia_evocacion--1--descarga-de-energia,magia_evocacion--2--muro-de-energia,magia_evocacion--2--infundir-arma,magia_evocacion--2--metamagia,magia_evocacion--3--amplificacion-arcana,magia_evocacion--3--combinar-hechizos,magia_evocacion--3--chi-interior,magia_evocacion--4--rayo-desintegrador,magia_evocacion--4--irradiacion-de-chi,magia_evocacion--5--canon-de-chi,magia_evocacion--5--maestro-elemental,magia_evocacion--6--aniquilacion-magica",
+      "parry_tag": "Evocación",
+      "parry_name": "Magic Parry",
+      "parry_against": "Fuego, Frío, Radiante, Madera, Tierra o Agua"
+    },
+    {
+      "id": "magia_protectora",
+      "name": "Protection Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Arcana",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_protectora--1--armadura-del-mago,magia_protectora--1--contrahechizo,magia_protectora--1--disrupcion-magica,magia_protectora--2--eliminar-magia,magia_protectora--2--glifo-de-proteccion,magia_protectora--2--barrera-de-fuerza,magia_protectora--3--retener-persona,magia_protectora--3--absorber-chi,magia_protectora--3--esfera-de-fuerza,magia_protectora--4--campo-antimagico,magia_protectora--4--exilio,magia_protectora--4--esfera-de-fuerza,magia_protectora--5--disyuncion,magia_protectora--5--ligacion-planar,magia_protectora--5--invertir-chi,magia_protectora--6--sello-extraplanario",
+      "parry_tag": "Protectora",
+      "parry_name": "Magic Parry",
+      "parry_against": "habilidades Arcanas"
+    },
+    {
+      "id": "mente_desencadenada",
+      "name": "Unleashed Mind",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Combate",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 5,
+      "attributes": "mente_desencadenada--1--mente-desencadenada,mente_desencadenada--1--agilidad-mental,mente_desencadenada--2--poder-del-dolor,mente_desencadenada--2--conocimiento-arcano,mente_desencadenada--3--concentracion-superior,mente_desencadenada--3--expoliar-la-mente,mente_desencadenada--4--sentido-arcano,mente_desencadenada--4--psique-retorcida,mente_desencadenada--5--division-mental,mente_desencadenada--5--mente-sobre-cuerpo"
+    }
+  ],
+  "spells": {
+    "patron": {
+      "name": "",
+      "domains": [],
+      "damage_type": ""
+    },
+    "picks": {
+      "eq:bag0:item": [
+        "magia_espacial--1--salto-espacial",
+        "magia_temporal--1--premonicion"
+      ]
+    }
+  },
+  "equipment": {
+    "armor": {
+      "eqab": "",
+      "name": "Ligera",
+      "penalty": 0,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 2
+        }
+      ]
+    },
+    "mainHand": {},
+    "secondHand": {},
+    "head": {},
+    "bag": [
+      {
+        "name": "Grimorio I",
+        "eqab": "",
+        "spells": {
+          "count": 2,
+          "tier": 1,
+          "mod": 5,
+          "sources": [
+            "cat:Arcana",
+            "cat:Elementalismo",
+            "cat:Ocultismo"
+          ]
+        },
+        "requires": [
+          {
+            "stat": "itl",
+            "min": 3
+          }
+        ],
+        "ep": 2
+      },
+      {
+        "ep": 2,
+        "eqab": "bateria-de-chi",
+        "name": "Batería de Chi"
+      }
+    ]
+  },
+  "archetypes": []
+}

@@ -1,0 +1,236 @@
+{
+  "name": "Elementalista de Hielo",
+  "level": 2,
+  "race": {},
+  "stats": {
+    "str": {
+      "name": "STR",
+      "value": 0
+    },
+    "dex": {
+      "name": "DEX",
+      "value": 2
+    },
+    "con": {
+      "name": "CON",
+      "value": 2
+    },
+    "itl": {
+      "name": "INT",
+      "value": 2
+    },
+    "wis": {
+      "name": "WIS",
+      "value": 4
+    },
+    "cha": {
+      "name": "CHA",
+      "value": 2
+    }
+  },
+  "talents": {
+    "acrobatics": {
+      "name": "Acrobatics",
+      "stat": "dex",
+      "level": 0
+    },
+    "performance": {
+      "name": "Performance",
+      "stat": "cha",
+      "level": 0
+    },
+    "arcana": {
+      "name": "Arcana",
+      "stat": "itl",
+      "level": 0
+    },
+    "athletics": {
+      "name": "Athletics",
+      "stat": "str",
+      "level": 0
+    },
+    "insight": {
+      "name": "Insight",
+      "stat": "wis",
+      "level": 0
+    },
+    "focus": {
+      "name": "Focus",
+      "stat": "itl",
+      "level": 0
+    },
+    "wreck": {
+      "name": "Wreck",
+      "stat": "str",
+      "level": 0
+    },
+    "deception": {
+      "name": "Deception",
+      "stat": "cha",
+      "level": 0
+    },
+    "heroics": {
+      "name": "Heroics",
+      "stat": "str",
+      "level": 0
+    },
+    "intimidate": {
+      "name": "Intimidation",
+      "stat": "str/cha",
+      "level": 0
+    },
+    "sleight-of-hand": {
+      "name": "Sleight of Hand",
+      "stat": "dex",
+      "level": 0
+    },
+    "perception": {
+      "name": "Perception",
+      "stat": "wis",
+      "level": 0
+    },
+    "persuasion": {
+      "name": "Persuasion",
+      "stat": "cha",
+      "level": 0
+    },
+    "first-aid": {
+      "name": "First Aid",
+      "stat": "wis",
+      "level": 0
+    },
+    "health": {
+      "name": "Health",
+      "stat": "con",
+      "level": 0
+    },
+    "stealth": {
+      "name": "Stealth",
+      "stat": "dex",
+      "level": 0
+    },
+    "survival": {
+      "name": "Survival",
+      "stat": "wis",
+      "level": 0
+    },
+    "tinker": {
+      "name": "Tinker",
+      "stat": "itl",
+      "level": 0
+    },
+    "willpower": {
+      "name": "Willpower",
+      "stat": "cha",
+      "level": 0
+    }
+  },
+  "ranks": [
+    {
+      "id": "magia_agua",
+      "name": "Water Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Elementalismo",
+      "stat": "wis",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_agua--1--torrente,magia_agua--1--aguas-de-la-vida,magia_agua--1--adaptacion-acuatica,magia_agua--2--muro-de-agua,magia_agua--2--ola-chocante,magia_agua--2--infusion-de-agua,magia_agua--3--vortice,magia_agua--3--maestro-del-agua,magia_agua--3--columna-de-agua,magia_agua--3--,magia_agua--4--aguas-protectoras,magia_agua--4--taladro-hidraulico,magia_agua--4--sanacion-elemental,magia_agua--5--tsunami,magia_agua--5--vapor-hirviente,magia_agua--5--forma-fluida,magia_agua--6--forma-elemental",
+      "stats": [
+        {
+          "stat": "dex",
+          "rank": 6,
+          "boost": 1
+        }
+      ],
+      "parry_tag": "Agua",
+      "parry_name": "Magic Parry",
+      "parry_against": "Agua, Fuego, Tierra, Aire o Ácido"
+    },
+    {
+      "id": "mente_desencadenada",
+      "name": "Unleashed Mind",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Combate",
+      "stat": "itl",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 5,
+      "attributes": "mente_desencadenada--1--mente-desencadenada,mente_desencadenada--1--agilidad-mental,mente_desencadenada--2--poder-del-dolor,mente_desencadenada--2--conocimiento-arcano,mente_desencadenada--3--concentracion-superior,mente_desencadenada--3--expoliar-la-mente,mente_desencadenada--4--sentido-arcano,mente_desencadenada--4--psique-retorcida,mente_desencadenada--5--division-mental,mente_desencadenada--5--mente-sobre-cuerpo"
+    },
+    {
+      "id": "magia_hielo",
+      "name": "Ice Magic",
+      "unlock": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "three_tier": false,
+      "category": "Elementalismo",
+      "stat": "wis",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 6,
+      "attributes": "magia_hielo--1--espina-de-hielo,magia_hielo--1--rayo-gelido,magia_hielo--1--adaptacion-al-frio,magia_hielo--2--muro-de-hielo,magia_hielo--2--neblina-polar,magia_hielo--2--infusion-de-hielo,magia_hielo--3--tormenta-de-nieve,magia_hielo--3--congelacion-rapida,magia_hielo--3--llamada-del-invierno,magia_hielo--4--armadura-de-hielo,magia_hielo--4--caminante-del-viento,magia_hielo--4--esfera-gelida,magia_hielo--4--,magia_hielo--5--medianoche-polar,magia_hielo--5--alud,magia_hielo--5--congelar-la-sangre,magia_hielo--6--forma-elemental",
+      "stats": [
+        {
+          "stat": "con",
+          "rank": 2,
+          "boost": 1
+        },
+        {
+          "stat": "wis",
+          "rank": 4,
+          "boost": 1
+        },
+        {
+          "stat": "dex",
+          "rank": 6,
+          "boost": 1
+        }
+      ],
+      "parry_tag": "Hielo",
+      "parry_name": "Magic Parry",
+      "parry_against": ""
+    }
+  ],
+  "spells": {
+    "patron": {
+      "name": "",
+      "domains": [],
+      "damage_type": ""
+    },
+    "picks": {}
+  },
+  "equipment": {
+    "armor": {},
+    "mainHand": {},
+    "secondHand": {},
+    "head": {},
+    "bag": []
+  },
+  "archetypes": []
+}

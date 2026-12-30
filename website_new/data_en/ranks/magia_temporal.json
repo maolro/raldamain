@@ -1,0 +1,263 @@
+{
+  "id": "magia_temporal",
+  "title": "Time Magic",
+  "category": "Arcana",
+  "draft": true,
+  "image": "magia_temporal.jpg",
+  "stats": [
+    "Inteligencia",
+    "Chi"
+  ],
+  "description": "Manipulas el flujo del tiempo haciendo pequeñas modificaciones en lo escrito por el universo. Tienes premoniciones, reviertes daños, aceleras o ralentizas a las criaturas y, en tus niveles más altos, puedes detener el tiempo o retroceder eventos enteros en el campo de batalla.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Inteligencia + Rango."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Premonición",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Reacción"
+          ],
+          "desc": "Repite un tiro y quédate con el resultado que más te convenga. Puedes emplear esta habilidad Rango + 2 veces por combate.",
+          "empower": "Recuperas un uso gastado de Premonición."
+        },
+        {
+          "name": "Alteración Temporal",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Toque"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Adyacente",
+          "desc": "Arreglas un objeto roto de tamaño pequeño o un objetivo recupera un impacto o se cura de un efecto de estado. Esta habilidad no cuenta como Sanación para los propósitos de habilidades que la impidan, pero solo podrá curar a objetivos heridos la ronda pasada. ",
+          "empower": "Afecta a un objetivo adicional que puedas alcanzar."
+        },
+        {
+          "name": "Robar el Tiempo",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Aflicción",
+            "Toque",
+            "Fuerza"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Adyacente",
+          "desc": "El objetivo debe tener éxito en un tiro de salvación de Voluntad o sufre 1d6 + INT daño Fuerza y Fatiga I durante una ronda. Si afectas a un objeto, este quedará roto (si es mágico, deberás superar un tiro de dificultad escogida por el DJ).",
+          "empower": "Aumenta el daño por un dado.",
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Acelerar",
+          "tags": [
+            "Temporal",
+            "Arcano",
+            "Mejora",
+            "Duradero"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Adyacente",
+          "duration": "Focus",
+          "desc": "El afectado recibe una acción adicional hasta que acabe el hechizo. ",
+          "empower": "Afecta a un objetivo adicional, o extiende el efecto para que dure una ronda adicional."
+        },
+        {
+          "name": "Ralentizar",
+          "tags": [
+            "Temporal",
+            "Arcano",
+            "Duradero"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medium",
+          "area": "Radio pequeño",
+          "duration": "Focus",
+          "desc": "Creas una zona de tiempo ralentizado. Toda criatura que se encuentre ahí o entre en el área afectada debe tener éxito en un tiro de salvación de Voluntad o sufre Ralentizado I hasta que salga de ahí. Las criaturas ya afectadas deberán repetir el tiro al principio de su turno y en caso de fracaso el efecto empeorará por un paso.",
+          "empower": "Detienes automáticamente un ataque a distancia o una criatura afectada por el hechizo falla automáticamente su ataque. "
+        },
+        {
+          "name": "Desplazamiento",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "desc": "En respuesta a sufrir un ataque de cualquier tipo, haces un pequeño salto temporal para que tengas un 50% de ignorar todos sus efectos. No funciona contra efectos Mentales, Miedo ni Maldiciones.",
+          "empower": "Aumenta la probabilidad de ignorar los efectos del ataque a 100%."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": true,
+      "passive": "Tus hechizos Temporales convierten sus dados de daño a d8.",
+      "abilities": [
+        {
+          "name": "Visión",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Ritual"
+          ],
+          "desc": "Mediante un ritual, recibes una visión del pasado, presente o futuro relacionada con un objeto, lugar o persona presente durante el ritual."
+        },
+        {
+          "name": "Predecir Movimiento",
+          "tags": [
+            "Temporal",
+            "Reacción",
+            "Arcana"
+          ],
+          "cost": "2 chi",
+          "duration": "Instantánea",
+          "desc": "Como reacción, obtienes éxito automático en un tiro defensivo o de habilidad. No funciona contra efectos de Aflicción, Mentales, de Miedo, Maldición ni Agarre.",
+          "empower": "Puedes volver a usar este hechizo una vez más esta ronda."
+        },
+        {
+          "name": "Dobles Temporales",
+          "tags": [
+            "Temporal",
+            "Sostenida",
+            "Arcana",
+            "Defensiva"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "duration": "Focus",
+          "desc": "Creas copias temporales de ti mismo (cantidad igual a tu Rango). Como reacción, puedes sacrificar un doble para absorber un impacto o anular tu propia acción más reciente (recuperando los costes gastados).",
+          "empower": "Restauras la mitad de tus dobles temporales."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Revertir el Tiempo",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Sostenida"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "duration": "Cuatro rondas",
+          "desc": "Guardas tu estado actual (Vitalidad, PV, estados y posición). En cualquier momento durante la duración, puedes volver a ese estado como acción bonus (o automáticamente al morir). No restaura chi gastado ni duraciones de hechizos.",
+          "empower": "Lanzas el hechizo sobre otro personaje (tiro de salvación de CON contra tu Magia Temporal si es hostil)."
+        },
+        {
+          "name": "Estasis",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Aturdido"
+          ],
+          "cost": "1 acción, 2 chi",
+          "range": "Medium",
+          "crit": "Objetivo no puede intentar liberarse la primera ronda.",
+          "duration": "Focus",
+          "desc": "Congelas al objetivo en el tiempo (tiro de salvación de CON contra tu Magia Temporal). El objetivo queda con Aturdido-4 hasta que reciba daño o pierdas la concentración. Si falla el tiro de salvación 3 veces, queda congelado durante 1 día.",
+          "empower": "Afecta a un objetivo adicional."
+        },
+        {
+          "name": "Ataque Retardado",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Mejora"
+          ],
+          "cost": "2 chi",
+          "duration": "Instantáneo",
+          "desc": "Lanzas un ataque o hechizo que impacta en el futuro (mínimo 1 ronda de retraso). Al impactar, el ataque se beneficia de acción bonus, efecto crítico y cuenta como ataque sorpresa.",
+          "empower": "N/A"
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Tus hechizos Temporales convierten sus dados de daño a d10.",
+      "abilities": [
+        {
+          "name": "Parar el Tiempo",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Área",
+            "Aturdido"
+          ],
+          "cost": "3 acciones, 3 chi",
+          "area": "Esfera grande",
+          "duration": "Una ronda",
+          "desc": "Todas las criaturas en el área deben superar un tiro de salvación de CON contra tu Magia Temporal o quedan con Aturdido-4. Obtienes un turno extra inmediato. El efecto termina si atacas a un afectado.",
+          "empower": "Extiendes el efecto una ronda adicional al final de tu turno sin coste."
+        },
+        {
+          "name": "Visión Futura",
+          "tags": [
+            "Temporal",
+            "Mejora",
+            "Arcana"
+          ],
+          "cost": "3 chi",
+          "duration": "Seis rondas",
+          "desc": "Obtienes Ventaja en todos los tiros (ataque, defensa y habilidad) e inmunidad a sorpresa. Recuperas 1 uso de Premonición por turno y puedes usar Premonición para activar Predecir Movimiento.",
+          "empower": "Otorgas el efecto a un aliado."
+        },
+        {
+          "name": "Brecha Temporal",
+          "tags": [
+            "Temporal",
+            "Ambiental",
+            "Arcana"
+          ],
+          "cost": "3 acciones, 3 chi",
+          "area": "Esfera grande",
+          "duration": "Focus",
+          "desc": "Controlas el flujo del tiempo en la zona. Eliges el orden de iniciativa de las criaturas dentro. Tus hechizos temporales cuestan -1 acción (mínimo 0, que se convierte en acción bonus).",
+          "empower": "Lanzas un hechizo temporal de 1 acción como acción bonus."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "passive": "Hechizos Temporales Rango IV reducen coste -1 acción.",
+      "abilities": [
+        {
+          "name": "Retroceso en Masa",
+          "tags": [
+            "Temporal",
+            "Arcana",
+            "Ambiental"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "area": "Esfera grande",
+          "duration": "Cinco rondas",
+          "desc": "Guardas el estado completo del campo de batalla. En cualquier momento durante la duración, puedes activar el retroceso para revertir todo al estado guardado (estadísticas, posiciones y estados). Elimina todos los efectos duraderos aplicados después del momento guardado.",
+          "empower": "N/A"
+        }
+      ]
+    }
+  ]
+}

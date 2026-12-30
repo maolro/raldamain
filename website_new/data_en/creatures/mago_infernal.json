@@ -1,0 +1,147 @@
+{
+  "id": "mago_infernal",
+  "name": "Mago Infernal",
+  "type": "Humanoide",
+  "size": "Medium",
+  "level": 8,
+  "description": "",
+  "hits": 2,
+  "saves": {
+    "FÍS": "+9+1d6",
+    "VOL": "+9+1d6",
+    "MEN": "+9+2d6"
+  },
+  "umbrales": [
+    {
+      "value": 10,
+      "categories": "General",
+      "tier_tpl": "T"
+    },
+    {
+      "value": 15,
+      "categories": "Físico",
+      "tier_tpl": "T+1"
+    },
+    {
+      "value": 15,
+      "categories": "Magia",
+      "tier_tpl": "T+1"
+    }
+  ],
+  "immune": [],
+  "senses": "Vista a Oscuras",
+  "speed": "Paso 1, Vuelo 1",
+  "combat": {
+    "acciones": 2,
+    "reacciones": 1
+  },
+  "traits": [],
+  "actions": [
+    {
+      "area": "Radio Corto",
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Fuego",
+      "damage_tier": "MID",
+      "desc": "Quema los objetos inflamables en el área afectada.",
+      "name": "Bola de Fuego",
+      "range": "Medium",
+      "tags": [
+        "Fuego",
+        "Ataque",
+        "Area"
+      ],
+      "ability_id": "ab_1793280610420",
+      "damage": "2d8 + 6 Fuego",
+      "bonus": "+9 + 2d6"
+    },
+    {
+      "area": "Radio Corto",
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 2,
+      "desc": "Los afectados deben tener éxito en un tiro MEN +9 + 2d6 o sufren 2d8 + 6 daño Psíquico y Confundido II hasta que se recuperen. Cada ronda pueden tirar para recuperarse del efecto.",
+      "name": "Sobrecarga Mental",
+      "range": "Medium",
+      "tags": [
+        "Mental"
+      ],
+      "ability_id": "ab_1793360035749",
+      "mod_tpl": {
+        "desc": "Los afectados deben tener éxito en un tiro MEN +MOD o sufren MID daño Psíquico y Confundido II hasta que se recuperen. Cada ronda pueden tirar para recuperarse del efecto."
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 2,
+      "desc": "El objetivo tira VOL +9 + 2d6 o sufre un Vínculo Parasítico. Mientras permanezca activo, esta criatura puede transferirle hasta la mitad del daño que sufra. Esto hará que el daño sea Interno para ambos, ajustando así los impactos recibidos. El afectado puede repetir el tiro para intentar liberarse cada vez que sufra el daño.",
+      "name": "Vínculo Parasítico",
+      "range": "Adyacente",
+      "tags": [
+        "Nigromancia",
+        "Duradera"
+      ],
+      "ability_id": "ab_1793281481718",
+      "mod_tpl": {
+        "desc": "El objetivo tira VOL +MOD o sufre un Vínculo Parasítico. Mientras permanezca activo, esta criatura puede transferirle hasta la mitad del daño que sufra. Esto hará que el daño sea Interno para ambos, ajustando así los impactos recibidos. El afectado puede repetir el tiro para intentar liberarse cada vez que sufra el daño."
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "El objetivo tira MEN +9 + 2d6 o debe seguir una orden sin negarse, siempre y cuando no atente contra su vida o seres queridos. Si tiene éxito en el tiro, no podrá volverle a afectar con este hechizo. Puede hacer que la orden se cumpla tan tarde como desee. Si tu objetivo tiene 0 Cordura, deberá obedecer sus órdenes durante el resto del combate.",
+      "name": "Geas",
+      "range": "Medium",
+      "tags": [
+        "Mental"
+      ],
+      "ability_id": "ab_1793359948064",
+      "mod_tpl": {
+        "desc": "El objetivo tira MEN +MOD o debe seguir una orden sin negarse, siempre y cuando no atente contra su vida o seres queridos. Si tiene éxito en el tiro, no podrá volverle a afectar con este hechizo. Puede hacer que la orden se cumpla tan tarde como desee. Si tu objetivo tiene 0 Cordura, deberá obedecer sus órdenes durante el resto del combate."
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry / Dodge",
+      "desc": "",
+      "mod_tpl": {
+        "bonus": "+MOD"
+      },
+      "bonus": "+9 + 2d6"
+    },
+    {
+      "ability_id": "salto-espacial_1778751219905",
+      "cost": 1,
+      "desc": "Añade +10 a su tiro de Esquiva y se teletransporta un paso al moverse.",
+      "name": "Salto Espacial",
+      "tags": [
+        "Espacial",
+        "Arcano"
+      ]
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Un ataque impacta a un doble ilusorio suyo, fallando automáticamente. Esta habilidad no funicona con ataques de área suficientemente grandes ni con criaturas inmunes a ilusiones.",
+      "name": "Doble Ilusorio",
+      "tags": [
+        "Ilusorio"
+      ],
+      "ability_id": "ab_1793360223001"
+    }
+  ],
+  "lore": "",
+  "tags": [],
+  "published": false,
+  "tier": "Esbirro Élite",
+  "save_scale": {
+    "FÍS": "mid",
+    "VOL": "mid",
+    "MEN": "bonus"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "id": "magia_evocacion",
+  "title": "Evocation Magic",
+  "category": "Arcana",
+  "draft": true,
+  "image": "magia_evocacion.jpg",
+  "stats": [
+    "Inteligencia",
+    "Chi"
+  ],
+  "description": "Te especializas en la forma más destructiva del chi, provocando explosiones elementales y ráfagas de energía pura. Tu agilidad mental te permite lanzar numerosos hechizos y mantener la concentración bajo presión.",
+  "parry": {
+    "name": "Magic Parry",
+    "tag": "Evocación",
+    "against": "Fuego, Frío, Radiante, Madera, Tierra o Agua"
+  },
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Inteligencia + Rango.",
+    "<strong>Equilibrio elemental:</strong> Tus hechizos elementales se ven afectados por el entorno igual que su rama base.",
+    "<strong>Parada mágica:</strong> Usas Magia de Evocación para tiros de parada y salvaciones contra Fuego, Frío, Radiante, Madera, Tierra o Agua."
+  ],
+  "rules_refs": [
+    "Contadores de Escudo (ver manual_core.md § Valores Defensivos)",
+    "Concentración (ver manual_core.md § El Combate)",
+    "Críticos (ver manual_core.md § El Combate)"
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Rayo Arcano",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Ataque",
+            "A distancia"
+          ],
+          "cost": "1 Acción",
+          "range": "Medium",
+          "empower": "Añade un dado de daño adicional.",
+          "damage": "1d6 + INT",
+          "damage_type": "Arcano"
+        },
+        {
+          "name": "Transformación Elemental",
+          "tags": [
+            "Evocación",
+            "Mejora"
+          ],
+          "desc": "Cambias el tipo de daño de uno de tus hechizos a otro tipo de daño mágico de tu elección.",
+          "cost": "1 Chi"
+        },
+        {
+          "name": "Descarga de Energía",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "area": "Cono pequeño",
+          "empower": "Aumenta el tamaño del hechizo por un paso y recibe un dado de daño adicional.",
+          "damage": "2d6 + INT",
+          "damage_type": "Arcano"
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "passive": "Aprendes dos hechizos de Rango I de tu Especialidad Arcana.",
+      "abilities": [
+        {
+          "name": "Muro de Energía",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Duradero",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "range": "Medium",
+          "area": "Línea mediana o esfera pequeña",
+          "duration": "Focus",
+          "desc": "Crea un muro que protege a todos en su área, absorbiendo RANGOx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren 1d6 + INT daño Fuego, Frío, Ácido o Eléctrico."
+        },
+        {
+          "name": "Infundir Arma",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Pasiva"
+          ],
+          "desc": "Puedes emplear tu modificador de Magia de Evocación para tus tiros de ataque con armas, o aplicar técnicas de armas a ataques de Magia de Evocación. No puede aplicarse a Armas de Fuego.",
+          "empower": "Provocas 1d6 daño Fuego, Frío, Eléctrico o Ácido al impactar con tu ataque de arma.",
+          "replace_mod": [
+            "Arma",
+            "Parada"
+          ]
+        },
+        {
+          "name": "Metamagia",
+          "tags": [
+            "Evocación",
+            "Mejora"
+          ],
+          "desc": "Mejora un hechizo de tu elección con una de las siguientes opciones. Puedes aplicar esta habilidad además del Empoderar del hechizo correspondiente.\n- Aumenta su alcance por un paso (máximo Extremo)\n- Aumenta su área por un paso (máximo Gigante)\n- Aumenta su daño por un dado\n- Lanza el hechizo de nuevo como acción bonus",
+          "cost": "1 Chi"
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": false,
+      "passive": "Tus hechizos de Evocación convierten sus dados de daño a d8. ",
+      "abilities": [
+        {
+          "name": "Amplificación Arcana",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "duration": "Focus",
+          "desc": "Obtienes Ventaja en todos tus tiros relacionados con Magia Arcana y tus hechizos Arcanos aumentan su daño base por un dado. ",
+          "toggle": {
+            "label": "Amplificación Arcana",
+            "damage_tags": [
+              "Arcano"
+            ],
+            "damage": "+1 dado",
+            "adv_tags": [
+              "Arcano"
+            ],
+            "adv": [
+              "Ataque",
+              "Defensa"
+            ]
+          }
+        },
+        {
+          "name": "Combinar Hechizos",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Mejora"
+          ],
+          "cost": "2 Chi",
+          "desc": "Fusionas dos hechizos en uno solo, pudiendo así lanzar ambos gastando el menor coste en Acciones. Si ambos son ataques, harás un único ataque en el que se tiran los daños y efectos de cada uno por separado. "
+        },
+        {
+          "name": "Chi Interior",
+          "tags": [
+            "Evocación",
+            "Pasiva"
+          ],
+          "desc": "Una vez por ronda, puedes reducir tus impactos máximos por 1 para recuperar 3 Chi de tu reserva. "
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "passive": "Hechizos Rango II cuestan -1 acción. Aprendes dos hechizos de Rango III de tu Especialidad.",
+      "abilities": [
+        {
+          "name": "Rayo Desintegrador",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Ataque",
+            "A distancia"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "range": "Medium",
+          "crit": "Objetivo sufre Herido-2 (permanente).",
+          "duration": "Instantáneo",
+          "desc": "Inflige 2d8 + INT Arcano de daño y Herido-1. Destruye 1 contador de escudo y rompe la armadura del objetivo. Si el objetivo es reducido a 0 PV, queda desintegrado (muerte instantánea).",
+          "empower": "Ataca a un objetivo adicional."
+        },
+        {
+          "name": "Irradiación de Chi",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Ambiental"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "area": "Radio grande",
+          "duration": "Seis rondas",
+          "desc": "Obtienes Ventaja en Arcana y +1d6 de daño Arcano adicional. Los hechizos y objetos arcanos de otros tienen un 25% de probabilidad de fallar (o deben pagar +1 chi para evitarlo).",
+          "empower": "La probabilidad de fallo aumenta a 50% esta ronda."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Tus hechizos de Evocación convierten daño a d10. Rango III cuesta -1 acción. Aprendes dos hechizos de Rango IV de tu Especialidad.",
+      "abilities": [
+        {
+          "name": "Cañón de Chi",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "range": "Medium",
+          "area": "Radio medio",
+          "crit": "Afectados sufren Herido-2 (permanente).",
+          "duration": "Instantáneo",
+          "desc": "Explosión masiva que inflige 2d10 + INT Arcano de daño y Herido-1. Ignora barreras mágicas, destruye 1 contador de escudo y rompe objetos no artefactos.",
+          "empower": "Aumenta el radio a grande o realiza otro ataque en un lugar diferente."
+        },
+        {
+          "name": "Maestro Elemental",
+          "tags": [
+            "Evocación",
+            "Pasiva"
+          ],
+          "desc": "Aprendes 2 Especialidades arcanas adicionales. Tras un descanso largo, puedes intercambiar hechizos conocidos por otros de una rama elemental diferente.",
+          "empower": "N/A"
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "passive": "Aprendes dos hechizos de Rango V de cualquier magia elemental.",
+      "abilities": [
+        {
+          "name": "Aniquilación Mágica",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "area": "Radio grande",
+          "crit": "Muerte instantánea (sin Resistencia Arcana) o Herido-3.",
+          "duration": "Instantáneo",
+          "desc": "Inflige 4d10 + INT Arcano de daño y Herido-2. Destruye todas las barreras, contadores de escudo y objetos no mágicos en el área. Rompe objetos mágicos. Al resolverse, deja una zona de Irradiación de Chi.",
+          "empower": "N/A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "mahavir",
+  "name": "Mahavir",
+  "type": "Humanoide",
+  "size": "Medium",
+  "level": 11,
+  "description": "",
+  "hits": 6,
+  "saves": {
+    "FÍS": "+11+3d6",
+    "VOL": "+11+2d6",
+    "MEN": "+11+2d6"
+  },
+  "umbrales": [
+    {
+      "value": 15,
+      "categories": "General",
+      "tier_tpl": "T"
+    },
+    {
+      "value": 20,
+      "categories": "Físico",
+      "tier_tpl": "T+1"
+    }
+  ],
+  "immune": [],
+  "senses": "Leer Pensamientos, Vista a Ciegas",
+  "speed": "Paso 1",
+  "combat": {
+    "acciones": 3,
+    "reacciones": 2
+  },
+  "traits": [
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "desc": "Es de naturaleza Infernal, recibiendo Inmunidad a efectos Mentales, Miedo y Aflicciones además que aumenta su Umbral Mágico por una categoría. Recibe también vista a oscuras, aumenta sus Umbrales a daño Fuego y Frío por una categoría adicional, y provoca 4d8 daño adicional de un elemento de su elección en ataques naturales.",
+      "effects": {
+        "extra_damage": [
+          {
+            "choose": true,
+            "dice": "DD",
+            "on": "naturales",
+            "type": "Necrótico",
+            "dice_value": "4d8"
+          }
+        ],
+        "immune": [
+          "Afflictions",
+          "Mental",
+          "Fear"
+        ],
+        "senses": [
+          "Vista a Oscuras"
+        ],
+        "umbrales": [
+          {
+            "categories": "Magia",
+            "steps": 1,
+            "amount": 5
+          },
+          {
+            "categories": "Fuego, Frío",
+            "steps": 1,
+            "amount": 5
+          }
+        ]
+      },
+      "name": "Infernal",
+      "tags": [
+        "Infernal",
+        "Innata"
+      ],
+      "ability_id": "ab_1793366059338",
+      "mod_tpl": {
+        "desc": "Es de naturaleza Infernal, recibiendo Inmunidad a efectos Mentales, Miedo y Aflicciones además que aumenta su Umbral Mágico por una categoría. Recibe también vista a oscuras, aumenta sus Umbrales a daño Fuego y Frío por una categoría adicional, y provoca DD daño adicional de un elemento de su elección en ataques naturales."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Cortante",
+      "damage_tier": "MID",
+      "name": "Garra",
+      "range": "Adyacente",
+      "tags": [
+        "Ataque",
+        "Fisico",
+        "Arma",
+        "Natural"
+      ],
+      "ability_id": "ab_1791818049839",
+      "damage": "4d8 + 7 Cortante",
+      "bonus": "+11 + 3d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 2,
+      "desc": "Hace dos ataques con una habilidad de coste 1 Acción contra el mismo objetivo, quien solo podrá tirar una vez para defenderse y se quedará con ese resultado. El segundo ataque recibirá además un modificador +2 al tiro. ",
+      "name": "Presionar Defensas",
+      "tags": [
+        "Asesino",
+        "Mejora",
+        "Marcial"
+      ],
+      "ability_id": "ab_1794054071710"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 2,
+      "desc": "Se mueve hasta un paso y hace un ataque de coste 1 Acción con un dado de daño adicional, contra el cual su objetivo tendrá Deventaja defendiéndose. Solo funciona con armas cuerpo a cuerpo.",
+      "name": "Paso del Asesino",
+      "tags": [
+        "Asesino",
+        "Mejora",
+        "Marcial"
+      ],
+      "ability_id": "ab_1793184456123"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Su siguiente ataque recibe un modificador +2 y provoca dos dados adicionales de daño. Además, si este impacta el objetivo debe tener éxito en un tiro VOL +11 + 3d6 o una parte de su cuerpo queda deshabilitada como si sufriese Herido IV en ese punto.",
+      "name": "Asalto Quirúrgico",
+      "tags": [
+        "Asesino",
+        "Mejora"
+      ],
+      "ability_id": "ab_1795450278887",
+      "mod_tpl": {
+        "desc": "Su siguiente ataque recibe un modificador +2 y provoca dos dados adicionales de daño. Además, si este impacta el objetivo debe tener éxito en un tiro VOL +MOD o una parte de su cuerpo queda deshabilitada como si sufriese Herido IV en ese punto."
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "El afectado tira MEN +11 + 3d6 o queda Sorprendido frente a su siguiente ataque, recibiendo así Desventaja en su tiro defensivo y siendo incapaz de emplear Reacciones. Puede además moverse hasta un paso en cualquier dirección sin provocar aperturas.",
+      "name": "Ataque Impredecible",
+      "tags": [
+        "Asesino"
+      ],
+      "ability_id": "ab_1795450747035",
+      "mod_tpl": {
+        "desc": "El afectado tira MEN +MOD o queda Sorprendido frente a su siguiente ataque, recibiendo así Desventaja en su tiro defensivo y siendo incapaz de emplear Reacciones. Puede además moverse hasta un paso en cualquier dirección sin provocar aperturas."
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "El afectado percibe ilusiones que le hacen sentirse Confundido, Enredado o sufre 1d6 + 4 daño Fuerza. Puede gastar una Acción en repetir este tiro para intentar liberarse, y al inicio de su turno puedes hacer que sufra de nuevo los mismos efectos. Si el objetivo se libera exitosamente, no puede volver a afectarlo con este hechizo.",
+      "name": "Asalto Fantasmal",
+      "save": "MEN +11 + 3d6",
+      "tags": [
+        "Ilusorio",
+        "Mental"
+      ],
+      "ability_id": "ab_1793024131874",
+      "mod_tpl": {
+        "save": "MEN +MOD"
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry / Dodge",
+      "desc": "",
+      "mod_tpl": {
+        "bonus": "+MOD"
+      },
+      "bonus": "+11 + 3d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "En respuesta a fallar un ataque o que dicho ataque sea detenido con una habilidad defensiva, recupera las acciones gastadas como si este nunca se hubiera hecho.",
+      "name": "Finta Engañosa",
+      "tags": [
+        "Asesino"
+      ],
+      "ability_id": "ab_1794054180167"
+    },
+    {
+      "cost": 1,
+      "desc": "Obtiene +10 a un tiro de Esquiva o de salvación Físico, y se mueve hasta un paso sin provocar aperturas.",
+      "name": "Evasión",
+      "tags": [
+        "Reflejos",
+        "Defensiva"
+      ],
+      "ability_id": "evasion_1778692238910"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Obtiene +10 en un tiro de defensa o salvación contra un efecto que un enemigo específico ya haya usado contra él.",
+      "name": "Lo He Visto Antes",
+      "tags": [
+        "Rastrear"
+      ],
+      "ability_id": "ab_1793184258319"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Se vuelve Invisible hasta que ataque o lance un hechizo.",
+      "name": "Invisibilidad",
+      "tags": [
+        "Ilusorio",
+        "Visual"
+      ],
+      "ability_id": "ab_1793016212873"
+    }
+  ],
+  "lore": "",
+  "tags": [],
+  "published": false,
+  "save_scale": {
+    "FÍS": "bonus",
+    "VOL": "mid",
+    "MEN": "mid"
+  }
+}

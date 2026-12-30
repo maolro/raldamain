@@ -1,0 +1,4745 @@
+[
+  {
+    "id": "ab_1778690641452",
+    "name": "Asalto Abrasador",
+    "type": "action",
+    "tags": [
+      "Fuego",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "range": "Medium",
+    "area": "",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": "Quema objetos inflamables que impacte.",
+    "damage_tier": "MID",
+    "damage_base_type": "Fuego",
+    "tier": "III",
+    "bonus_scaled": true
+  },
+  {
+    "name": "Aliento de Fuego",
+    "area": "Cono pequeño",
+    "cost": "2",
+    "desc": "Quema los objetos inflamables en el área afectada. ",
+    "id": "aliento-de-fuego_1778692098257",
+    "type": "action",
+    "tags": [
+      "Fuego",
+      "Ataque",
+      "Area"
+    ],
+    "damage_tier": "HIGH",
+    "damage_base_type": "Fuego",
+    "tier": "I",
+    "bonus_scaled": true
+  },
+  {
+    "name": "Evasión",
+    "cost": 1,
+    "desc": "Obtiene +10 a un tiro de Esquiva o de salvación Físico, y se mueve hasta un paso sin provocar aperturas.",
+    "id": "evasion_1778692238910",
+    "type": "reaction",
+    "tags": [
+      "Reflejos",
+      "Defensiva"
+    ],
+    "tier": "II"
+  },
+  {
+    "name": "Cuerpo de Fuego",
+    "desc": "Puede colarse por cualquier abertura, por pequeña que sea. Es inmune a todos los efectos Físicos, Fuego, Aflicciones, Mentales y Miedo (ya incluido en sus inmunidades) e incendia todos los espacios que ocupa. Todas las criaturas que entren en un espacio que ocupa o le toquen sufrirán LOW  daño Fuego de manera automática. Los ataques de agua lo dañan con normalidad, y si queda completamente sumergido, sufre 1 impacto automáticamente. No obstante, al estar hecho de Fuego un elementalista puede manipularlo forzosamente, lo cual le afecta de igual manera que un Exorcismo. Puede también obtener la habilidad Absorber Fuego sin importar su nivel, pero perderá todos sus Umbrales.",
+    "id": "cuerpo-de-fuego_1778692691656",
+    "type": "passive",
+    "tags": [
+      "Fuego"
+    ],
+    "tier": "II",
+    "effects": {
+      "immune": [
+        "Physical",
+        "Fire",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ]
+    }
+  },
+  {
+    "name": "Cuerpo Líquido",
+    "desc": "Puede colarse por cualquier apertura, por pequeña que sea. Es inmune a todos los efectos Físicos, Aflicciones, Mentales y Miedo, y moja todos los espacios por los que pasa. No obstante, al estar hecho de Agua quedará congelado una ronda si sufre daño Frío y un elementalista puede manipularlo forzosamente, lo cual le afecta de igual manera que un Exorcismo. Puede también obtener la habilidad Absorber Agua sin importar su nivel, pero perderá todos sus Umbrales.",
+    "id": "cuerpo-liquido_1778692889955",
+    "type": "passive",
+    "tags": [
+      "Agua"
+    ],
+    "tier": "II",
+    "effects": {
+      "immune": [
+        "Physical",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ]
+    }
+  },
+  {
+    "name": "Absorber Agua",
+    "desc": "Al principio de su turno, recupera 1 Impacto y se sana de un efecto de estado negativo si se encuentra sumergido en el agua o es impactado por un efecto de Agua que atraviese su umbral.",
+    "id": "absorber-agua_1778693562144",
+    "type": "passive",
+    "tags": [
+      "Agua",
+      "Sanacion"
+    ],
+    "tier": "IV"
+  },
+  {
+    "name": "Cuerpo de Aire",
+    "desc": "Puede colarse por cualquier abertura. Es inmune a todos los efectos Físicos, Aflicciones, Sónicos, Necróticos, Miedo y Mentales y cuenta siempre como si fuera invisible. No obstante, un elementalista de Aire puede manipularlo forzosamente, lo cual le afecta de igual manera que un Exorcismo. Puede también obtener la habilidad Absorber Agua sin importar su nivel, pero perderá todos sus Umbrales.",
+    "id": "cuerpo-de-aire_1778694356948",
+    "type": "passive",
+    "tags": [
+      "Aire"
+    ],
+    "tier": "II",
+    "effects": {
+      "immune": [
+        "Physical",
+        "Thunder",
+        "Necrotic",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ]
+    }
+  },
+  {
+    "name": "Torbellino Viviente",
+    "desc": "El objetivo será arrastrado a su posición y debe tener éxito en un tiro de salvación Físico o queda agarrado (si tiene éxito será enredado). Mientras permanezca agarrado, se moverá junto a esta criatura y sufrirá todo el daño que reciba siempre y cuando sea aplicable. ",
+    "range": "2",
+    "damage": "4d8 + 7 Cortante",
+    "cost": 1,
+    "id": "torbellino-viviente_1778706845890",
+    "type": "action",
+    "tags": [
+      "Aire",
+      "Ataque",
+      "Agarre"
+    ],
+    "move": 10,
+    "ability_id": "torbellino-viviente_1778706845890",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante"
+  },
+  {
+    "name": "Salto Espacial",
+    "desc": "Añade +10 a su tiro de Esquiva y se teletransporta un paso al moverse.",
+    "tags": [
+      "Espacial",
+      "Arcano"
+    ],
+    "ability_id": "salto-espacial_1778751219905",
+    "id": "salto-espacial_1778751219905",
+    "type": "reaction",
+    "tier": "I",
+    "cost": "1"
+  },
+  {
+    "name": "Toque Sanador",
+    "desc": "El objetivo recupera 1 Impacto o se recupera de un efecto de estado. Si afecta a un no-muerto, tira VOL +MOD o sufre MID daño Radiante.",
+    "range": "Adyacente",
+    "tags": [
+      "Vida",
+      "Sanacion"
+    ],
+    "cost": "1",
+    "id": "toque-sanador_1778751359599",
+    "type": "action",
+    "tier": "I"
+  },
+  {
+    "id": "rayos-luminosos_1778752957956",
+    "name": "Rayos Luminosos",
+    "type": "action",
+    "tags": [
+      "Vida",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "area": "",
+    "save": "",
+    "move": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Radiante",
+    "range": "Medium",
+    "attacks": 2,
+    "tier": "III",
+    "bonus_scaled": true
+  },
+  {
+    "desc": "Un objetivo a distancia media repite un tiro y se queda con el resultado que más te convenga. Puede ser anulada con otras habilidades de repetición.",
+    "name": "Milagro Menor",
+    "tags": [
+      "Divina"
+    ],
+    "id": "milagro-menor_1778753435883",
+    "type": "reaction",
+    "tier": "I",
+    "cost": "1"
+  },
+  {
+    "name": "Plant",
+    "desc": "Es una planta viviente, siendo así Inmune a efectos Mentales, Miedo, Aturdimiento, Aflicciones y Sónicos, Resistencia a Ácido y Eléctrico a costa de Vulnerabilidad a efectos de Fuego y Cortantes (todo ya incluido). El terreno difícil por naturaleza no le afecta y puede camuflarse ahí.",
+    "tags": [
+      "Naturaleza"
+    ],
+    "id": "planta_1778930785381",
+    "type": "passive",
+    "tier": "I",
+    "effects": {
+      "immune": [
+        "Mental",
+        "Fear",
+        "Stun",
+        "Afflictions",
+        "Thunder"
+      ],
+      "umbrales": [
+        {
+          "categories": "Ácido, Eléctrico",
+          "steps": 1
+        },
+        {
+          "categories": "Fuego, Cortante",
+          "steps": -1
+        }
+      ]
+    }
+  },
+  {
+    "name": "Golpe por Golpe",
+    "desc": "Falla automáticamente un tiro defensivo para golpear al atacante sin que pueda defenderse. El atacante puede escoger fallar para no recibir el impacto.",
+    "id": "golpe-por-golpe_1788189327012",
+    "type": "reaction",
+    "tags": [
+      "Coloso",
+      "Marcial"
+    ],
+    "cost": "1",
+    "tier": "IV"
+  },
+  {
+    "name": "Proteger Aliado",
+    "desc": "Se mueve hasta un paso para interceptar un ataque hecho contra un aliado, pudiendo así emplear su tiro defensivo en lugar del suyo y recibir el daño del ataque si falla.",
+    "tags": [
+      "Marcial",
+      "Coloso"
+    ],
+    "cost": 1,
+    "id": "proteger-aliado_1791462080348",
+    "type": "reaction",
+    "tier": "I"
+  },
+  {
+    "name": "Segundo Aliento",
+    "desc": "Aumenta sus umbrales por 4 contra el siguiente ataque que reciba o reduce un efecto de estado por un paso.",
+    "cost": 1,
+    "tags": [
+      "Fortitud",
+      "Defensiva"
+    ],
+    "id": "segundo-aliento_1791462133271",
+    "type": "reaction",
+    "tier": "I"
+  },
+  {
+    "name": "Golpe de Fortuna",
+    "cost": 1,
+    "desc": "Repite un tiro de Salvación o anula un efecto de Repetir sobre él.",
+    "id": "golpe-de-fortuna_1791476584028",
+    "type": "reaction",
+    "tier": "I"
+  },
+  {
+    "id": "ab_1791812854218",
+    "name": "Ataque Poderoso",
+    "type": "action",
+    "tags": [
+      "Mejora",
+      "Maniobra",
+      "Marcial",
+      "Coloso"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Aumenta el daño de su siguiente ataque por un dado. Además, el objetivo debe tener éxito en un tiro FÍS +MOD o es empujado un paso y cae Tropezado.",
+    "tier": "I"
+  },
+  {
+    "id": "ab_1791813129637",
+    "name": "Gran Barrido",
+    "type": "action",
+    "tags": [
+      "Mejora",
+      "Maniobra",
+      "Marcial",
+      "Coloso"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Aumenta el daño de un ataque por un dado y afecta a todos los objetivos en un radio corto. Además, aquellos que lo Esquiven exitosamente deben tener éxito en un tiro FÍS +MOD o son movidos un paso y sufren Desventaja en su siguiente tiro defensivo.",
+    "tier": "II"
+  },
+  {
+    "id": "ab_1791813243344",
+    "name": "Lanzamiento",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Mejora",
+      "Marcial",
+      "Coloso"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Aumenta el alcance del ataque a Distancia Media y el daño por un dado. Si impacta a un objetivo volador, deberá tener éxito en un tiro de VOL +MOD o cae al suelo."
+  },
+  {
+    "id": "ab_1791817340811",
+    "name": "Secuencia de Ataques",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Mejora",
+      "Marcial",
+      "Duelo"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 0,
+    "desc": "Hace tres ataques de cualquier tipo con coste de una Acción."
+  },
+  {
+    "id": "ab_1791817464324",
+    "name": "Truco de Combate",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Marcial",
+      "Maniobra",
+      "Duelo"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Un objetivo que alcance con su arma tener éxito en un tiro FÍS/VOL/MEN +MOD, o recibe Desventaja en su siguiente tiro defensivo. "
+  },
+  {
+    "id": "ab_1791817547641",
+    "name": "Ataque Furtivo",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Marcial",
+      "Mejora",
+      "Asesino"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 0,
+    "desc": "Su siguiente ataque recibe un modificador +2, aumenta su daño base por un dado y provoca Herido I al impactar."
+  },
+  {
+    "id": "ab_1791818049839",
+    "name": "Garra",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ataque",
+      "Fisico",
+      "Arma",
+      "Natural"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1791818112393",
+    "name": "Golpe",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ataque",
+      "Fisico",
+      "Arma",
+      "Natural"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1791818158790",
+    "name": "Aguijón",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ataque",
+      "Fisico",
+      "Arma",
+      "Natural"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1
+  },
+  {
+    "id": "ab_1791818387137",
+    "name": "Instinto de Supervivencia",
+    "type": "reaction",
+    "tier": "I",
+    "tags": [
+      "Reflejos",
+      "Defensiva"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Repite un tiro de Ataque, Defensa o Salvación que involucre la Destreza y se queda con el resultado que más le convenga."
+  },
+  {
+    "id": "ab_1791818470527",
+    "name": "Llamarada",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Fuego",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Fuego",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Quema objetos inflamables que impacte."
+  },
+  {
+    "name": "Grapple",
+    "desc": "El objetivo queda Enredado (+MOD FÍS para escapar). En el caso que ya esté Enredado, este ataque impacta automáticamente y el afectado tira FÍS +MOD o queda Agarrado. ",
+    "tags": [
+      "Marcial",
+      "Ataque",
+      "Fisico",
+      "Agarre"
+    ],
+    "cost": 1,
+    "range": "Adyacente",
+    "id": "agarre_1791818660372",
+    "type": "action",
+    "bonus_scaled": true,
+    "tier": "I"
+  },
+  {
+    "id": "ab_1793008689989",
+    "name": "Mordisco",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ataque",
+      "Fisico",
+      "Arma",
+      "Natural"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "2d6 + 4",
+    "damage_tier": "MID",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo está Enredado (+MOD FÍS para escapar). Si es de un tamaño igual o superior, esta criatura también quedará Enredada."
+  },
+  {
+    "id": "ab_1793012456608",
+    "name": "Tentáculo",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ataque",
+      "Fisico",
+      "Natural",
+      "Arma"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Cercano",
+    "area": "",
+    "damage": "1d6 + 4 Contundente",
+    "damage_tier": "LOW",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo está Enredado (+MOD FÍS para escapar) y puede arrastrarlo un paso."
+  },
+  {
+    "id": "ab_1793013363262",
+    "name": "Derribo",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Marcial",
+      "Duelo",
+      "Mejora"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Antes de atacar, puede moverse un paso y el objetivo deberá tener éxito en un tiro de salvación FÍS +MOD o será Tropezado."
+  },
+  {
+    "id": "ab_1793014528491",
+    "name": "Combate en Equipo",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Presencia",
+      "Mejora"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 0,
+    "desc": "Si combate junto a un aliado, hace un ataque de coste 1 con Ventaja, y le otorga una Ventaja también a su aliado en su siguiente ataque. Estas mejoras no se acumulan con Voz del Comandante"
+  },
+  {
+    "id": "ab_1793014679586",
+    "name": "Demostración Terrorífica",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Miedo"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "area": "Radio Medio",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Todos sus enemigos deben tener éxito en un tiro VOL +MOD o sufren Miedo I. Aquellos que tengan éxito no pueden volver a ser afectados por esta habilidad, y no funciona contra enemigos de nivel superior."
+  },
+  {
+    "id": "ab_1793014811103",
+    "name": "Persecución",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Marcial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "En respuesta a que un enemigo se aleje, puede moverse un paso para perseguirlo y hacerle un ataque inmediato contra el cual tendrá Desventaja defendiéndose"
+  },
+  {
+    "id": "ab_1793014889431",
+    "name": "Acechar",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Rastrear"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Se oculta de tal manera que es Invisible, impidiendo que pueda ser detectado. Debe encontrarse bajo cubierta u ocultamiento para emplear esta habilidad, y sus efectos acabarán cuando ataque."
+  },
+  {
+    "id": "ab_1793016178131",
+    "name": "Sugestión",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Mental"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "MEN +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "El afectado tomará un acción específica que le ordene siempre y cuando esta resulte lógica para él."
+  },
+  {
+    "id": "ab_1793016212873",
+    "name": "Invisibilidad",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Ilusorio",
+      "Visual"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Se vuelve Invisible hasta que ataque o lance un hechizo."
+  },
+  {
+    "id": "ab_1793023535387",
+    "name": "Crear Ilusión",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ilusorio"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Creas una ilusión de un tamaño pequeño de un objeto, criatura o fenómeno físico que dura mientras mantenga la concentración. Puede ser desmentida con un tiro de salvación Mental +MOD."
+  },
+  {
+    "id": "ab_1793023582030",
+    "name": "Distracción Ilusoria",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ilusorio"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Radio Corto",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Todos los objetivos deben tener éxito en un tiro MEN +MOD o quedan Desconcertados durante una ronda. Podrán repetir el tiro si ocurre un suceso que les saque de la distracción, como sería sufrir daño."
+  },
+  {
+    "id": "ab_1793023978219",
+    "name": "Dodge",
+    "type": "reaction",
+    "tier": "I",
+    "tags": [
+      "Reflejos"
+    ],
+    "cost": "",
+    "bonus": "+MOD",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793024131874",
+    "name": "Asalto Fantasmal",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Ilusorio",
+      "Mental"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "MEN +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "El afectado percibe ilusiones que le hacen sentirse Confundido, Enredado o sufre 1d6 + 4 daño Fuerza. Puede gastar una Acción en repetir este tiro para intentar liberarse, y al inicio de su turno puedes hacer que sufra de nuevo los mismos efectos. Si el objetivo se libera exitosamente, no puede volver a afectarlo con este hechizo."
+  },
+  {
+    "id": "ab_1793025042833",
+    "name": "Asalto Psíquico",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Mental"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "MEN +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "El afectado sufre LOW daño Psíquico y queda Desconcertado una ronda. Si tiene éxito, no puede volver a ser afectado por este hechizo."
+  },
+  {
+    "id": "ab_1793031825227",
+    "name": "Espina de Madera",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Naturaleza",
+      "Ataque",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Cortante/Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Cuenta como daño Fuerza al atacar a objetivos Enredados o Agarrados por efectos de Naturaleza."
+  },
+  {
+    "id": "ab_1793032019337",
+    "name": "Enmarañar",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Naturaleza",
+      "Agarre"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo queda Enredado hasta que escape (FÍS +MOD). Si ya está Enredado, pasará a estar Agarrado. Puede emplear una Acción adicional para afectar a cada objetivo en un radio corto en el alcance."
+  },
+  {
+    "id": "ab_1793032184478",
+    "name": "Pulso Vital",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Naturaleza",
+      "Sanacion"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Cura un Impacto o se recupera de un efecto de estado. "
+  },
+  {
+    "id": "ab_1793032320692",
+    "name": "Muro de Zarzas",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Naturaleza",
+      "Muro"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en su alcance, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro FÍS +MOD o sufren LOW daño Perforante y quedan Enredados."
+  },
+  {
+    "id": "ab_1793032852453",
+    "name": "Raíces Devoradoras",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Naturaleza",
+      "Ataque",
+      "Area"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Cilindro Medio",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los objetivos quedan Enredados hasta que escapen (FÍS +MOD). Aquellos en contacto con el suelo o con plantas tienen Desventaja defendiéndose. "
+  },
+  {
+    "id": "ab_1793104129420",
+    "name": "Gran Hacha",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arma",
+      "Ataque",
+      "Fisico"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1
+  },
+  {
+    "id": "ab_1793104226616",
+    "name": "Lanza",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arma",
+      "Ataque",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793104319863",
+    "name": "Lanza",
+    "type": "action",
+    "tier": "I",
+    "tags": [],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793105102759",
+    "name": "Espada",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arma",
+      "Fisico",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793105124177",
+    "name": "Arco",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ataque",
+      "Arma",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Lejano",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "La criatura no puede emplear Parada para defenderse."
+  },
+  {
+    "id": "ab_1793178288462",
+    "name": "Tajo Umbrío",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Sombria",
+      "Ataque",
+      "Frio"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Frío",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El daño de este ataque reducirá los impactos máximos del objetivo (se recupera con descanso largo o efectos que quiten Maldiciones), y los objetivos en un lugar a oscuras tienen Desventaja defendiéndose de él."
+  },
+  {
+    "id": "ab_1793178364243",
+    "name": "Crear Oscuridad",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Sombria",
+      "Visual",
+      "Duradera"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Media",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea una nube de oscuridad en un radio medio, cegando a cada objetivo en ella y generando ocultamiento. Si hay fuentes de luz o efectos de Magia de Vida, tira +MOD para suprimirlas."
+  },
+  {
+    "id": "ab_1793178426078",
+    "name": "Salto Sombrío",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Sombria"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Se teletransporta a un lugar que se encuentre a oscuras, evitándo automáticamente un ataque dirigido a él. Esta habilidad solo puede usarse si se encuentra en un lugar a oscuras y no funciona contra ataques de área suficientemente grandes. "
+  },
+  {
+    "id": "ab_1793178615059",
+    "name": "Bola Sombra",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Sombria",
+      "Ataque",
+      "Area",
+      "Frio"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Esfera Pequeña",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El daño de este ataque reducirá los impactos máximos del objetivo (se recupera con descanso largo o efectos que quiten Maldiciones). "
+  },
+  {
+    "id": "ab_1793178784213",
+    "name": "Incorpóreo",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Pasiva"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Carece de cuerpo físico, recibiendo Inmunidad a efectos Físicos, Necróticos, Aflicciones, Mentales y Miedo. No obstante, sí puede ser herido por ataques mágicos y no puede aumentar su umbral Físico de ninguna manera.",
+    "effects": {
+      "immune": [
+        "Physical",
+        "Necrotic",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ]
+    }
+  },
+  {
+    "id": "ab_1793178918639",
+    "name": "Esencia Sombría",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva",
+      "Sombria"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Aumenta sus Umbrales al daño Frío y Necrótico por una categoría a costa de reducir su Umbral Radiante por una categoría. Además, recibe Visión a Oscuras, al ocultarse en un lugar a oscuras puede volverse invisible, y sus ataques físicos provocan 1d6 daño Frío al impactar. ",
+    "effects": {
+      "umbrales": [
+        {
+          "categories": "Frío, Necrótico",
+          "steps": 1
+        },
+        {
+          "categories": "Radiante",
+          "steps": -1
+        }
+      ],
+      "senses": [
+        "Visión a Oscuras"
+      ],
+      "extra_damage": [
+        {
+          "dice": "1d6",
+          "type": "Frío",
+          "on": "fisicos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793179018622",
+    "name": "Drenar Vida",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Nigromancia",
+      "Necrotico",
+      "Afliccion"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Necrótico",
+    "save": "VOL +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "El daño de este ataque no puede curarse (cuenta como un Efecto de categoría 1). Si logra provocar por lo menos un impacto, puede recuperar un impacto o curarse de un efecto de estado. Al emplear este efecto en un No-Muerto, puede curarle un impacto o un efecto de estado."
+  },
+  {
+    "id": "ab_1793179277426",
+    "name": "Descarga de Energía Negativa",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Nigromancia",
+      "Ataque",
+      "Necrotico"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Necrótico",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El daño de este ataque reduce los impactos máximos del objetivo."
+  },
+  {
+    "id": "ab_1793180034692",
+    "name": "Crear No-Muerto",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Nigromancia",
+      "Pasiva"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al matar a una criatura con un efecto que provoque daño Necrótico, resucitará su cadáver como un no-muerto de categoría inferior (normalmente un Zombi o Esqueleto)."
+  },
+  {
+    "id": "ab_1793181221119",
+    "name": "Plaga",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva",
+      "Afliccion"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Cada vez que impacte con un ataque físico, el afectado deberá tener éxito en un tiro VOL +MOD o está infectado con una Plaga. Mientras permanezca infectado, no podrá recibir Sanación y cada día deberá repetir el tiro o reducirá sus impactos máximos por 1 y recibe Enfermado I. Si tiene dos éxitos, se recuperará de la plaga, pero hasta que lo haga puede infectar a otros aunque no tenga ningún efecto negativo."
+  },
+  {
+    "id": "ab_1793181368747",
+    "name": "Veneno Paralizante",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva",
+      "Afliccion"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al impactar con un ataque Físico, el afectado debe tener éxito en un tiro VOL +MOD o sufre un Veneno Paralizante. Mientras permanezca envenenado, recibe Ralentizado I y cada ronda deberá repetir el tiro o el nivel del efecto aumentará por un grado. Cada éxito en el tiro reducirá el efecto por un paso, y se recuperará si lo reduce por completo."
+  },
+  {
+    "id": "ab_1793181456440",
+    "name": "Undead",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva",
+      "Nigromancia"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Es un No-Muerto, recibiendo así Inmunidad a efectos Necróticos, Aflicciones, Miedo y Mentales, además que puede sentir la presencia de seres vivos a distancia media y no necesita comer ni respirar. No obstante, reducirá su umbral al daño Radiante por un paso y solo puede curarse con efectos Necróticos.",
+    "effects": {
+      "immune": [
+        "Necrotic",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ],
+      "umbrales": [
+        {
+          "categories": "Radiante",
+          "steps": -1
+        }
+      ],
+      "senses": [
+        "Sentido Vital"
+      ]
+    }
+  },
+  {
+    "id": "ab_1793182921388",
+    "name": "Hedor Putrefacto",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva",
+      "Afliccion"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Desprende un hedor putrefacto, provocando que toda criatura que empiece su turno en un espacio a distancia cercana o entre ahí deba tener éxito en un tiro VOL +MOD o sufre Enfermado I durante una ronda. Si la criatura tiene éxito, no puede volver a ser afectada por esta habilidad."
+  },
+  {
+    "id": "ab_1793184258319",
+    "name": "Lo He Visto Antes",
+    "type": "reaction",
+    "tier": "III",
+    "tags": [
+      "Rastrear"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Obtiene +10 en un tiro de defensa o salvación contra un efecto que un enemigo específico ya haya usado contra él."
+  },
+  {
+    "id": "ab_1793184456123",
+    "name": "Paso del Asesino",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Asesino",
+      "Mejora",
+      "Marcial"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Se mueve hasta un paso y hace un ataque de coste 1 Acción con un dado de daño adicional, contra el cual su objetivo tendrá Deventaja defendiéndose. Solo funciona con armas cuerpo a cuerpo."
+  },
+  {
+    "id": "ab_1793184515260",
+    "name": "Golpe Penetrante",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Asesino",
+      "Mejora",
+      "Marcial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Su siguiente ataque recibe un modificador +2 y tratará los umbrales del objetivo como si provocase daño Fuerza."
+  },
+  {
+    "id": "ab_1793184569612",
+    "name": "Ataque Triple",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Asesino",
+      "Mejora",
+      "Marcial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Su siguiente ataque puede afectar a hasta tres objetivos que pueda alcanzar y aumenta su daño base por un dado. Los efectos adicionales que añada se aplican a todos los ataques."
+  },
+  {
+    "id": "ab_1793184653681",
+    "name": "Daga",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arma",
+      "Ataque",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793202840322",
+    "name": "Zarpazo Doble",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Ataque",
+      "Arma",
+      "Natural",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793202871031",
+    "name": "Puñalada Doble",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Arma",
+      "Ataque",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793203194188",
+    "name": "Veneno Mortal",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Afliccion"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al impactar con un ataque Físico, el afectado debe tener éxito en un tiro VOL +MOD o sufre un Veneno Mortal. Mientras permanezca envenenado, sufre DD daño Necrótico y Enfermado I, y cada ronda deberá repetir el tiro o el nivel del efecto aumentará por un grado. Cada éxito en el tiro reducirá el efecto por un paso, y se recuperará si lo reduce por completo."
+  },
+  {
+    "id": "ab_1793208194508",
+    "name": "Arco Eléctrico",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Tormenta",
+      "Ataque",
+      "Electrico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Eléctrico",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los objetivos con armadura metálica tienen Desventaja defendiéndose."
+  },
+  {
+    "id": "ab_1793208280826",
+    "name": "Carga Poderosa",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Coloso",
+      "Mejora",
+      "Marcial"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Se mueve tanto como tu velocidad y ataca a cada enemigo en tu camino, aumentando el daño base de su ataque por un dado y empujando al impactar. Este ataque romperá también todas las barreras a su paso."
+  },
+  {
+    "id": "ab_1793208339829",
+    "name": "Golpe Demoledor",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Coloso",
+      "Mejora",
+      "Marcial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Su siguiente ataque aumenta su daño base por dos dados, y al impactar provoca Roto II al objetivo. Si el objetivo logra detener su ataque con su arma, puede romperle esa misma si es de dureza menor."
+  },
+  {
+    "id": "ab_1793208393211",
+    "name": "Golpe Aturdidor",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Coloso",
+      "Mejora",
+      "Marcial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Su siguiente ataque aumenta su daño base por un dado, y al impactar el objetivo debe tener éxito en un tiro de salvación de Voluntad o quedará Desconcertado II hasta el final de ronda y es empujado un paso."
+  },
+  {
+    "id": "ab_1793208815332",
+    "name": "Resiliencia",
+    "type": "reaction",
+    "tier": "III",
+    "tags": [
+      "Fortitud"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Divide la cantidad de impactos recibidos por un ataque a la mitad, redondeando hacia abajo."
+  },
+  {
+    "id": "ab_1793209049506",
+    "name": "Muro Viviente",
+    "type": "passive",
+    "tier": "III",
+    "tags": [
+      "Pasiva",
+      "Fortitud"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Empieza el combate con TIER contadores de escudo."
+  },
+  {
+    "id": "ab_1793209211881",
+    "name": "Veneno Debilitante",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva",
+      "Afliccion"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al impactar con un ataque Físico, el afectado debe tener éxito en un tiro VOL +MOD o sufre un Veneno Debilitante. Mientras permanezca envenenado, recibe Fatigado I y cada ronda deberá repetir el tiro o el nivel del efecto aumentará por un grado. Cada éxito en el tiro reducirá el efecto por un paso, y se recuperará si lo reduce por completo."
+  },
+  {
+    "id": "ab_1793209254030",
+    "name": "Telaraña",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Agarre"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Todos los afectados quedan Agarrados (FÍS +MOD para escapar). El área afectada se convierte además en terreno difícil, y las criaturas que entren en él deben tener éxito en un tiro FÍS +MOD o quedan Enredadas."
+  },
+  {
+    "id": "ab_1793209340719",
+    "name": "Enjambre",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "La criatura es un enjambre de criaturas más pequeñas, recibiendo Inmunidad a efectos Físicos, Aflicciones, Mentales y Miedo. No obstante, el daño de ataques de Área contará como si fuera Fuerza y no puede aumentar sus umbrales Físico o Mágico de ninguna manera.",
+    "effects": {
+      "immune": [
+        "Physical",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ]
+    }
+  },
+  {
+    "id": "ab_1793209849456",
+    "name": "Dispersión",
+    "type": "reaction",
+    "tier": "I",
+    "tags": [
+      "Defensiva"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Dispersa su cuerpo por completo, evitando automáticamente un efecto que le tenga como objetivo explícito. Solo puede ser usada por Incorpóreos o Enjambres"
+  },
+  {
+    "id": "ab_1793209910460",
+    "name": "Enjambre Devorador",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ataque",
+      "Agarre"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo está Enfermado I y el Enjambre se engancha a él, haciendo que le siga en sus movimientos. Solo puede quitarse el enjambre si les provoca un Impacto o entra en un entorno en el que no pueden sobrevivir como agua. Esta habilidad solo puede ser usada por Enjambres."
+  },
+  {
+    "id": "ab_1793211364350",
+    "name": "Infusión Vampírica",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Sangre",
+      "Pasiva"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Sus ataques físicos provocan DD daño Necrótico al impactar. Si este daño provoca por lo menos un impacto, se curará un impacto.",
+    "effects": {
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "Necrótico",
+          "on": "fisicos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793211962110",
+    "name": "Devorar",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Ataque",
+      "Fisico",
+      "Natural",
+      "Agarre"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Un objetivo de tamaño inferior que se encuentre Enredado debe tener éxito en un tiro FÍS +MOD o sufre MID daño Perforante y es Devorado. Mientras permanezca Devorado, sufre DD daño Ácido al principio de su turno y se encuentra Agarrado, y solo puede escapar si tiene éxito en un tiro FÍS +MOD para escapar y provoca daño suficiente para hacerle por lo menos un Impacto."
+  },
+  {
+    "id": "ab_1793212118942",
+    "name": "Tentáculo Múltiple",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Fisico",
+      "Ataque",
+      "Arma",
+      "Natural"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Cercano",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Afecta hasta a tres objetivos. Al impactar, los afectados están Enredados (FÍS +MOD para escapar) y puede arrastrarlos hasta un paso. "
+  },
+  {
+    "id": "ab_1793212304311",
+    "name": "Escudo Humano",
+    "type": "reaction",
+    "tier": "I",
+    "tags": [
+      "Agarre",
+      "Defensivo"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Un ataque dirigido a él afectará en su lugar a un objetivo que tenga Enredado o Agarrado."
+  },
+  {
+    "id": "ab_1793230527481",
+    "name": "Arrastre Telekinético",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Gravitatorio",
+      "Maniobra"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo debe tener éxito en un tiro FÍS +MOD o es empujado un paso en cualquier dirección y sufre 1d6 + INT daño Contundente."
+  },
+  {
+    "id": "ab_1793230687815",
+    "name": "Espectral",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Alma",
+      "Pasiva"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Es de naturaleza Espectral, haciendo así que pueda pasar a través de paredes y emplear la habilidad Posesión sin importar su categoría. No obstante, el daño Radiante le afectará en su umbral más bajo y puede ser Exorcizado."
+  },
+  {
+    "id": "ab_1793230794201",
+    "name": "Posesión",
+    "type": "action",
+    "tier": "V",
+    "tags": [
+      "Alma"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El afectado debe tener éxito en un tiro de VOL +MOD o posee su cuerpo, pudiendo así controlar sus acciones hasta que sea expulsado. Una víctima de posesión solo puede liberarse repitiendo este tiro y todo daño contra esta criatura que no sea por Exorcismo o habilidades similares afectará a la víctima poseída. Solo puede poseer una criatura a la vez, y si la intenta usar para suicidarse o herir a sus seres queridos el afectado puede repetir el tiro inmediatamente para liberarse."
+  },
+  {
+    "id": "ab_1793231214913",
+    "name": "Voz del Comandante",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Presencia"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Hasta tres aliados que alcance reciben Ventaja en su siguiente tiro de ataque o defensa."
+  },
+  {
+    "id": "ab_1793231310975",
+    "name": "Revigorar",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Presencia"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Un aliado que alcance recibe un impacto temporal y se recupera del efecto Miedo, Confusión o Desconcertado."
+  },
+  {
+    "id": "ab_1793231346837",
+    "name": "Provocación",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Presencia",
+      "Mental"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Todos los afectados deben tener éxito en un tiro MEN +MOD o deberán emplear su siguiente acción en atacarle y recibirán Desventaja en su siguiente tiro defensivo."
+  },
+  {
+    "id": "ab_1793231378591",
+    "name": "Indómito",
+    "type": "reaction",
+    "tier": "III",
+    "tags": [
+      "Presencia"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Suma +10 a un tiro de Salvación de cualquier tipo."
+  },
+  {
+    "id": "ab_1793232469761",
+    "name": "Ataque Torbellino",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Duelo",
+      "Marcial",
+      "Mejora"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Su siguiente ataque afectará a cada objetivo en un radio corto y aumenta su daño por un dado adicional. Además, puede moverse antes o después de atacar sin provocar aperturas."
+  },
+  {
+    "id": "ab_1793232509904",
+    "name": "Tajo Aéreo",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Duelo",
+      "Marcial",
+      "Mejora"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Salta dos pasos hacia el cielo y ataca a cada objetivo en una columna media, aumentando el daño base por dos dados. Si impacta a un objetivo volador, deberá tener éxito en un tiro FÍS +MOD o caerá al suelo."
+  },
+  {
+    "id": "ab_1793232584202",
+    "name": "Combo Mortal",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Duelo",
+      "Marcial",
+      "Mejora"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Hace tres ataques de coste máximo una Acción. Cada ataque consecutivo recibirá un modificador +2 al tiro de ataque y daño. "
+  },
+  {
+    "id": "ab_1793279446716",
+    "name": "Rayo Arcano",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arcano",
+      "Ataque",
+      "Evocacion"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Arcano",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793279538632",
+    "name": "Muro de Energía",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Arcano",
+      "Evocacion"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren LOW daño Fuego, Frío, Ácido o Eléctrico."
+  },
+  {
+    "id": "ab_1793279602697",
+    "name": "Infusión Arcana",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Evocacion",
+      "Arcano"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Sus ataques Físicos provocan DD daño Fuego, Frío, Eléctrico o Ácido al impactar, y pueden herir a criaturas Incorpóreas como si fueran ataques mágicos. Puede además cambiar el tipo de daño de sus hechizos como acción bonus al que más le convenga.",
+    "effects": {
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "",
+          "on": "fisicos",
+          "choose": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793279931786",
+    "name": "Desplazamiento",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Arcano",
+      "Temporal"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Evita automáticamente un ataque de cualquier tipo. Esta habilidad puede anularse con otros Desplazamientos y solo puede usarse una vez por ronda."
+  },
+  {
+    "id": "ab_1793280024994",
+    "name": "Descarga de Energía",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arcano",
+      "Evocacion",
+      "Ataque",
+      "Area"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "Cono Pequeño",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Arcano",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793280432437",
+    "name": "Rayo Doble",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Arcano",
+      "Ataque",
+      "Evocacion"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Arcano",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793280468494",
+    "name": "Tajo Doble",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Arma",
+      "Ataque",
+      "Fisico",
+      "Marcial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793280610420",
+    "name": "Bola de Fuego",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Fuego",
+      "Ataque",
+      "Area"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Fuego",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Quema los objetos inflamables en el área afectada."
+  },
+  {
+    "id": "ab_1793280673231",
+    "name": "Infusión de Fuego",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Fuego"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Sus ataques Físicos provocan DD daño Fuego al impactar y tiene visión térmica a distancia media. Aumenta su Umbral al daño Fuego y Frío por un paso, y reduce su Umbral a efectos de Agua por un paso. ",
+    "effects": {
+      "umbrales": [
+        {
+          "categories": "Fuego, Frío",
+          "steps": 1
+        },
+        {
+          "categories": "Agua",
+          "steps": -1
+        }
+      ],
+      "senses": [
+        "Visión Térmica"
+      ],
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "Fuego",
+          "on": "fisicos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793280741893",
+    "name": "Muro de Fuego",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Fuego"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren LOW daño Fuego."
+  },
+  {
+    "id": "ab_1793281236286",
+    "name": "Tormenta de Energía Negativa",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Nigromancia",
+      "Afliccion",
+      "Area"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados tiran VOL +MOD o sufren HIGH daño Necrótico que reduce sus impactos máximos. "
+  },
+  {
+    "id": "ab_1793281289073",
+    "name": "Aura de Muerte",
+    "type": "passive",
+    "tier": "III",
+    "tags": [
+      "Nigromancia"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los hechizos de Sanación no funcionan a distancia media y toda criatura que muera en ese área revivirá como un No-Muerto menor bajo su control. Cada vez que sufra daño Necrótico que supere su Umbral General, se sanará un Impacto en su lugar. "
+  },
+  {
+    "id": "ab_1793281481718",
+    "name": "Vínculo Parasítico",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Nigromancia",
+      "Duradera"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo tira VOL +MOD o sufre un Vínculo Parasítico. Mientras permanezca activo, esta criatura puede transferirle hasta la mitad del daño que sufra. Esto hará que el daño sea Interno para ambos, ajustando así los impactos recibidos. El afectado puede repetir el tiro para intentar liberarse cada vez que sufra el daño."
+  },
+  {
+    "id": "ab_1793292525580",
+    "name": "Torrente",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Agua",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Empuja un paso al impactar. Apaga los fuegos a su paso y puede herir a Incorpóreos como si fuera un ataque Mágico."
+  },
+  {
+    "id": "ab_1793292597929",
+    "name": "Muro de Agua",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Agua"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que le hagan ataques cuerpo a cuerpo tiran FÍS +MOD o sufren LOW daño Contundente y son Enredados."
+  },
+  {
+    "id": "ab_1793292674641",
+    "name": "Ola Chocante",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Agua"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea una Ola que ataca a todos los objetivos en el área afectada, quienes además deben tener éxito en un tiro FÍS +MOD o son empujados un paso y tropezados. Si mantienes la concentración, cada ronda puedes emplear una Acción para mover la ola un paso y atacar a cada objetivo en su camino. "
+  },
+  {
+    "id": "ab_1793292744266",
+    "name": "Infusión de Agua",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Agua"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Sus ataques Físicos cuentan como Mágicos y aumentan su alcance a Cercano. Recibe también velocidad de Natación 1, es capaz de respirar bajo el agua sin dificultades y aumenta su Umbral al daño Frío y Ácido por un paso. ",
+    "effects": {
+      "umbrales": [
+        {
+          "categories": "Frío, Ácido",
+          "steps": 1
+        }
+      ],
+      "speed": [
+        "Natación 1"
+      ]
+    }
+  },
+  {
+    "id": "ab_1793292852239",
+    "name": "Relámpago",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Tormenta",
+      "Eléctrico",
+      "Área"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": true,
+    "area": "Línea Grande",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Eléctrico",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los objetivos con armadura metálica tienen Desventaja defendiéndose. Si pasa por metal u otros materiales conductores, puede saltar hacia objetivos que estén a distancia cercana de ellos y atacarlos."
+  },
+  {
+    "id": "ab_1793293009330",
+    "name": "Onda Trueno",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Tormenta",
+      "Sonico"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados deben tener éxito en un tiro de VOL +MOD o sufren MID daño Sónico y quedan Desconcertados I una ronda. Este hechizo romperá cristal y materiales frágiles. "
+  },
+  {
+    "id": "ab_1793293460928",
+    "name": "Vórtice",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Agua",
+      "Ataque",
+      "Agarre"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "Radio Medio",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados deben tener éxito en un tiro FÍS +MOD o quedan Enredados. Si ya están Enredados, pasarán a estar Agarrados."
+  },
+  {
+    "id": "ab_1793293889388",
+    "name": "Construct",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva",
+      "Innato"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Es un Constructo, recibiendo así Inmunidad a efectos Necróticos, Aflicciones, Mentales y Miedo, además que aumenta su Umbral Mágico por un paso. No obstante, no puede ser curado salvo por habilidades que lo especifiquen ni puede ser afectado por efectos de Presencia.",
+    "effects": {
+      "immune": [
+        "Necrotic",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ],
+      "umbrales": [
+        {
+          "categories": "Magia",
+          "steps": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793294428604",
+    "name": "Muro de Piedra",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Tierra"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo TIER x 6 puntos de daño. Si es impactado por un arma no-mágica, esta se romperá."
+  },
+  {
+    "id": "ab_1793316582629",
+    "name": "Gran Golpe",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Arma",
+      "Ataque",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1793317397892",
+    "name": "Campo Antimágico",
+    "type": "passive",
+    "tier": "IV",
+    "tags": [
+      "Protectora",
+      "Arcano"
+    ],
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Tiene a su alrededor un Campo Antimágico que le hace Inmune a efectos Arcanos de Rango TIER o menos y deshabilita objetos mágicos a distancia cercana. "
+  },
+  {
+    "id": "ab_1793352156752",
+    "name": "Abyssal",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasivo",
+      "Innato",
+      "Abisal"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Es de naturaleza Abisal, recibiendo Inmunidad a Aflicciones, Mentales, Miedo y Necrótico además que aumenta su Umbral Mágico por un paso. Provoca DD daño adicional con sus ataques físicos de un elemento específico.",
+    "effects": {
+      "immune": [
+        "Afflictions",
+        "Mental",
+        "Fear",
+        "Necrotic"
+      ],
+      "umbrales": [
+        {
+          "categories": "Magia",
+          "steps": 1
+        }
+      ],
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "",
+          "on": "fisicos",
+          "choose": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793352426035",
+    "name": "Pinza",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Ataque",
+      "Natural",
+      "Arma",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Cercano",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo está Enredado (+MOD FÍS para escapar). Si es de un tamaño igual o superior, esta criatura también quedará Enredada."
+  },
+  {
+    "id": "ab_1793353371466",
+    "name": "Doble Pinza",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Natural",
+      "Arma"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": "El objetivo está Enredado (FÍS +MOD para escapar). Si ya está Enredado, pasará a estar Agarrado."
+  },
+  {
+    "id": "ab_1793356722736",
+    "name": "Toque Transmutador",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Transmutacion",
+      "Arcana"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al impactar con un ataque Natural, el objetivo debe tener éxito en un tiro VOL +MOD o sufre LOW daño Fuerza, Herido I y una modificación forzosa sobre su cuerpo equivalente a Inyección Transmutadora, como puede ser ganar o perder movimientos especiales, sentidos especiales o mucho más. "
+  },
+  {
+    "id": "ab_1793359948064",
+    "name": "Geas",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Mental"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo tira MEN +MOD o debe seguir una orden sin negarse, siempre y cuando no atente contra su vida o seres queridos. Si tiene éxito en el tiro, no podrá volverle a afectar con este hechizo. Puede hacer que la orden se cumpla tan tarde como desee. Si tu objetivo tiene 0 Cordura, deberá obedecer sus órdenes durante el resto del combate."
+  },
+  {
+    "id": "ab_1793360035749",
+    "name": "Sobrecarga Mental",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Mental"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados deben tener éxito en un tiro MEN +MOD o sufren MID daño Psíquico y Confundido II hasta que se recuperen. Cada ronda pueden tirar para recuperarse del efecto."
+  },
+  {
+    "id": "ab_1793360223001",
+    "name": "Doble Ilusorio",
+    "type": "reaction",
+    "tier": "III",
+    "tags": [
+      "Ilusorio"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Un ataque impacta a un doble ilusorio suyo, fallando automáticamente. Esta habilidad no funicona con ataques de área suficientemente grandes ni con criaturas inmunes a ilusiones."
+  },
+  {
+    "id": "ab_1793364721686",
+    "name": "Golpe Disruptor",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Protectora"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al impactar con un ataque, el objetivo debe tener éxito en un tiro MEN +MOD o anula un hechizo defensivo que utilice o un efecto Duradero que tenga activo. Sus ataques pueden además herir a criaturas Incorpóreas como si fueran Mágicos."
+  },
+  {
+    "id": "ab_1793366059338",
+    "name": "Infernal",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Infernal",
+      "Innata"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Es de naturaleza Infernal, recibiendo Inmunidad a efectos Mentales, Miedo y Aflicciones además que aumenta su Umbral Mágico por una categoría. Recibe también vista a oscuras, aumenta sus Umbrales a daño Fuego y Frío por una categoría adicional, y provoca DD daño adicional de un elemento de su elección en ataques naturales.",
+    "effects": {
+      "immune": [
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ],
+      "umbrales": [
+        {
+          "categories": "Magia",
+          "steps": 1
+        },
+        {
+          "categories": "Fuego, Frío",
+          "steps": 1
+        }
+      ],
+      "senses": [
+        "Vista a Oscuras"
+      ],
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "",
+          "on": "naturales",
+          "choose": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793366127728",
+    "name": "Espiritual",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Espiritu",
+      "Innata"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Es de naturaleza Espiritual, recibiendo Inmunidad a Aflicciones, efectos Mentales y Miedo además que aumenta su Umbral Mágico por un paso. Tiene también sentido mágico, aumenta su Umbral a un elemento específico por una categoría adicional y sus ataques naturales provocan DD daño adicional de un elemento específico o aumentan su daño por un dado.",
+    "effects": {
+      "immune": [
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ],
+      "umbrales": [
+        {
+          "categories": "Magia",
+          "steps": 1
+        },
+        {
+          "categories": "",
+          "steps": 1,
+          "choose": true
+        }
+      ],
+      "senses": [
+        "Sentido Mágico"
+      ],
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "",
+          "on": "naturales",
+          "choose": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793368306469",
+    "name": "Golpes Fluidos",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Agua",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": "Empuja un paso al impactar. Apaga los fuegos a su paso y puede herir a Incorpóreos como si fuera un ataque Mágico."
+  },
+  {
+    "id": "ab_1793369528445",
+    "name": "Absorber Nutrientes",
+    "type": "passive",
+    "tier": "IV",
+    "tags": [
+      "Naturaleza"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al principio de su turno, se cura un impacto y se recupera de un efecto de estado. Solo puede emplear esta habilidad si está en contacto con el suelo."
+  },
+  {
+    "id": "ab_1793370191750",
+    "name": "Neblina Polar",
+    "type": "action",
+    "tier": "II",
+    "tags": [],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados deben tener éxito en un tiro VOL +MOD o sufren MID daño Frío y Ralentizado I. El área afectada se llena de una Neblina que otorga Ocultamiento, la cual permanecerá durante una ronda."
+  },
+  {
+    "id": "ab_1793370268521",
+    "name": "Rayo Gélido",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Hielo",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Frío",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Puede emplear una Acción para aumentar el área afectada a un Radio Corto y aumentar el daño a HIGH."
+  },
+  {
+    "id": "ab_1793370315847",
+    "name": "Infusión de Hielo",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Hielo"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Sus ataques Físicos provocan DD daño Frío al impactar y puede ver en neblinas sin dificultades. Aumenta su Umbral al daño Necrótico y Frío por un paso, y reduce su Umbral a efectos de Fuego por un paso. ",
+    "effects": {
+      "umbrales": [
+        {
+          "categories": "Necrótico, Frío",
+          "steps": 1
+        },
+        {
+          "categories": "Fuego",
+          "steps": -1
+        }
+      ],
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "Frío",
+          "on": "fisicos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793450265798",
+    "name": "Celestial",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Celestial",
+      "Pasiva"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Es de naturaleza Celestial, recibiendo Inmunidad a Aflicciones, Mentales, Miedo y Ilusiones además que aumenta su Umbral Mágico por un paso y su Umbral Radiante por dos pasos. Tiene Sentido Vital y provoca DD daño adicional con sus ataques físicos de un elemento específico.",
+    "effects": {
+      "immune": [
+        "Afflictions",
+        "Mental",
+        "Fear",
+        "Illusions"
+      ],
+      "umbrales": [
+        {
+          "categories": "Magia",
+          "steps": 1
+        },
+        {
+          "categories": "Radiante",
+          "steps": 1
+        }
+      ],
+      "senses": [
+        "Sentido Vital"
+      ],
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "",
+          "on": "fisicos",
+          "choose": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1793450336476",
+    "name": "Halo Cegador",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Vida",
+      "Radiante"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "Radio Corto",
+    "damage_tier": "MID",
+    "damage_base_type": "Radiante",
+    "save": "VOL +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados sufren Desconcertado I una ronda. Este ataque disipará toda la oscuridad que alcance."
+  },
+  {
+    "id": "ab_1793450409220",
+    "name": "Vínculo Vital",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Vida"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Absorbe la mitad de los impactos que recibiría un aliado a distancia media (redondeando hacia arriba). Solo puede establecer un vínculo así con un único aliado."
+  },
+  {
+    "id": "ab_1793450520819",
+    "name": "Barrera Luminosa",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Vida"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación de Voluntad o sufren LOW daño Radiante y quedan Desconcertados una ronda."
+  },
+  {
+    "id": "ab_1793451634418",
+    "name": "Sanación Superior",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Vida"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo se cura dos impactos y se recupera de todos los efectos de estado y maldiciones que tenga activos."
+  },
+  {
+    "id": "ab_1793455315254",
+    "name": "Alterar Emociones",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Mental"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "MEN +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Una emoción de tu elección se potenciará en el afectado, dándole el efecto Miedo I, Confusión I, Fatiga I o quitándole esos mismos efectos."
+  },
+  {
+    "id": "ab_1793455613789",
+    "name": "Cuerpo Ácido",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Acido"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Puede colarse por cualquier apertura, por pequeña que sea. Es inmune a todos los efectos Físicos, Ácido, Aflicciones, Mentales y Miedo (ya incluido en sus inmunidades) y corroe los materiales por los que pasa. Todas las criaturas que entren en un espacio que ocupa o le toquen sufrirán LOW daño Ácido de manera automática. No obstante, al estar hecho de líquido quedará congelado una ronda si sufre daño Frío y un elementalista de Ácido o Agua puede manipularlo forzosamente, lo cual le afecta de igual manera que un Exorcismo. Puede también obtener la habilidad Absorber Ácido sin importar su nivel, pero perderá todos sus Umbrales.",
+    "effects": {
+      "immune": [
+        "Physical",
+        "Acid",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ]
+    }
+  },
+  {
+    "id": "ab_1793622955763",
+    "name": "Pedrada",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Tierra",
+      "Ataque",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Puede emplear una Acción para aumentar el daño por un dado y el área a un radio corto."
+  },
+  {
+    "id": "ab_1793623009993",
+    "name": "Erupción de Tierra",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Tierra"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Contundente",
+    "save": "FÍS +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados son empujados y tropezados. Este ataque destruye las estructuras frágiles en el área afectada. Solo afecta a objetivos en contacto con la tierra."
+  },
+  {
+    "id": "ab_1793623101268",
+    "name": "Abrazo de la Tierra",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Tierra",
+      "Ataque",
+      "Agarre"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo queda Enredado hasta que escape. Si impacta a un objetivo volador, este deberá tener éxito en un tiro FÍS +MOD o caerá al suelo, y no podrá volver a volar hasta que escape."
+  },
+  {
+    "id": "ab_1793623155656",
+    "name": "Cuerpo de Roca",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Tierra"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Tiene Inmunidad a Aflicciones, Heridas, Necrótico, Mentales y Miedo, además que aumenta su Umbral Mágico por un paso. Recibe velocidad de Excavar y Escalada 1, puede pasar a través de superficies rocosas como si no estuvieran además que tiene Vista a Ciegas a distancia media con todo objetivo en contacto con la tierra. No obstante, reducirá su umbral al daño Sónico por un paso.",
+    "effects": {
+      "immune": [
+        "Heridas",
+        "Necrotic",
+        "Afflictions",
+        "Mental",
+        "Fear"
+      ],
+      "umbrales": [
+        {
+          "categories": "Magia",
+          "steps": 1
+        },
+        {
+          "categories": "Sónico",
+          "steps": -1
+        }
+      ],
+      "speed": [
+        "Excavar 1",
+        "Escalada 1"
+      ],
+      "senses": [
+        "Vista a Ciegas"
+      ]
+    }
+  },
+  {
+    "id": "ab_1793623479776",
+    "name": "Vínculo con la Tierra",
+    "type": "passive",
+    "tier": "IV",
+    "tags": [
+      "Tierra"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al principio de su turno, recupera 1 Impacto y se sana de un efecto de estado negativo si se encuentra en contacto con la tierra."
+  },
+  {
+    "id": "ab_1793623604756",
+    "name": "Absorber Fuego",
+    "type": "passive",
+    "tier": "IV",
+    "tags": [
+      "Fuego"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al principio de su turno, recupera 1 Impacto y se sana de un efecto de estado negativo si se encuentra rodeado de llamas o es impactado por un efecto de Fuego que atraviese su umbral."
+  },
+  {
+    "id": "ab_1793630308486",
+    "name": "Muro de Vientos",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Aire"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "Línea Media o Rdaio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en su área, absorbiendo RANGOx3 puntos de daño e impidiendo el paso de efectos gaseosos. Todos los enemigos que le hagan ataques cuerpo a cuerpo deben tirar FÍS +MOD o sufren LOW daño Cortante y son empujados un paso."
+  },
+  {
+    "id": "ab_1793630357969",
+    "name": "Tajo de los Vientos",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Aire",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Este ataque ignora ocultamiento."
+  },
+  {
+    "id": "ab_1793630439997",
+    "name": "Vendaval",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Aire",
+      "Area"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Contundente",
+    "save": "FÍS +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados son empujados dos pasos y quedan tropezados."
+  },
+  {
+    "id": "ab_1793631060509",
+    "name": "Agarre del Aire",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Aire"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "FÍS +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo está Enredado y es arrastrado un paso en cualquier dirección, sufriendo LOW daño Contundente si choca con una superficie sólida. Si ya está Enredado, pasará entonces a estar Agarrado."
+  },
+  {
+    "id": "ab_1793631216756",
+    "name": "Absorber Aire",
+    "type": "passive",
+    "tier": "IV",
+    "tags": [],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Al principio de su turno, recupera 1 Impacto y se sana de un efecto de estado negativo si se encuentra en un entorno de fuertes vientos o es impactado por un efecto de Aire que atraviese su umbral."
+  },
+  {
+    "id": "ab_1793631318284",
+    "name": "Heridas Infernales",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Infernal"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El daño de sus ataques no se puede curar. Además, al impactar con un ataque de arma o natural el afectado deberá tener éxito en un tiro VOL +MOD o sufre una Maldición, la cual le provoca DD daño Necrótico cada ronda y Enfermado I. Ambos efectos se pueden eliminar como si fueran un efecto de estado de categoría I. "
+  },
+  {
+    "id": "ab_1793638445258",
+    "name": "Retener Persona",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Protectora",
+      "Agarre"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo está Enredado (FÍS +MOD para escapar), o Agarrado si ya se encuentra Enredado. Mientras se encuentre Enredado o Agarrado por este efecto, no podrá lanzar hechizos. "
+  },
+  {
+    "id": "ab_1793659443891",
+    "name": "Premonición",
+    "type": "reaction",
+    "tier": "I",
+    "tags": [
+      "Temporal"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Repite un tiro de cualquier tipo y se queda con el resultado que más le convenga. Esta habilidad también puede emplearse para que se pueda defender con normalidad de un ataque sorpresa o tener éxito automático en un tiro contra una finta o engaño. "
+  },
+  {
+    "id": "ab_1793659504711",
+    "name": "Alteración Temporal",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Temporal"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Arregla un objeto roto de tamaño pequeño o un objetivo recupera un impacto o se cura de un efecto de estado. Esta habilidad no cuenta como Sanación para los propósitos de habilidades que la impidan, pero solo podrá curar a objetivos heridos la ronda pasada. "
+  },
+  {
+    "id": "ab_1793659534013",
+    "name": "Robar el Tiempo",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Temporal"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Fuerza",
+    "save": "VOL +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo sufre Fatiga I durante una ronda. Si afecta a un objeto, este quedará Roto (en el caso que sea mágico, debe superar una dificultad escogida por el DJ tirando +MOD)"
+  },
+  {
+    "id": "ab_1793660429615",
+    "name": "Ralentizar",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Temporal"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "VOL +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados sufren Ralentizado I hasta que salgan del área afectada y fallarán automáticamente el primer ataque que hagan en ella. Este hechizo permanecerá sobre el cmapo de batalla hasta que pierda la concentración, afectando de nuevo a cada criatura que entre ahí y otorgando Desventaja a ataques a distancia lanzados hacia ella.  "
+  },
+  {
+    "id": "ab_1793660792029",
+    "name": "Aliento del Dragón",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Draconico",
+      "Ataque",
+      "Area"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "Cono pequeño",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Fuego/Frío/Eléctrico/Ácido",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El daño de este ataque dependerá del tipo de dragón que sea. Además, el área afectada aumenta por un paso por cada nivel de tamaño adicional que tenga hasta llegar a un cono grande. "
+  },
+  {
+    "id": "ab_1794047522895",
+    "name": "Romper Huesos",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Agarre",
+      "Fisico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Fuerza",
+    "save": "FÍS +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Provoca Herido, Fatigado o Desconcertado al impactar. Solo puede afectar a objetivos Enredados o Agarrados por él."
+  },
+  {
+    "id": "ab_1794054071710",
+    "name": "Presionar Defensas",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Asesino",
+      "Mejora",
+      "Marcial"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Hace dos ataques con una habilidad de coste 1 Acción contra el mismo objetivo, quien solo podrá tirar una vez para defenderse y se quedará con ese resultado. El segundo ataque recibirá además un modificador +2 al tiro. "
+  },
+  {
+    "id": "ab_1794054180167",
+    "name": "Finta Engañosa",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Asesino"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "En respuesta a fallar un ataque o que dicho ataque sea detenido con una habilidad defensiva, recupera las acciones gastadas como si este nunca se hubiera hecho."
+  },
+  {
+    "id": "ab_1794054811526",
+    "name": "Bomba",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arma",
+      "Area"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Fuego",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1794054938902",
+    "name": "Porra Eléctrica",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Arma"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Provoca DD daño Eléctrico adicional al impactar."
+  },
+  {
+    "id": "ab_1794055098497",
+    "name": "Fusil",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Arma"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Lejano",
+    "area": "",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Debe emplear una Acción para recargar. "
+  },
+  {
+    "id": "ab_1794055180343",
+    "name": "Revólver",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Arma"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Lejano",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Perforante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1794058119967",
+    "name": "Aguas de la Vida",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Agua",
+      "Sanacion"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Cura un impacto o se recupera de un efecto de estado. Si afecta a un no-muerto, tira VOL +MOD o sufre MID daño Radiante."
+  },
+  {
+    "id": "ab_1794058188119",
+    "name": "Rayo Luminoso",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Vida",
+      "Radiante",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Radiante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": ""
+  },
+  {
+    "id": "ab_1794067610430",
+    "name": "Chain",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arma"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo está Enredado (FÍS +MOD para que escape). Si ya está Enredado, pasará a estar Agarrado."
+  },
+  {
+    "id": "ab_1794087367032",
+    "name": "Espada de Fuego",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Arma"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Provoca DD daño Fuego adicional al impactar."
+  },
+  {
+    "id": "ab_1794087997914",
+    "name": "Aura Protectora",
+    "type": "reaction",
+    "tier": "III",
+    "tags": [
+      "Divina"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Recibe +10 en un tiro de salvación contra un hechizo de cualquier tipo."
+  },
+  {
+    "id": "ab_1794088036458",
+    "name": "Presencia Divina",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Divina",
+      "Miedo"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Irradia una presencia sobrecogedora. Sus aliados reducen sus efectos de Miedo, Confusión o Desconcertado por un paso, y sus enemigos tiran VOL +MOD o sufren Miedo II hasta que se recuperen. Esta habilidad no afectará a enemigos de nivel mayor, y aquellos que tengan éxito no pueden volver a ser afectados por ella."
+  },
+  {
+    "id": "ab_1794088121470",
+    "name": "Azote Castigador",
+    "type": "passive",
+    "tier": "II",
+    "tags": [
+      "Divina"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Sus ataques de armas provocan DD daño adicional de un elemento de su eleccion. Además, al impactar a un enemigo este tira VOL +MOD o quedará maldito, teniendo así Desventaja en todos los tiros relacionados con una estadística de su elección hasta que se recupere (podrá repetir el tiro cada ronda). Si tiene éxito en el tiro, no podrá volver a ser maldito. Puede provocar otras maldiciones a discreción del DJ, las cuales pueden tener otras condiciones de activación y eliminación. Este daño adicional no se acumula con otras habilidades. ",
+    "effects": {
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "",
+          "on": "fisicos",
+          "choose": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1794137087889",
+    "name": "Cambiar Cara",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Transmutacion"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Cambia su aspecto para asemejarse a otra criatura de su elección. Esto no le dará ninguna ventaja en el combate ni habilidades adicionales, siendo así un cambio meramente cosmético."
+  },
+  {
+    "id": "ab_1794137310303",
+    "name": "Drenar Sangre",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Sangre",
+      "Necrotico"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Necrótico",
+    "save": "VOL +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Si este ataque provoca por lo menos un impacto, se recupera un impacto. Aquellos objetivos que hayan sufrido por lo menos un Impacto tendrán Desventaja en este tiro."
+  },
+  {
+    "id": "ab_1794162190766",
+    "name": "Robo Rápido",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Asesino",
+      "Marcial"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Obtiene +2 en su siguiente ataque. Si impacta, roba un objeto pequeño que lleve su objetivo y no se encuentre enganchado. Esta habilidad solo funciona si su objetivo está adyacente."
+  },
+  {
+    "id": "ab_1794222001221",
+    "name": "Manifestación Divina",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Divina"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Elimina un efecto de estado que tenga un objetivo, o provoca una maldición menor a un objetivo de la cual se defenderá con un tiro de VOL +MOD. Si fracasa, podrás provocarle Desventaja en todos sus tiros relacionados con una estadística durante el resto del combate o un efecto equivalente, y puede repetir el tiro cada ronda para recuperarse. Si tiene éxito en el tiro, no podrá volver a ser afectado por esta habilidad en el resto del combate. Puede provocar otras maldiciones a discreción del DJ."
+  },
+  {
+    "id": "ab_1794222410306",
+    "name": "Erupción Abrasadora",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Fuego"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Fuego",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los objetivos que estén en llamas solo podrán defenderse con un tiro de VOL +MOD, y sufrirán la mitad de daño en caso de éxito."
+  },
+  {
+    "id": "ab_1794227535238",
+    "name": "Tropa",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Pasiva",
+      "Innata"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Es una tropa de criaturas de más bajo nivel. Es Inmune a efectos de un único objetivo y los ataques individuales no podrán provocarle más de un impacto. No obstante, todo el daño de área que sufra contará como si fuera daño Fuerza. ",
+    "effects": {
+      "immune": [
+        "Efectos Individuales"
+      ]
+    }
+  },
+  {
+    "id": "ab_1794233069793",
+    "name": "Doble Barrido",
+    "type": "action",
+    "tier": "IV",
+    "tags": [
+      "Arma",
+      "Coloso"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Adyacente",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Cortante/Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": "Si mejora su primer ataque con una habilidad de cualquier tipo, esta se aplicará a ambos ataques."
+  },
+  {
+    "id": "ab_1794255423650",
+    "name": "Taladro Hidráulico",
+    "type": "action",
+    "tier": "IV",
+    "tags": [
+      "Agua",
+      "Ataque",
+      "Area"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "",
+    "area": "Línea media",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Contundente",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Provoca el efecto Roto I a todos los objetivos en el área afectada y los empuja dos pasos. Rompe además todos los muros y barreras en su camino."
+  },
+  {
+    "id": "ab_1794263445958",
+    "name": "Torbellino de Fuego",
+    "type": "action",
+    "tier": "IV",
+    "tags": [
+      "Fuego",
+      "Ataque",
+      "Area"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "Cilindro Grande",
+    "damage": "",
+    "damage_tier": "HIGH",
+    "damage_base_type": "Fuego",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Este ataque prende objetos inflamables en su área afectada. Mientras mantengas la concentración, puedes emplear una Acción para mover este efecto un paso y atacar a cada objetivo en su camino. "
+  },
+  {
+    "id": "ab_1794263600430",
+    "name": "Bolas de Fuego",
+    "type": "action",
+    "tier": "IV",
+    "tags": [
+      "Fuego",
+      "Ataque",
+      "Area"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Fuego",
+    "save": "",
+    "move": "",
+    "attacks": 2,
+    "desc": "Prende objetos inflamables en el área afectada."
+  },
+  {
+    "id": "ab_1794912414875",
+    "name": "Bomba de Humo",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Arma",
+      "Area"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea una nube de humo en el área afectada, cegando a todas las criaturas en ella y otorgando ocultamiento. El humo se disipará al final de la siguiente ronda."
+  },
+  {
+    "id": "ab_1795283577648",
+    "name": "Repulsión Magnética",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Metal"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Detiene automáticamente un ataque hecho con un objeto metálico, o redirige un ataque metálico que haya logrado detener hacia un objetivo diferente."
+  },
+  {
+    "id": "ab_1795283624702",
+    "name": "Nube de Cuchillas",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Metal"
+    ],
+    "cost": "2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Mantiene este efecto durante el resto de la ronda, pudiendo ataca de nuevo a cada objetivo que entre en su posición por primera vez.\n"
+  },
+  {
+    "id": "ab_1795283802243",
+    "name": "Ferrokinesia",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Metal",
+      "Ataque"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": true,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "LOW",
+    "damage_base_type": "Perforante/Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "De manera alternativa a un ataque, puede arrastrar un objeto metálico hasta un paso en cualquier dirección (+MOD FÍS si desarma)"
+  },
+  {
+    "id": "ab_1795450278887",
+    "name": "Asalto Quirúrgico",
+    "type": "action",
+    "tier": "IV",
+    "tags": [
+      "Asesino",
+      "Mejora"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Su siguiente ataque recibe un modificador +2 y provoca dos dados adicionales de daño. Además, si este impacta el objetivo debe tener éxito en un tiro VOL +MOD o una parte de su cuerpo queda deshabilitada como si sufriese Herido IV en ese punto."
+  },
+  {
+    "id": "ab_1795450747035",
+    "name": "Ataque Impredecible",
+    "type": "action",
+    "tier": "IV",
+    "tags": [
+      "Asesino"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "El afectado tira MEN +MOD o queda Sorprendido frente a su siguiente ataque, recibiendo así Desventaja en su tiro defensivo y siendo incapaz de emplear Reacciones. Puede además moverse hasta un paso en cualquier dirección sin provocar aperturas."
+  },
+  {
+    "id": "ab_1795450896129",
+    "name": "Multiataque",
+    "type": "action",
+    "tier": "III",
+    "tags": [
+      "Mejora",
+      "Arma"
+    ],
+    "cost": "1 o 2",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Hace dos ataques con un arma o hechizo de Rango I con coste base igual a las acciones empleadas para esta habilidad. No consume una ranura."
+  },
+  {
+    "id": "ab_1795451717292",
+    "name": "Contrataque",
+    "type": "reaction",
+    "tier": "IV",
+    "tags": [
+      "Duelo",
+      "Marcial"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "En respuesta a recibir un ataque enemigo, puede hacer un ataque inmediato que, si impacta, hará que el golpe falle de manera automática. Este ataque no puede ser mejorado y emplear Reacciones defensivas para detenerlo harán que el atacante falle automáticamente."
+  },
+  {
+    "id": "ab_1795451849586",
+    "name": "Filo Imperceptible",
+    "type": "action",
+    "tier": "IV",
+    "tags": [
+      "Duelo",
+      "Mejora",
+      "Marcial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Su siguiente ataque recibirá dos dados de daño adicional y el objetivo deberá tirar su modificador Mental para defenderse como si se tratase de un tiro de salvación. "
+  },
+  {
+    "id": "ab_1795531132403",
+    "name": "Defensa Sanguínea",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Sangre"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Un objetivo que le haya impactado deberá tener éxito en un tiro VOL +MOD o falla automáticamente su ataque. "
+  },
+  {
+    "id": "ab_1795531208824",
+    "name": "Espasmos",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Sangre"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "VOL +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "El objetivo se mueve de manera incontrolada, sufriendo Enfermado I y moviéndose un paso en una dirección aleatoria."
+  },
+  {
+    "id": "ab_1797452596157",
+    "name": "Redirigir Ataque",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Espacial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Redirige un ataque fallido hacia cualquier objetivo a distancia media. Puede emplear esta habilidad en ataques propios o ajenos, y el atacante deberá volver a tirar para atacar."
+  },
+  {
+    "id": "ab_1797452668231",
+    "name": "Puerta Dimensional",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Espacial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un portal que conecta dos puntos a distancia Lejana uno de otro. Permanecerá activo durante una ronda o hasta que pierda la concentración, y toda criatura que pase por un portal emergerá del otro."
+  },
+  {
+    "id": "ab_1797452713005",
+    "name": "Teletransporte Forzoso",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Espacial"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "En respuesta a que una criatura se mueva, esta debe tener éxito en un tiro FÍS +MOD o es teletransportada un paso en cualquier dirección. Detiene automáticametne las cargas y, según las circumstancias, puede acabar sufriendo daño de caída o quedar tropezada."
+  },
+  {
+    "id": "ab_1797452825125",
+    "name": "Truco Espacial",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Espacial"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Mete o saca un objeto de un bolsillo interdimensional, o abre un portal pequeño que le permite conectar dos puntos a distancia media o aumentar el alcance de una habilidad a Medio. "
+  },
+  {
+    "id": "ab_1797453055421",
+    "name": "Barrera Eléctrica",
+    "type": "reaction",
+    "tier": "II",
+    "tags": [
+      "Tormenta"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Línea Media o Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren LOW daño Eléctrico."
+  },
+  {
+    "id": "ab_1797453171828",
+    "name": "Infusión Eléctrica",
+    "type": "passive",
+    "tier": "I",
+    "tags": [
+      "Tormenta"
+    ],
+    "cost": "",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Sus ataques Físicos provocan DD daño Eléctrico al impactar y es capaz de sentir la posición de objetos metálicos a distancia media. Aumenta su Umbral al daño Eléctrico y Sónico por un paso.",
+    "effects": {
+      "umbrales": [
+        {
+          "steps": 1,
+          "categories": "Eléctrico, Sónico"
+        }
+      ],
+      "extra_damage": [
+        {
+          "dice": "DD",
+          "type": "Eléctrico",
+          "on": "fisicos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ab_1797809741472",
+    "name": "Contrahechizo",
+    "type": "reaction",
+    "tier": "I",
+    "tags": [
+      "Protectora"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Tira MOD+1 para contrarrestar un hechizo lanzado en una posición que pueda alcanzar."
+  },
+  {
+    "id": "ab_1797809924343",
+    "name": "Bomba PEM",
+    "type": "action",
+    "tier": "II",
+    "tags": [
+      "Bomba"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Short",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Eléctrico",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Ddeshabilita todos los objetos electrónicos durante una ronda. Los personajes con armadura metálica o que empleen Magia de Metal tienen Desventaja en el tiro."
+  },
+  {
+    "id": "ab_1797810425232",
+    "name": "Granada Destellante",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Bomba"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "",
+    "damage_base_type": "",
+    "save": "VOL +MOD",
+    "move": "",
+    "attacks": 1,
+    "desc": "Los afectados quedan Desconcertados una ronda."
+  },
+  {
+    "id": "ab_1797810457930",
+    "name": "Bomba de Metralla",
+    "type": "action",
+    "tier": "I",
+    "tags": [
+      "Bomba"
+    ],
+    "cost": "1",
+    "bonus": "",
+    "bonus_scaled": false,
+    "range": "Medium",
+    "area": "Radio Corto",
+    "damage": "",
+    "damage_tier": "MID",
+    "damage_base_type": "Cortante",
+    "save": "",
+    "move": "",
+    "attacks": 1,
+    "desc": "Crea terreno difícil en la zona afectada."
+  }
+]

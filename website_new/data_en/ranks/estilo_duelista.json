@@ -1,0 +1,213 @@
+{
+  "id": "estilo_duelista",
+  "title": "Duelist Style",
+  "category": "Marcial",
+  "draft": true,
+  "image": "estilo_duelista.jpg",
+  "stats": [
+    "Fuerza",
+    "Destreza",
+    "Chi"
+  ],
+  "description": "Maestría en el combate uno contra uno. Usas la precisión, las paradas y las maniobras para desarmar, engañar y superar a tu oponente.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Fuerza o Destreza + Rango."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Defensa Hábil",
+          "tags": [
+            "Duelo",
+            "Pasiva"
+          ],
+          "desc": "Al defenderte de un ataque, puedes emplear dos métodos diferentes y quedarte con el resultado que más te convenga. Algunos ejemplos son Parada y Esquiva o Parada de Arma y Parada Mágica."
+        },
+        {
+          "name": "Secuencia de Ataques",
+          "tags": [
+            "Duelo",
+            "Mejora"
+          ],
+          "desc": "Haz un segundo ataque contra el mismo objetivo como acción bonus. Este no conservará ninguno de los bonificadores del anterior, y no puedes aplicar esta mejora más de una vez por ataque.",
+          "cost": "1 Chi"
+        },
+        {
+          "name": "Truco de Combate",
+          "tags": [
+            "Duelo",
+            "Mejora"
+          ],
+          "desc": "Un objetivo al alcance de tu arma debe tener éxito en un tiro de salvación Físico, Voluntad o Mental, o recibe Desventaja en su siguiente tiro defensivo. ",
+          "cost": "1 Acción o 1 Chi",
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Atrapar Arma",
+          "tags": [
+            "Duelo",
+            "Reacción"
+          ],
+          "cost": "1 Chi",
+          "desc": "En respuesta a que un enemigo detenga tu ataque usando Parada o detengas el ataque de un arma enemiga, puedes forzarle tener éxito en un tiro de salvación Físico o queda Enredado y no podrá volver a atacar con su arma hasta que escape. Además, podrás emplear una Acción para intentar desarmarle, lo cual supone un tiro enfrentado contra su modificador de arma. ",
+          "show_mod": true
+        },
+        {
+          "name": "Ataque Torbellino",
+          "tags": [
+            "Duelo",
+            "Mejora"
+          ],
+          "cost": "1 Chi",
+          "desc": "Tu siguiente ataque afectará a cada objetivo en un radio corto y aumenta su daño por un dado adicional. Además, puedes moverte antes o después de atacar sin provocar aperturas.",
+          "toggle": {
+            "label": "Ataque Torbellino",
+            "damage": "+1 dado"
+          }
+        },
+        {
+          "name": "Persecución",
+          "tags": [
+            "Duelo",
+            "Reacción"
+          ],
+          "cost": "1 Chi",
+          "desc": "En respuesta a que un enemigo se mueva, puedes movefrte y hacer un ataque inmediato contra él contra el cual recibirá Desventaja."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Tajo Aéreo",
+          "tags": [
+            "Duelo",
+            "Mejora"
+          ],
+          "cost": "2 Chi",
+          "desc": "Salta dos pasos hacia el cielo y ataca a cada objetivo en una columna media, aumentando el daño base por dos dados. Si impactas a un objetivo volador, deberá tener éxito en un tiro de salvación Físico o caerá al suelo.",
+          "show_mod": true,
+          "toggle": {
+            "label": "Tajo Aéreo",
+            "damage": "+2 dado",
+            "damage_tags": [
+              "Ataque+Físico"
+            ]
+          }
+        },
+        {
+          "name": "Combo Mortal",
+          "tags": [
+            "Duelo",
+            "Mejora"
+          ],
+          "cost": "1 Chi",
+          "desc": "Tu ataque no provoca aperturas y el siguiente ataque que hagas contra el mismo objetivo recibirá +2 a su tiro e ataque y daño. Si vuelves a usar esta habilidad en un ataque ya mejorado, incrementa todos los modificadores por 2 hasta un máximo de 6. "
+        },
+        {
+          "tags": [
+            "Duelo",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "desc": "Suma +10 a un tiro de Parada contra un ataque enemigo. Si detienes un ataque de área, podrás proteger a tus aliados cercanos de él.",
+          "name": "Parada Superior"
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Maestría de Arma",
+          "tags": [
+            "Duelo",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "desc": "Mientras esta habilidad permanezca activa, recibes Ventaja en todos tus tiros relacionados con Estilo Duelista y Esquiva además que tus ataques reciben un dado de daño adicional. Podrás también moverte antes o después de atacar sin provocar aperturas.",
+          "empower": "(1 Reacción) Reduce el daño de un ataque enemigo a la mitad.",
+          "toggle": {
+            "label": "Maestría Duelista",
+            "adv": [
+              "Ataque",
+              "Defensa"
+            ],
+            "adv_tags": [
+              "Duelo"
+            ]
+          },
+          "duration": "6 Rondas"
+        },
+        {
+          "name": "Contrataque",
+          "tags": [
+            "Duelo",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 2 Chi",
+          "desc": "En respuesta a recibir un ataque enemigo, puedes hacer un ataque inmediato que, si impacta, hará que el golpe falle de manera automática. No se podrán emplear Reacciones defensivas contra este ataque ni mejorarlo con otras habilidades."
+        },
+        {
+          "name": "Filo Imperceptible",
+          "tags": [
+            "Duelo",
+            "Mejora"
+          ],
+          "cost": "2 Chi",
+          "desc": "Tu siguiente ataque recibirá dos dados de daño adicional y el objetivo deberá tirar para defenderse su modificador Mental como si se tratase de un tiro de salvación. Aún así, es posible emplear Reacciones defensivas. "
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Muerte por Mil Cortes",
+          "tags": [
+            "Duelo",
+            "Mejora"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "desc": "Realiza cuatro ataques contra un mismo objetivo, quien solo puede tirar defensa una vez. Cada ataque consecutivo tira con +1 al tiro de ataque y al daño, y todos provocan Herido-1."
+        },
+        {
+          "name": "Partir Montañas",
+          "tags": [
+            "Duelo",
+            "Mejora"
+          ],
+          "cost": "3 chi",
+          "desc": "Su siguiente ataque añade 2 dados de daño y afecta a cada objetivo en un radio medio o una línea grande. Destruye barreras y estructuras en su camino, y lanza por los aires y tropieza a todo objetivo que impacte."
+        },
+        {
+          "name": "Proyección de Chi",
+          "tags": [
+            "Duelo",
+            "Pasiva"
+          ],
+          "desc": "Puede detener ataques mágicos y de área con su arma. Duplica el alcance de su arma y su daño cuenta como mágico a efectos de resistencias e inmunidades."
+        }
+      ]
+    }
+  ]
+}

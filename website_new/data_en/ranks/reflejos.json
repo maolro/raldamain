@@ -1,0 +1,153 @@
+{
+  "id": "reflejos",
+  "title": "Reflexes",
+  "category": "Combate",
+  "draft": true,
+  "image": "reflejos.jpg",
+  "stats": [
+    "Destreza",
+    "Chi"
+  ],
+  "description": "Posees una velocidad de reacción sobrenatural. Esquivas ataques invisibles, reaccionas antes que nadie y te mueves con una agilidad imposible de rastrear.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Gran Agilidad:</strong> Sumas tu Rango a todos los tiros de Esquiva.",
+    "<strong>Absolutamente innato:</strong> Habilidades físicas naturales que no pueden ser suprimidas ni contrarrestadas."
+  ],
+  "rules_refs": [
+    "Aperturas (ver manual_core.md § El Combate)",
+    "Reacciones (ver manual_core.md § El Combate)"
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Velocidad Superior",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Suma tu Rango a tu tiro de Iniciativa y recibes Ventaja en tus tiros de salvación Físicos.",
+          "saves": [
+            "Físico"
+          ]
+        },
+        {
+          "name": "Instinto de Supervivencia",
+          "tags": [
+            "Innata",
+            "Reacción"
+          ],
+          "desc": "Repites un tiro de Destreza y te quedas con el resultado que más te convenga. Puedes usar esta habilidad RANGO + 2 veces por combate.",
+          "empower": "Recuperas un uso de esta habilidad."
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Giro Defensivo",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aumentas todos tus umbrales por un valor igual a tu Rango + 1 (ya incluido).",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "General"
+            }
+          ]
+        },
+        {
+          "name": "Evasión",
+          "tags": [
+            "Innata",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "desc": "Suma +10 a un tiro de Esquiva y te mueves un paso sin provocar aperturas."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Sexto Sentido",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Tienes Vista a Ciegas a una distancia media, permitiéndote sentir objetivos ocultos e ignorar Ocultamiento. "
+        },
+        {
+          "name": "Reflejos Asombrosos",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes una Acción adicional y aumentas todas tus velocidades por un paso. ",
+          "empower": "Te levantas inmediatamente del estado Tropezado."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Sexto Sentido",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "range": "Medium",
+          "desc": "Obtienes vista ciega a alcance medio. Puedes esquivar ataques rápidos y balas sin penalizador. Obtienes Resistencia a Ilusiones y efectos Visuales."
+        },
+        {
+          "name": "Punto Ciego",
+          "tags": [
+            "Innata",
+            "Reacción"
+          ],
+          "cost": "2 chi",
+          "desc": "Puedes usar Esquiva para defenderte de tiros de salvación que te apunten directamente (por ejemplo, hechizos mentales dirigidos). [AVISO AUTOR: No queda claro si reemplaza el tiro de salvación o si es un tiro adicional.]"
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Libertad de Movimiento",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Resistencia a Agarres y Ventaja en tiros para escapar de ellos. Puedes desenganchar como acción bonus.",
+          "empower": "Te liberas inmediatamente de un Agarre."
+        },
+        {
+          "name": "Reflejos Supremos",
+          "tags": [
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes un turno adicional completo con 3 acciones, a -10 de Iniciativa."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "espada_llamas",
+  "name": "Espada de Llamas",
+  "type": "Arma Mágica",
+  "subtype": "Martial Melee Weapon",
+  "rarity": "Rara",
+  "image": "espada_llamas.jpg",
+  "description": "Una espada legendaria forjada en las profundidades de un volcán activo. Su hoja está permanentemente envuelta en llamas eternas que nunca se apagan y no consumen la hoja.",
+  "damage": "1d8 cortante + 1d6 fuego (una mano) / 1d10 cortante + 1d6 fuego (dos manos)",
+  "damageType": "Cortante y Fuego",
+  "attackBonus": "+1",
+  "properties": [
+    "Versátil: Puede usarse con una o dos manos",
+    "Llama Eterna: La hoja siempre está envuelta en llamas",
+    "Iluminación: Emite luz brillante en 6 metros y luz tenue otros 6 metros",
+    "Resistencia al Fuego: El portador obtiene resistencia al daño por fuego",
+    "Ignición: Puede prender objetos inflamables al contacto"
+  ],
+  "abilities": [
+    {
+      "name": "Llamarada",
+      "cost": "1 Chi",
+      "uses": "3/día",
+      "description": "Como acción, puedes hacer que la espada lance una llamarada en un cono de 4.5 metros. Todas las criaturas en el área deben realizar una tirada de salvación de Destreza CD 15 o sufrir 3d6 de daño por fuego (la mitad si tienen éxito)."
+    },
+    {
+      "name": "Filo Ardiente",
+      "cost": "Passive",
+      "uses": "Permanente",
+      "description": "Los ataques críticos con esta arma causan quemaduras graves adicionales. La criatura afectada sufre 1d6 de daño por fuego al inicio de cada uno de sus turnos hasta que use una acción para apagar las llamas."
+    }
+  ],
+  "requirements": "Sintonización. Competencia con armas marciales. Mínimo 13 de Carisma."
+}

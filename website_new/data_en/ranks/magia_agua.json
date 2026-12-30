@@ -1,0 +1,302 @@
+{
+  "id": "magia_agua",
+  "title": "Water Magic",
+  "category": "Elementalismo",
+  "draft": true,
+  "image": "magia_agua.jpg",
+  "stats": [
+    "Sabiduría",
+    "Chi"
+  ],
+  "description": "Tienes un control absoluto sobre el agua en estado fluido. Puedes usarla para sanar, protegerte con muros y tentáculos, o desatar su furia en forma de torrentes, olas colosales y tsunamis capaces de devastar el campo de batalla.",
+  "parry": {
+    "name": "Magic Parry",
+    "tag": "Agua",
+    "against": "Agua, Fuego, Tierra, Aire o Ácido"
+  },
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Sabiduría + Rango.",
+    "<strong>Parada mágica:</strong> Usas Magia de Agua para tiros de parada y salvaciones contra Agua, Fuego, Tierra, Aire o Ácido.",
+    "<strong>Componentes Materialesi:</strong> Para lanzar cualquier hechizo necesitas una cantidad adecuada de agua para manipular."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Torrente",
+          "tags": [
+            "Agua",
+            "Ataque",
+            "A distancia",
+            "Físico"
+          ],
+          "cost": "1 Acción",
+          "range": "Medium",
+          "desc": "Empuja un paso al objetivo. Este ataque puede herir a seres incorpóreos y apagará todos los fuegos a su paso.",
+          "empower": "Haz un ataque contra un objetivo adicional o aumenta el daño base por un dado. Si empoderas dos veces, ataca a cada objetivo en un radio corto.",
+          "damage": "1d6 + SAB",
+          "damage_type": "Contundente"
+        },
+        {
+          "name": "Aguas de la Vida",
+          "tags": [
+            "Agua",
+            "Toque",
+            "Sanación"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Cercano",
+          "desc": "El objetivo recupera un impacto o se cura de un efecto de estado. Si empleas esta habilidad en un No-Muerto, haz un ataque contra él que provocará 1d6 + SAB daño Radiante al impactar.",
+          "empower": "Afecta a un objetivo adicional que puedas alcanzar. Si empoderas dos veces, afecta a cada objetivo en un radio corto."
+        },
+        {
+          "name": "Adaptación Acuática",
+          "tags": [
+            "Agua",
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Aumenta tu Umbral Defensivo al daño Frío por Rango + 1. Obtienes también velocidad de natación igual a tu velocidad base y puedes respirar bajo el agua hasta un máximo de diez minutos. Además, si te encuentras en el agua recibes vista a ciegas a distancia media.",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Frío"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Muro de Agua",
+          "tags": [
+            "Agua",
+            "Defensivo",
+            "Duradero"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "range": "Medium",
+          "area": "Esfera pequeña o línea mediana",
+          "duration": "Focus",
+          "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo RANGOx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren 1d6 + CAR daño Contundente y quedan Enredados. ",
+          "show_mod": false
+        },
+        {
+          "name": "Ola Chocante",
+          "tags": [
+            "Agua",
+            "Ataque",
+            "Área",
+            "Físico",
+            "Duradero"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "range": "Short",
+          "duration": "Focus",
+          "empower": "Creas una segunda ola en dirección diferente. Cuando gastes una acción para controlar una ola, puedes mover a ambas y atacar a cada objetivo a su paso.",
+          "area": "Radio Pequeño",
+          "damage": "3d6 + SAB",
+          "damage_type": "Contundente",
+          "desc": "Crea una Ola que ataca a todos los objetivos en el área afectada, quienes además deben tener éxito en un tiro de salvación Físico o son empujados un paso y tropezados. Si mantienes la concentración, cada ronda puedes emplear una Acción para mover la ola un paso y atacar a cada objetivo en su camino. "
+        },
+        {
+          "name": "Infusión de Agua",
+          "tags": [
+            "Agua",
+            "Pasiva"
+          ],
+          "desc": "Tus ataques físicos cuentan como mágicos y aumentan su alance por un paso además de contar como Agua para los propósitos de Vulnerabilidades y habilidades mágicas. Además, puedes emplear tu modificador de Magia de Agua para todos tus tiros de ataque, defensa y técnicas de combate relacionados con ellos. No se aplica a Armas de Fuego.",
+          "empower": "Aumenta el daño de un ataque Físico por un dado y aumenta su alcance a cercano."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": false,
+      "passive": "Todos tus hechizos de Agua sustituyen sus dados de daño por d8.",
+      "abilities": [
+        {
+          "name": "Vórtice",
+          "tags": [
+            "Agua",
+            "Mejora",
+            "Agarre",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 chi",
+          "range": "Medium",
+          "duration": "Focus",
+          "area": "Radio Medio",
+          "damage": "2d8 + SAB",
+          "damage_type": "Contundente",
+          "desc": "Los afectados deben tener éxito en un tiro de salvación Físico o quedan Enredados hasta que escapen y se empiezan a Ahogar (si ya están Enredados, estarán Agarrados). Este hechizo permanecerá activo hasta que pierdas la concentración y puedes emplear una Acción para lanzarlo de nuevo sobre el área afectada. "
+        },
+        {
+          "name": "Maestro del Agua",
+          "tags": [
+            "Agua",
+            "Ambiental",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "area": "Radio grande",
+          "duration": "Focus",
+          "desc": "Amplificas tu control elemental sobre el agua en el área afectada, pudiendo subir o bajar su nivel como desees y moverte por ella sin dificultades. Recibes Ventaja en todos tus tiros relacionados con Magia de Agua y tus hechizos de Agua reciben un dado de daño adicional. Además, el alcance de todos tus efectos aumenta al área afectada y el agua es terreno difícil para criaturas que puedan nadar salvo que tú lo decidas.",
+          "toggle": {
+            "label": "Maestro del Agua",
+            "damage": "+1 dado",
+            "damage_tags": [
+              "Agua"
+            ],
+            "adv": [
+              "Agua"
+            ]
+          }
+        },
+        {
+          "name": "Columna de Agua",
+          "tags": [
+            "Agua",
+            "Duradera",
+            "Mejora"
+          ],
+          "cost": "1 Acción, 2 chi",
+          "duration": "Focus",
+          "desc": "Creas una columna de agua a tus pies que te otorga velocidad de vuelo igual a tu movimiento base. Puedes también tirar Parada y Esquiva y quedarte con el resultado que más te convenga (esto no se acumula con otras habilidades similares).",
+          "empower": "Suma +10 a un tiro de Esquiva o salvación Físico, y vuela un paso en cualquier dirección."
+        },
+        {
+          "name": "",
+          "tags": [],
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Aguas Protectoras",
+          "tags": [
+            "Agua",
+            "Duradera",
+            "Mejora"
+          ],
+          "cost": "2 Acciones, 2 chi",
+          "desc": "Te rodeas de aguas protectoras que te otorgan RANGO contadores de escudo. Mientras este efecto permanezca activo, todo el espacio a distancia cercana cuenta como si estuviera rodeado por agua y puedes emplear tus contadores para proteger a otros aliados en esa zona. ",
+          "empower": "Recupera la mitad de tus contadores de escudo.",
+          "duration": "Focus",
+          "toggle": {
+            "label": "Aguas Protectoras",
+            "ce": "rango"
+          }
+        },
+        {
+          "name": "Taladro Hidráulico",
+          "tags": [
+            "Agua",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "1 Acción, 2 chi",
+          "area": "Línea media",
+          "desc": "Provoca el efecto Roto I a todos los objetivos en el área afectada y los empuja dos pasos. Rompe además todos los muros y barreras en su camino.",
+          "damage": "4d8 + SAB",
+          "damage_type": "Contundente",
+          "empower": "Lanza este hechizo de nuevo, pudiendo atacar a objetivos diferentes o a los mismos. "
+        },
+        {
+          "name": "Sanación Elemental",
+          "tags": [
+            "Agua",
+            "Sanación",
+            "Pasiva"
+          ],
+          "desc": "Recuperas un Impacto o te curas un efecto de estado. Esta habilidad solo puede usarse si te encuentras en contacto con el agua. ",
+          "cost": "1 Chi"
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Todos tus hechizos de Agua sustituyen sus dados de daño por d10.",
+      "abilities": [
+        {
+          "name": "Tsunami",
+          "tags": [
+            "Agua",
+            "Ataque",
+            "Área",
+            "Agarre",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "range": "Medium",
+          "area": "Línea grande",
+          "crit": "Fallo automático para evitar el agarre.",
+          "duration": "Focus",
+          "desc": "Invocas una Ola colosal que inflige 4d10 + SAB daño Contundente al impactar y enreda. Además, los objetivos impactados deben tener éxito en un tiro de salvación Físico o quedan agarrados y se empiezan a ahogar. \n\nPuedes mover el Tsunami un paso cada ronda como acción, atacando de nuevo a cada criatura a su paso. Si esto le haría chocar contra un obstáculo, el tsunami provocará 6d10 daño Contundente de manera automática a todos los objetivos agarrados y termina de inmediato.",
+          "empower": "Crea una ola adicional con este hechizo, la cual puede atacar a los mismos objetivos o a otros diferentes."
+        },
+        {
+          "name": "Vapor Hirviente",
+          "tags": [
+            "Agua",
+            "Gaseosa",
+            "Área",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "range": "Medium",
+          "area": "Esfera mediana",
+          "crit": "Quemadura media.",
+          "duration": "Focus",
+          "desc": "Crea una nube de vapor hirviente que otorga ocultamiento y ciega a todos en ella. Cada objetivo que se encuentre ahí debe tener éxito en un tiro de Voluntad o sufre 3d10 + SAB daño Fuego y una quemadura (este daño ignora Resistencias). Este efecto permanecerá hasta que pierdas la concentración y puedes reactivarlo gastando una acción.",
+          "empower": "Aumenta el tamaño un paso y el daño por un dado."
+        },
+        {
+          "name": "Forma Fluida",
+          "tags": [
+            "Agua",
+            "Reacción"
+          ],
+          "desc": "Te transformas en líquido, recibiendo Inmunidad al daño Físico no-mágico además de Aflicciones, Efectos Mentales, Ácido y Miedo, pero recibes Vulnerabilidad al daño Frío y a efectos de Agua (quienes podrán herirte con normalidad).\n\nEste efecto permanecerá activo hasta que pierdas la concentración o pase una ronda. Hasta que eso ocurra, contarás como incorpóreo y podrás pasar a través de ranuras pequeñas además de ser Invisible si estás en el agua, pero solo podrás emplear hechizos de Magia de Agua.",
+          "cost": "1 Acción/Reacción, 2 chi",
+          "duration": "Concentración/Una ronda",
+          "empower": "Extiende este efecto durante una ronda adicional."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Forma Elemental",
+          "tags": [
+            "Agua",
+            "Ambiental"
+          ],
+          "cost": "1 Acción, 5 chi",
+          "duration": "Seis rondas",
+          "desc": "Obtienes +20 Vitalidad temporal. Tus estadísticas físicas y tu SAB pasan a 12, tu Defensa base pasa a ser 20 y añades +1 dado de daño a tus hechizos. Obtienes Inmunidad a Aflicciones y efectos de Toque además que estás bajo los efectos de Aguas Protectoras y Columna de Agua, recibiendo así vuelo si estás sobre el agua y contadores de escudo iguales a tu Rango. Tus hechizos de Magia de Agua de Rango III o menos no te costarán chi para ser lanzados."
+        }
+      ],
+      "passive": "Aumenta tu estadística de Destreza por 1."
+    }
+  ]
+}

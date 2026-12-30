@@ -1,0 +1,203 @@
+{
+  "name": "Tanque (niv 2)",
+  "level": 2,
+  "race": {},
+  "stats": {
+    "str": {
+      "name": "STR",
+      "value": 4
+    },
+    "dex": {
+      "name": "DEX",
+      "value": 1
+    },
+    "con": {
+      "name": "CON",
+      "value": 3
+    },
+    "itl": {
+      "name": "INT",
+      "value": 1
+    },
+    "wis": {
+      "name": "WIS",
+      "value": 2
+    },
+    "cha": {
+      "name": "CHA",
+      "value": 1
+    }
+  },
+  "talents": {
+    "acrobatics": {
+      "name": "Acrobatics",
+      "stat": "dex",
+      "level": 0
+    },
+    "performance": {
+      "name": "Performance",
+      "stat": "cha",
+      "level": 0
+    },
+    "arcana": {
+      "name": "Arcana",
+      "stat": "itl",
+      "level": 0
+    },
+    "athletics": {
+      "name": "Athletics",
+      "stat": "str",
+      "level": 0
+    },
+    "insight": {
+      "name": "Insight",
+      "stat": "wis",
+      "level": 0
+    },
+    "focus": {
+      "name": "Focus",
+      "stat": "itl",
+      "level": 0
+    },
+    "wreck": {
+      "name": "Wreck",
+      "stat": "str",
+      "level": 0
+    },
+    "deception": {
+      "name": "Deception",
+      "stat": "cha",
+      "level": 0
+    },
+    "heroics": {
+      "name": "Heroics",
+      "stat": "str",
+      "level": 0
+    },
+    "intimidate": {
+      "name": "Intimidation",
+      "stat": "str/cha",
+      "level": 0
+    },
+    "sleight-of-hand": {
+      "name": "Sleight of Hand",
+      "stat": "dex",
+      "level": 0
+    },
+    "perception": {
+      "name": "Perception",
+      "stat": "wis",
+      "level": 0
+    },
+    "persuasion": {
+      "name": "Persuasion",
+      "stat": "cha",
+      "level": 0
+    },
+    "first-aid": {
+      "name": "First Aid",
+      "stat": "wis",
+      "level": 0
+    },
+    "health": {
+      "name": "Health",
+      "stat": "con",
+      "level": 0
+    },
+    "stealth": {
+      "name": "Stealth",
+      "stat": "dex",
+      "level": 0
+    },
+    "survival": {
+      "name": "Survival",
+      "stat": "wis",
+      "level": 0
+    },
+    "tinker": {
+      "name": "Tinker",
+      "stat": "itl",
+      "level": 0
+    },
+    "willpower": {
+      "name": "Willpower",
+      "stat": "cha",
+      "level": 0
+    }
+  },
+  "ranks": [
+    {
+      "id": "estilo_coloso",
+      "name": "Colossus Style",
+      "category": "Marcial",
+      "stat": "str",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 5,
+      "attributes": "estilo_coloso--1--ataque-poderoso,estilo_coloso--1--golpe-desestabilizador,estilo_coloso--1--proteger-aliado,estilo_coloso--2--gran-barrido,estilo_coloso--2--reposicion-forzosa,estilo_coloso--2--lanzamiento,estilo_coloso--3--golpe-demoledor,estilo_coloso--3--carga-salvaje,estilo_coloso--3--golpe-aturdidor,estilo_coloso--4--golpe-ascendente,estilo_coloso--4--golpe-por-golpe,estilo_coloso--4--maestria-de-estilo,estilo_coloso--4--secuencia-de-golpes,estilo_coloso--5--impacto-meteoro,estilo_coloso--5--impacto-mortal,estilo_coloso--5--proyeccion-de-chi"
+    },
+    {
+      "id": "ira",
+      "name": "Rage",
+      "category": "Combate",
+      "stat": "str",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 5,
+      "attributes": "ira--1--ira-de-combate,ira--1--demostracion-terrorifica,ira--2--frenesi-de-batalla,ira--2--resistencia-salvaje,ira--3--ira-temeraria,ira--3--hasta-el-limite,ira--4--golpe-de-adrenalina,ira--4--furia-imparable,ira--5--superar-los-limites,ira--5--furia-invulnerable"
+    },
+    {
+      "id": "fortitud",
+      "name": "Fortitude",
+      "category": "Combate",
+      "stat": "con",
+      "reserve": "chi",
+      "rank": 1,
+      "freeranks": 0,
+      "max": 5,
+      "attributes": "fortitud--1--armadura-natural,fortitud--1--segundo-aliento,fortitud--2--duro-de-pelar,fortitud--2--resiliencia,fortitud--3--hasta-la-muerte,fortitud--3--constitucion-ferrea,fortitud--4--muro-viviente,fortitud--4--aguantar-los-elementos,fortitud--5--sanacion-rapida,fortitud--5--una-ultima-resistencia"
+    }
+  ],
+  "spells": {
+    "patron": {
+      "name": "",
+      "domains": [],
+      "damage_type": ""
+    },
+    "picks": {}
+  },
+  "equipment": {
+    "armor": {
+      "eqab": "",
+      "name": "Heavy",
+      "penalty": -4,
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 6
+        }
+      ]
+    },
+    "mainHand": {
+      "eqab": "hacha-de-batalla",
+      "name": "Hacha de Batalla",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "secondHand": {
+      "eqab": "escudo,parada-con-escudo",
+      "name": "Shield",
+      "styles": [
+        "coloso",
+        "duelo"
+      ]
+    },
+    "head": {},
+    "bag": []
+  },
+  "archetypes": []
+}

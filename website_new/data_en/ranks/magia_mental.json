@@ -1,0 +1,251 @@
+{
+  "id": "magia_mental",
+  "title": "Mind Magic",
+  "category": "Ocultismo",
+  "draft": true,
+  "image": "magia_mental.jpg",
+  "stats": [
+    "Inteligencia",
+    "Chi"
+  ],
+  "description": "Manipulas la psique de tus enemigos para leer pensamientos, alterar emociones y controlar voluntades. Puedes sanar la cordura de aliados o destrozar la de tus rivales.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Inteligencia/Carisma + Rango."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Asalto Mental",
+          "tags": [
+            "Mental",
+            "Cordura"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medium",
+          "empower": "Afecta a un objetivo adicional.",
+          "desc": "El objetivo debe tener éxito en un tiro de salvación Mental o sufre 1d6 + INT/CAR daño Psíquico y queda Desconcertado una ronda.",
+          "show_mod": true
+        },
+        {
+          "name": "Leer Pensamientos",
+          "tags": [
+            "Mental",
+            "Duradera"
+          ],
+          "cost": "1 Acción",
+          "desc": "Tu objetivo debe tener éxito en un tiro de salvación Mental o lees sus pensamientos superficiales. ",
+          "range": "Medium",
+          "show_mod": true,
+          "empower": "Aumenta el área afectada a un radio corto (medio si gastas 2 chi)"
+        },
+        {
+          "name": "Escudo Mental",
+          "tags": [
+            "Mental",
+            "Pasiva"
+          ],
+          "duration": "Focus",
+          "desc": "Tienes Ventaja en tus tiros de salvación Mentales y tus pensamientos superficiales no pueden ser leídos.",
+          "empower": "Le otorgas esta habilidad a un objetivo que puedas tocar durante una hora.",
+          "saves": [
+            "Mental"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Sugestión",
+          "tags": [
+            "Mental"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medium",
+          "desc": "El afectado debe tener éxito en un tiro de salvación Mental o tomará un acción específica que le ordenes siempre y cuando esta resulte lógica para él. ",
+          "empower": "Aumenta el radio de este efecto a corto (medio si gastas 2 chi).",
+          "show_mod": true
+        },
+        {
+          "name": "Infusión Psíquica",
+          "tags": [
+            "Mental",
+            "Mejora"
+          ],
+          "cost": "1 Chi",
+          "desc": "Tu siguiente ataque provocará 1d6 daño Psíquico adicional al impactar. Este daño mejorará por un dado por cada Rango adicional que recibas. "
+        },
+        {
+          "name": "Alterar Emociones",
+          "tags": [
+            "Mental",
+            "Duradero"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medium",
+          "desc": "El afectado debe tener éxito en un tiro de salvación Mental o una emoción de tu elección se potenciará en él, dándole el efecto Miedo I, Confusión I, Fatiga I o quitándole esos mismos efectos.",
+          "empower": "Aumenta el radio de este efecto a corto (medio si gastas 2 chi).",
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Sobrecarga Mental",
+          "tags": [
+            "Mental",
+            "Cordura"
+          ],
+          "cost": "1 Acción, 2 Chi",
+          "range": "Medium",
+          "area": "Esfera pequeña",
+          "empower": "Lanzas el hechizo como acción bonus en otra área.",
+          "desc": "Los afectados deben tener éxito en un tiro de salvación Mental o sufren 2d8 + INT/CAR daño Psíquico y Confundido II hasta que se recuperen (pueden tirar cada ronda para liberarse).",
+          "duration": "6 rondas"
+        },
+        {
+          "name": "Geas",
+          "tags": [
+            "Mental"
+          ],
+          "cost": "1 Acción, 2 chi",
+          "range": "Medium",
+          "duration": "1 día",
+          "empower": "Afecta a un objetivo adicional.",
+          "desc": "El objetivo debe seguir una orden tuya sin negarse siempre y cuando no atente contra su vida o seres queridos. Puedes hacer que la orden se cumpla tan tarde como desees. Si tu objetivo tiene 0 Cordura, deberá obedecer tus órdenes durante el resto del combate."
+        },
+        {
+          "name": "Telepatía",
+          "tags": [
+            "Mental",
+            "Pasiva"
+          ],
+          "desc": "Eres capaz de hablar telepáticamente con todas las criaturas pensantes a distancia media. Esto también te permite lanzar tus hechizos mentales contra cualquiera de ellas sin necesitar línea de visión ni ser detectado.",
+          "empower": "Un objetivo que puedas detectar debe tener éxito en un tiro de salvación Mental o lees su siguiente movimiento, recibiendo Ventaja en tu siguiente tiro de ataque, defensa o habilidad contra él."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "passive": "Hechizos Mentales de Rango II cuestan -1 acción.",
+      "abilities": [
+        {
+          "name": "Sugestión en Masa",
+          "tags": [
+            "Mental",
+            "Área",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "area": "Esfera media",
+          "duration": "Focus",
+          "desc": "Controlas el comportamiento de un grupo de criaturas en el área. Los afectados pueden repetir el tiro de salvación al inicio de cada turno.",
+          "empower": "Fuerzas a un afectado a obedecer una orden inmediata (como el efecto de Geas)."
+        },
+        {
+          "name": "Modificar Recuerdos",
+          "tags": [
+            "Mental",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "range": "Medium",
+          "duration": "Permanente",
+          "desc": "Reescribes hasta 10 minutos de los recuerdos del objetivo. Si el objetivo tiene 0 de Cordura, puedes borrar habilidades o rangos de su memoria.",
+          "empower": "Afecta a un objetivo adicional."
+        },
+        {
+          "name": "Aura Emocional",
+          "tags": [
+            "Mental",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "area": "Esfera media",
+          "duration": "Focus",
+          "desc": "Creas un aura que aplica el efecto de Alterar Emociones a toda criatura que entre en el área.",
+          "empower": "Cancelas todos los efectos Mentales y de Moral en el área."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "passive": "Hechizos Mentales de Rango III cuestan -1 acción.",
+      "abilities": [
+        {
+          "name": "Esclavizar",
+          "tags": [
+            "Mental",
+            "Duradera"
+          ],
+          "cost": "1 acción, 3 chi",
+          "range": "Medium",
+          "duration": "Focus",
+          "desc": "Tomas control total del objetivo. Obedece todas tus órdenes, salvo las suicidas (a menos que tenga 0 de Cordura).",
+          "empower": "Afecta a un objetivo adicional."
+        },
+        {
+          "name": "Mente en Blanco",
+          "tags": [
+            "Mental",
+            "Mejora",
+            "Toque"
+          ],
+          "cost": "1 acción, 3 chi",
+          "range": "Touch",
+          "desc": "El objetivo se vuelve inmune a efectos Mentales y a detección. El efecto termina si la Cordura del objetivo cae demasiado.",
+          "empower": "Como reacción, reflejas un hechizo mental recibido hacia el atacante."
+        },
+        {
+          "name": "Destrozar Mente",
+          "tags": [
+            "Mental",
+            "Cordura"
+          ],
+          "cost": "1 acción, 3 chi",
+          "range": "Medium",
+          "crit": "Objetivo cae Inconsciente.",
+          "desc": "Infliges 1d10 + INT de daño a la Cordura del objetivo y lo dejas con Aturdido-2. Si su Cordura llega a 0, sufre daño permanente.",
+          "empower": "Afecta a un objetivo adicional."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Ascended",
+      "draft": true,
+      "passive": "Hechizos Mentales de Rango IV cuestan -1 acción.",
+      "abilities": [
+        {
+          "name": "Ráfaga Mental",
+          "tags": [
+            "Mental",
+            "Área",
+            "Cordura"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "area": "Esfera media",
+          "duration": "Focus",
+          "crit": "Los afectados fallan automáticamente su siguiente tiro de salvación contra el hechizo.",
+          "desc": "Infliges 1d10 + INT de daño a la Cordura de todas las criaturas en el área y aplicas un hechizo Mental de Rango III o inferior gratis. El efecto se repite cada turno. Las criaturas dentro del área no pueden mantener la concentración."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "pocion_curacion",
+  "name": "Poción de Curación",
+  "type": "Objeto Mágico",
+  "subtype": "Potion",
+  "rarity": "Común",
+  "image": "pocion_curacion.jpg",
+  "description": "Un líquido carmesí brillante contenido en un pequeño frasco de cristal. Emite un suave resplandor cálido y huele a hierbas curativas frescas.",
+  "price": "1/3 CR",
+  "properties": [
+    "<strong>Consumible:</strong> Se destruye al usarse",
+    "<strong>Estable:</strong> No se deteriora con el tiempo"
+  ],
+  "abilities": [
+    {
+      "name": "Healing",
+      "cost": "1 acción",
+      "uses": "Una vez",
+      "description": "Al beber esta poción, recuperas 5 puntos de Vitalidad inmediatamente y reduces una herida permanente por un paso. Los efectos son instantáneos y la poción se consume completamente."
+    }
+  ]
+}

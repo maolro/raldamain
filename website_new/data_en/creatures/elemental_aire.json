@@ -1,0 +1,141 @@
+{
+  "id": "elemental_aire",
+  "name": "Elemental de Aire",
+  "type": "Espíritu",
+  "size": "Large",
+  "image": "creatures/elemental_aire.jpg",
+  "hits": 2,
+  "saves": {
+    "FÍS": "+7+2d6",
+    "VOL": "+7+2d6",
+    "MEN": "+7"
+  },
+  "damageThreshold": {
+    "magic": 8,
+    "other": 4
+  },
+  "immune": [
+    "Physical",
+    "Necrotic",
+    "Thunder",
+    "Mental",
+    "Fear",
+    "Difficult terrain"
+  ],
+  "senses": "Vista a ciegas",
+  "speed": "Vuelo 2",
+  "combat": {
+    "acciones": 1,
+    "reacciones": 1
+  },
+  "traits": [
+    {
+      "desc": "Puede colarse por cualquier abertura. Es inmune a todos los efectos Físicos, Aflicciones, Sónicos, Necróticos, Miedo y Mentales y cuenta siempre como si fuera invisible. No obstante, un elementalista de Aire puede manipularlo forzosamente, lo cual le afecta de igual manera que un Exorcismo. Esta habilidad le quitará además todos los Umbrales.",
+      "name": "Cuerpo de Aire",
+      "tags": [
+        "Aire"
+      ],
+      "ability_id": "cuerpo-de-aire_1778694356948"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "desc": "Al principio de su turno, recupera 1 Impacto y se sana de un efecto de estado negativo si se encuentra en un entorno de fuertes vientos o es impactado por un efecto de Aire que atraviese su umbral.",
+      "name": "Absorber Aire",
+      "tags": [],
+      "ability_id": "ab_1793631216756"
+    }
+  ],
+  "actions": [
+    {
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Cortante",
+      "damage_tier": "LOW",
+      "desc": "Este ataque ignora ocultamiento.",
+      "name": "Tajo de los Vientos",
+      "range": "Medium",
+      "tags": [
+        "Aire",
+        "Ataque"
+      ],
+      "ability_id": "ab_1793630357969",
+      "damage": "2d6 + 5 Cortante",
+      "bonus": "+7 + 2d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 2,
+      "damage_base_type": "Contundente",
+      "damage_tier": "HIGH",
+      "desc": "Los afectados son empujados dos pasos y quedan tropezados.",
+      "name": "Vendaval",
+      "save": "FÍS +7 + 2d6",
+      "tags": [
+        "Aire",
+        "Area"
+      ],
+      "ability_id": "ab_1793630439997",
+      "mod_tpl": {
+        "save": "FÍS +MOD"
+      },
+      "damage": "4d6 + 5 Contundente"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "El objetivo está Enredado y es arrastrado un paso en cualquier dirección, sufriendo 2d6 + 5 daño Contundente si choca con una superficie sólida. Si ya está Enredado, pasará entonces a estar Agarrado.",
+      "name": "Agarre del Aire",
+      "save": "FÍS +7 + 2d6",
+      "tags": [
+        "Aire"
+      ],
+      "ability_id": "ab_1793631060509",
+      "mod_tpl": {
+        "desc": "El objetivo está Enredado y es arrastrado un paso en cualquier dirección, sufriendo LOW daño Contundente si choca con una superficie sólida. Si ya está Enredado, pasará entonces a estar Agarrado.",
+        "save": "FÍS +MOD"
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry / Dodge",
+      "bonus": "+7+2d6",
+      "move": 5
+    },
+    {
+      "area": "Línea Media o Rdaio Corto",
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Crea un muro que protege a todos en su área, absorbiendo RANGOx3 puntos de daño e impidiendo el paso de efectos gaseosos. Todos los enemigos que le hagan ataques cuerpo a cuerpo deben tirar FÍS +7 + 2d6 o sufren 2d6 + 5 daño Cortante y son empujados un paso.",
+      "name": "Muro de Vientos",
+      "tags": [
+        "Aire"
+      ],
+      "ability_id": "ab_1793630308486",
+      "mod_tpl": {
+        "desc": "Crea un muro que protege a todos en su área, absorbiendo RANGOx3 puntos de daño e impidiendo el paso de efectos gaseosos. Todos los enemigos que le hagan ataques cuerpo a cuerpo deben tirar FÍS +MOD o sufren LOW daño Cortante y son empujados un paso."
+      }
+    }
+  ],
+  "lore": "Los elementales de aire son remolinos conscientes de viento y tormenta. Se mueven a velocidades difíciles de seguir y atacan donde menos se espera. Su cuerpo es prácticamente invisible, delatado tan solo por una tenue distorsión del ambiente y el rugido del viento que los rodea.",
+  "tags": [],
+  "level": 5,
+  "umbrales": [
+    {
+      "value": 8,
+      "categories": "General"
+    }
+  ],
+  "published": true,
+  "save_scale": {
+    "FÍS": "bonus",
+    "VOL": "bonus",
+    "MEN": "low"
+  },
+  "image_v": "3611c762c1"
+}

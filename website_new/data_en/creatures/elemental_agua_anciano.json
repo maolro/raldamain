@@ -1,0 +1,160 @@
+{
+  "id": "elemental_agua_anciano",
+  "name": "Elemental de Agua Primigenio",
+  "tier": "Esbirro Élite",
+  "type": "Espíritu",
+  "size": "Gigantic",
+  "image": "creatures/elemental_agua.jpg",
+  "hits": 2,
+  "saves": {
+    "FÍS": "+11+2d6",
+    "VOL": "+11+1d6",
+    "MEN": "+11+1d6"
+  },
+  "damageThreshold": {
+    "magic": 28,
+    "other": 24
+  },
+  "immune": [],
+  "senses": "Ecolocación",
+  "speed": "Paso 1, Natación 2",
+  "combat": {
+    "acciones": 2,
+    "reacciones": 1
+  },
+  "traits": [
+    {
+      "desc": "Puede colarse por cualquier apertura, por pequeña que sea. Es inmune a todos los efectos Físicos, Aflicciones, Mentales y Miedo, y moja todos los espacios por los que pasa. No obstante, al estar hecho de Agua quedará congelado una ronda si sufre daño Frío y un elementalista puede manipularlo forzosamente, lo cual le afecta de igual manera que un Exorcismo. Puede también obtener la habilidad Absorber Agua sin importar su nivel, pero perderá todos sus Umbrales.",
+      "effects": {
+        "immune": [
+          "Physical",
+          "Afflictions",
+          "Mental",
+          "Fear"
+        ]
+      },
+      "name": "Cuerpo Líquido",
+      "tags": [
+        "Agua"
+      ],
+      "ability_id": "cuerpo-liquido_1778692889955"
+    },
+    {
+      "desc": "Al principio de su turno, recupera 1 Impacto y se sana de un efecto de estado negativo si se encuentra sumergido en el agua o es impactado por un efecto de Agua que atraviese su umbral.",
+      "name": "Absorber Agua",
+      "tags": [
+        "Agua",
+        "Sanacion"
+      ],
+      "ability_id": "absorber-agua_1778693562144"
+    }
+  ],
+  "actions": [
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "desc": "Hace dos ataques de arma o con hechizos de Rango I que cuesten una Acción. Esta habilidad no consume una ranura.",
+      "name": "Multiataque",
+      "tags": [],
+      "ability_id": "ab_1794234218339",
+      "cost": "1",
+      "type": "action",
+      "bonus": "",
+      "range": "",
+      "area": "",
+      "damage": "",
+      "damage_tier": "",
+      "damage_base_type": "",
+      "save": "",
+      "move": ""
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Contundente",
+      "damage_tier": "LOW",
+      "desc": "Empuja un paso al impactar. Apaga los fuegos a su paso y puede herir a Incorpóreos como si fuera un ataque Mágico.",
+      "name": "Torrente",
+      "range": "Medium",
+      "tags": [
+        "Agua",
+        "Ataque"
+      ],
+      "ability_id": "ab_1793292525580",
+      "damage": "3d8 + 7 Contundente",
+      "bonus": "+11 + 3d6"
+    },
+    {
+      "area": "Radio Medio",
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 2,
+      "damage_base_type": "Contundente",
+      "damage_tier": "MID",
+      "desc": "Los afectados deben tener éxito en un tiro FÍS +11 + 3d6 o quedan Enredados. Si ya están Enredados, pasarán a estar Agarrados.",
+      "name": "Vórtice",
+      "tags": [
+        "Agua",
+        "Ataque",
+        "Agarre"
+      ],
+      "ability_id": "ab_1793293460928",
+      "mod_tpl": {
+        "desc": "Los afectados deben tener éxito en un tiro FÍS +MOD o quedan Enredados. Si ya están Enredados, pasarán a estar Agarrados."
+      },
+      "damage": "4d8 + 7 Contundente",
+      "bonus": "+11 + 3d6"
+    },
+    {
+      "area": "Línea media",
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Contundente",
+      "damage_tier": "HIGH",
+      "desc": "Provoca el efecto Roto I a todos los objetivos en el área afectada y los empuja dos pasos. Rompe además todos los muros y barreras en su camino.",
+      "name": "Taladro Hidráulico",
+      "tags": [
+        "Agua",
+        "Ataque",
+        "Area"
+      ],
+      "ability_id": "ab_1794255423650",
+      "damage": "5d8 + 7 Contundente",
+      "bonus": "+11 + 3d6"
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry / Dodge",
+      "bonus": "+11+3d6",
+      "move": 5
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Crea un muro que protege a todos en su área, absorbiendo 12 puntos de daño. Todos los enemigos que le hagan ataques cuerpo a cuerpo tiran FÍS +11 + 3d6 o sufren 3d8 + 7 daño Contundente y son Enredados.",
+      "name": "Muro de Agua",
+      "tags": [
+        "Agua"
+      ],
+      "ability_id": "ab_1793292597929",
+      "mod_tpl": {
+        "desc": "Crea un muro que protege a todos en su área, absorbiendo TIERx3 puntos de daño. Todos los enemigos que le hagan ataques cuerpo a cuerpo tiran FÍS +MOD o sufren LOW daño Contundente y son Enredados."
+      }
+    }
+  ],
+  "lore": "Los elementales de agua son masas vivas de líquido en perpetuo movimiento, convocadas desde el Plano Elemental del Agua. En su forma más antigua, estos seres son mareas conscientes capaces de doblegar el paisaje a su voluntad. Su simple presencia inunda el terreno y sus ataques arrastran a los enemigos hacia profundidades de las que no regresan.",
+  "tags": [],
+  "level": 11,
+  "umbrales": [
+    {
+      "value": 20,
+      "categories": "General"
+    }
+  ],
+  "published": true,
+  "image_v": "4a0b8229b0"
+}

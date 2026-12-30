@@ -1,0 +1,279 @@
+{
+  "id": "nigromancia",
+  "title": "Necromancy",
+  "category": "Ocultismo",
+  "draft": true,
+  "image": "nigromancia.jpg",
+  "stats": [
+    "Carisma",
+    "Chi"
+  ],
+  "description": "Tienes una fuerte conexión con el plano de los muertos, esclavizando cuerpos y corrompiendo almas. Drenas la vida, levantas ejércitos de no-muertos y manipulas energía negativa para aniquilar a tus enemigos.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Inteligencia/Carisma + Rango "
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Drenar Vida",
+          "tags": [
+            "Nigromancia",
+            "Toque",
+            "Aflicción",
+            "Necrótico"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Adyacente",
+          "desc": "El objetivo debe tener éxito en un tiro de salvación Voluntad o sufre 1d6 + INT/CAR daño Necrótico que reduce los impactos máximos del objetivo. Si logras provocar por lo menos un impacto, puedes recuperar un impacto o curarte de un efecto de estado. Al emplear este efecto en un No-Muerto, puedes curarle un impacto o un efecto de estado.",
+          "empower": "Aumenta el daño por un dado adicional."
+        },
+        {
+          "name": "Descarga de Energía Negativa",
+          "tags": [
+            "Nigromancia",
+            "Ataque",
+            "A Distancia",
+            "Necrótico"
+          ],
+          "cost": "1 Acción",
+          "range": "Medium",
+          "desc": "El daño de este ataque reduce los impactos máximos del objetivo.",
+          "empower": "Afecta a un objetivo adicional que alcance.",
+          "damage": "1d6 + INT/CAR",
+          "damage_type": "Necrótico"
+        },
+        {
+          "name": "Bendición de la Muerte",
+          "tags": [
+            "Nigromancia",
+            "Pasiva"
+          ],
+          "desc": "Recibes Resistencia RANGO+1 a daño Necrótico y Frío. Los No-Muertos no serán naturalmente hostiles hacia ti. Si ya eres un No-Muerto, perderás la Vulnerabilidad a Radiante.",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Frío, Necrótico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Vínculo Parasítico",
+          "tags": [
+            "Nigromancia",
+            "Toque",
+            "Maldición",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 1 chi",
+          "range": "Adyacente",
+          "duration": "Focus",
+          "desc": "El afectado debe tener éxito en un tiro de Voluntad o formas un Vínculo Parasítico con él (si es hostil, antes debes ser capaz de tocarlo). Mientras permanezca activo, cada vez que sufras daño y te encuentras a distancia media de alguien con este vínculo, puedes transferirle hasta un impacto recibido. No obstante, si ha recibido el vínculo en contra de su voluntad cada vez que lo actives podrá reptir el tiro para intentar liberarse. ",
+          "empower": "Afecta a un objetivo adicional."
+        },
+        {
+          "name": "Animar No-muerto",
+          "tags": [
+            "Nigromancia",
+            "Invocación"
+          ],
+          "cost": "3 Acciones, 1 Chi",
+          "range": "Medium",
+          "duration": "Permanente",
+          "desc": "Levanta un cadáver como un Zombi o Esqueleto de nivel 2. Los no-muertos creados permanecerán activos hasta que sean destruidos y no puedes controlar a más no-muertos a la vez que tu Carisma x 5. Si tienes muchos, puedes agruparlos como ejércitos para simplificar su gestión, y a Rangos superiores aumenta la cantidad de No-Muertos por cada uso de este hechizo en  2.",
+          "empower": "Lanza este hechizo de nuevo sobre otro cadáver o cadáveres."
+        },
+        {
+          "name": "Infusión Necrótica",
+          "tags": [
+            "NIgromancia",
+            "Pasiva"
+          ],
+          "desc": "Puedes emplear tu modificador de Nigromancia para tus tiros de ataque con armas y esquiva, o aplicar técnicas de armas a ataques de Nigromancia. No puede aplicarse a Armas de Fuego.",
+          "empower": "Un ataque físico provoca 2d6 daño Necrótico adicional. Este daño aumenta por un dado por cada Rango adicional que recibas.",
+          "replace_mod": [
+            "Arma",
+            "Parada",
+            "Esquiva"
+          ],
+          "toggle": {
+            "label": "Infusión Necrótica",
+            "damage": "+(RANGO)d6",
+            "damage_type": "Necrótico",
+            "damage_tags": [
+              "Ataque+Físico"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": true,
+      "passive": "Todos tus hechizos de Nigromancia sustituyen sus dados de daño por d8.",
+      "abilities": [
+        {
+          "name": "Alma Corrompida",
+          "tags": [
+            "Nigromancia",
+            "Pasiva"
+          ],
+          "desc": "Al sufrir daño Necrótico, puede en su lugar curarse un impacto o recuperarse de un efecto de estado. Para ello, el daño Necrótico debe por lo menos superar su umbral general.",
+          "cost": "1 Chi"
+        },
+        {
+          "name": "Tormenta de Energía Negativa",
+          "tags": [
+            "Nigromancia",
+            "Ataque",
+            "Área",
+            "Necrótico"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "area": "Radio corto",
+          "empower": "Aumenta el daño por un dado. Si empoderas dos veces, aumenta el radio a Medio",
+          "range": "Medium",
+          "desc": "Los afectados deben tener éxito en un tiro de salvación de Voluntad o sufren 2d8 + INT/CAR daño Necrótico que reducirá sus impactos máximos. "
+        },
+        {
+          "name": "Aura de Muerte",
+          "tags": [
+            "Nigromancia",
+            "Ambiental",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "area": "Radio medio",
+          "duration": "Focus",
+          "desc": "Generas un aura de energía negativa que te otorga Ventaja en todos tus tiros relacionados con Nigromancia y aumenta el daño de todos tus hechizos Necróticos por un dado. Las criaturas enemigas no pueden sanarse a distancia media y aquellas que mueran en el área afectada revivirán como No-Muertos menores bajo tu control."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Crear no-muerto Superior",
+          "tags": [
+            "Nigromancia",
+            "Invocación"
+          ],
+          "cost": "3 acciones, 2 chi",
+          "range": "Medium",
+          "duration": "Permanente",
+          "desc": "Creas un no-muerto inteligente y poderoso con un Nivel máximo igual a Rango x 2. Puedes controlar un máximo de 1 no-muerto superior por Rango.",
+          "empower": "Animas un cadáver adicional como no-muerto superior."
+        },
+        {
+          "name": "Cadenas de la Muerte",
+          "tags": [
+            "Nigromancia",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "range": "Medium",
+          "duration": "Focus",
+          "desc": "Estableces un vínculo con hasta 4 no-muertos bajo tu control. Puedes distribuir el daño que recibas entre los no-muertos vinculados.",
+          "empower": "Vinculas un no-muerto adicional."
+        },
+        {
+          "name": "Enervación",
+          "tags": [
+            "Nigromancia",
+            "Maldición",
+            "Mejora"
+          ],
+          "cost": "2 chi",
+          "crit": "Aumenta el nivel del efecto un paso.",
+          "duration": "Hasta que sea eliminada",
+          "desc": "Al impactar con daño Necrótico, puedes maldecir al objetivo con Enervación. La maldición impide toda sanación y convierte los intentos de curación en daño. El efecto empeora con el paso de los días o al recibir daño adicional: Fatigado-1, Fatigado-3, Fatigado-4 y finalmente Muerte (el cadáver se levanta como Zombi).",
+          "empower": "N/A"
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Todos tus hechizos de Nigromancia sustituyen sus dados de daño por d10.",
+      "abilities": [
+        {
+          "name": "Toque de la Muerte",
+          "tags": [
+            "Nigromancia",
+            "Necrótico",
+            "Toque"
+          ],
+          "cost": "1 acción, 3 chi",
+          "range": "Touch",
+          "duration": "Instantáneo",
+          "desc": "Corrompes el alma del objetivo (tiro de salvación de CON contra tu Nigromancia). Inflige 3d10 + CAR daño Necrótico y aplica Enervación. Si reduces al objetivo a 0 PV, se transforma instantáneamente en un no-muerto bajo tu control.",
+          "empower": "Afectas a una criatura adicional."
+        },
+        {
+          "name": "Alma Corrompida",
+          "tags": [
+            "Nigromancia",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Inmunidad a daño Necrótico. El daño Necrótico que recibirías te cura en su lugar. Cuando caes a 0 PV o menos, sigues luchando hasta que tus PV negativos superen tu CAR.",
+          "empower": "N/A"
+        },
+        {
+          "name": "Nube de Aniquilación",
+          "tags": [
+            "Nigromancia",
+            "Necrótico",
+            "Gaseosa",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "range": "Medium",
+          "area": "Esfera mediana",
+          "crit": "Los afectados aumentan el nivel de Enervación un paso.",
+          "duration": "Focus",
+          "desc": "Creas una nube de energía negativa que otorga ocultamiento. Cada criatura que entre o empiece su turno dentro sufre 1d10 + CAR daño Necrótico y Enervación. Las criaturas que mueran dentro de la nube se levantan como no-muertos bajo tu control.",
+          "empower": "Aumenta el tamaño de la nube un paso o el daño a 2d10 + CAR."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Apocalipsis de la No-muerte",
+          "tags": [
+            "Nigromancia",
+            "Ambiental",
+            "Ataque",
+            "Área",
+            "Duradera",
+            "Necrótico"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "area": "Radio grande",
+          "crit": "Los afectados sufren maldición de Enervación.",
+          "duration": "Siete rondas",
+          "desc": "Desatas un apocalipsis necrótico. El ataque inicial inflige 3d10 + CAR daño Necrótico (las criaturas reducidas a 0 PV se levantan como Zombis). Durante la sobrecarga: obtienes Ventaja en tiros de Nigromancia, los no-muertos aliados regeneran y obtienen mejoras, las criaturas que mueran reviven como Zombis al instante y los vivos sufren 1d10 + CAR daño Necrótico al inicio de cada turno.",
+          "empower": "N/A"
+        }
+      ]
+    }
+  ]
+}

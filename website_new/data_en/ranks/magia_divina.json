@@ -1,0 +1,230 @@
+{
+  "id": "magia_divina",
+  "title": "Divine Magic",
+  "category": "Religión",
+  "draft": true,
+  "image": "magia_divina.jpg",
+  "stats": [
+    "Sabiduría",
+    "Chi"
+  ],
+  "description": "Canalizas el poder de tu dios a través de oraciones y devoción. Bendices aliados, consagras la tierra, castigas a infieles y realizas milagros. A medida que avanzas, tu dios te otorga acceso a magias específicas relacionadas con su dominio.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Inteligencia/Sabiduría + Rango.",
+    "<strong>Conocimiento de los dioses:</strong> Acceso a 3-5 magias relacionadas con tu dios a rangos superiores.",
+    "<strong>Protección divina:</strong> Usas Magia Divina para defenderte de efectos Divinos o relacionados con tu dios."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Milagro menor",
+          "tags": [
+            "Divina",
+            "Reacción"
+          ],
+          "desc": "Un aliado o enemigo repite un tiro y se queda con el resultado que más te convenga. Solo puede usarse Rango + 2 veces por combate, y esta habilidad se puede anular con otras habilidades de repetición. ",
+          "empower": "Recuperas un uso de esta habilidad."
+        },
+        {
+          "name": "Enviado de los dioses",
+          "tags": [
+            "Divina",
+            "Pasiva"
+          ],
+          "desc": "Conoces el idioma de tu dios y las criaturas relacionadas con tu divinidad son amistosas hacia ti. Detectas criaturas extraplanarias e influencias mágicas a distancia media.",
+          "empower": "Tu dios te otorga una pequeña ayuda no relacionada con el combate."
+        },
+        {
+          "name": "Oración",
+          "tags": [
+            "Divina",
+            "Ritual",
+            "Pasiva"
+          ],
+          "desc": "Tras 10 minutos de rezo, puedes hacer hasta 4 preguntas a tu dios. Las respuestas son sinceras pero pueden ser crípticas. Los usos sucesivos en el mismo día reducen el número de preguntas disponibles o las hacen menos fiables."
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "passive": "Aprendes dos hechizos de Rango I de una magia relacionada con tu dios (ganan categoría Divina).",
+      "abilities": [
+        {
+          "name": "Manifestación Divina",
+          "tags": [
+            "Divina",
+            "Maldición"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medium",
+          "duration": "Instantáneo o hasta eliminado",
+          "desc": "Elimina un efecto de estado que tenga un objetivo, o provoca una maldición menor a un objetivo de la cual se defenderá con un tiro de salvación de Voluntad. Si fracasa, podrás provocarle Desventaja en todos sus tiros relacionados con una estadística durante el resto del combate o un efecto equivalente, y puede repetir el tiro cada ronda para recuperarse.",
+          "empower": "Afectas a un objetivo adicional.",
+          "show_mod": true
+        },
+        {
+          "name": "Consagrar la Tierra",
+          "tags": [
+            "Divina",
+            "Ambiental"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "area": "Radio grande",
+          "desc": "El campo de batalla queda consagrado a tu divinidad, otorgando a todos sus adoradores Ventaja en sus tiros de ataque, defensa y magias relacionadas con tu dios. La consagración permanece activa hasta que acabe el combate o sea eliminada, y puede hacerse permanente mediante un ritual.",
+          "duration": "6 Rondas",
+          "toggle": {
+            "label": "Tierra Consagrada",
+            "adv": [
+              "Ataque",
+              "Defensa"
+            ],
+            "saves": [
+              "Físico",
+              "Voluntad",
+              "Mental"
+            ]
+          }
+        },
+        {
+          "name": "Canalizar Divinidad",
+          "tags": [
+            "Divina",
+            "Pasiva"
+          ],
+          "desc": "Aprendes dos hechizos de Rango I relacionados con tu dios, los cuales puedes lanzar empleando tu bonificador de Magia Divina. Estos ganan el atributo Divino",
+          "spell_grants": [
+            {
+              "count": 2,
+              "spell_rank": 1,
+              "sources": [
+                "patron"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": false,
+      "passive": "Aprendes dos hechizos de Rango II de una magia relacionada con tu dios.",
+      "abilities": [
+        {
+          "name": "Adivinación",
+          "tags": [
+            "Divina",
+            "Ritual"
+          ],
+          "desc": "Una vez al día recibes visiones del pasado, presente o futuro. Las visiones serán más claras si posees un objeto o te encuentras en un lugar relacionado con lo que buscas consultar."
+        },
+        {
+          "name": "Guardián de la Fe",
+          "tags": [
+            "Divina",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 chi",
+          "duration": "6 rondas",
+          "desc": "Manifiestas la presencia de tu dios en la forma de un guardián incorpóreo, el cual permanecerá en tu posición y te otorga *contadores de escudo* iguales a tu Rango. Además, tendrá 2 Acciones al turno y podrá hacer ataques con ellas o apoyar. Cada Ataque le costará una acción, tendrá alcance medio, tirará tu modificador de Magia Divina y provocará 3d8 + INT/SAB daño de un tipo relacionado con tu dios. Este guardián se desvanecerá si pierdes todos los contadores y puede ser Exiliado (usará entonces tus tiros de salvación)",
+          "empower": "Recuperas la mitad de los contadores de escudo (redondeando hacia abajo).",
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "passive": "Aprendes dos hechizos de Rango III de tu dios. Daño Divino pasa a d8. Hechizos Rango I cuestan -1 acción.",
+      "abilities": [
+        {
+          "name": "Castigo Divino",
+          "tags": [
+            "Divina",
+            "Maldición"
+          ],
+          "cost": "1 acción, 2 chi",
+          "range": "Medium",
+          "duration": "Hasta que sea eliminada",
+          "desc": "Maldices al objetivo con un castigo específico de tu dios (ejemplos: Marca de Ley, Bestia Interior, Llamas Eternas o Dolor). La maldición es difícil de eliminar: si el objetivo falla 3 intentos de liberarse, se vuelve permanente.",
+          "empower": "Afectas a un objetivo adicional."
+        },
+        {
+          "name": "Llamar a los Dioses",
+          "tags": [
+            "Divina",
+            "Ambiental"
+          ],
+          "cost": "3 acciones, 2 chi",
+          "duration": "Seis rondas",
+          "desc": "Funciona como Tierra Consagrada. Tras la ronda 2, activa un efecto ambiental propio de tu dios (Rango III o inferior). No requiere concentración.",
+          "empower": "Cambias el efecto ambiental activo sin coste adicional."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Aprendes dos hechizos de Rango IV de tu dios.",
+      "abilities": [
+        {
+          "name": "Palabra Divina",
+          "tags": [
+            "Divina",
+            "Área",
+            "Auditiva",
+            "Sónica"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "area": "Esfera mediana",
+          "crit": "Los afectados quedan con Aturdido-2 durante 1 ronda.",
+          "desc": "Pronuncias una palabra de poder divino. Los enemigos de fe opuesta deben superar un tiro de salvación de CON o sufren 2d10 + SAB daño Sónico y quedan sordos. Mata invocaciones enemigas instantáneamente.",
+          "empower": "Aumenta el área a esfera grande."
+        },
+        {
+          "name": "Exaltado",
+          "tags": [
+            "Divina",
+            "Mejora",
+            "Duradero"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "duration": "Seis rondas",
+          "desc": "Te inviste con poder divino. Obtienes +30 Vitalidad temporal, Resistencia a efectos Arcanos y Divinos y 3 estadísticas a tu elección suben a 12. Además, recibes los beneficios de Protección Divina sin requerir concentración.",
+          "empower": "Una vez por ronda: éxito automático en un tiro o resucitas a 1 PV al caer."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "passive": "Aprendes dos hechizos de Rango V de tu dios. Daño Divino pasa a d10. Hechizos Rango III cuestan -1 acción.",
+      "abilities": [
+        {
+          "name": "Ira de Dios",
+          "tags": [
+            "Divina",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "area": "Esfera grande",
+          "crit": "Los afectados fallan automáticamente su defensa contra Manifestación Divina.",
+          "duration": "Instantáneo",
+          "desc": "Desatas la furia de tu dios. Inflige 4d10 + SAB daño Divino y aplica la maldición de Manifestación Divina a todos los afectados. Destruye estructuras, barreras mágicas y tierra consagrada enemiga. Mata invocaciones menores instantáneamente.",
+          "empower": "N/A"
+        }
+      ]
+    }
+  ]
+}

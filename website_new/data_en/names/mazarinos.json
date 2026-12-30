@@ -1,0 +1,2035 @@
+{
+  "id": "mazarinos",
+  "name": "Mazarinos",
+  "description": "",
+  "format": "{name} {surname}",
+  "names": [
+    {
+      "name": "Afanasi",
+      "gender": "m",
+      "meaning": "«el que no muere» · nataneo"
+    },
+    {
+      "name": "Agafon",
+      "gender": "m",
+      "meaning": "«bueno» · nataneo"
+    },
+    {
+      "name": "Aleksandr",
+      "gender": "m",
+      "meaning": "«defensor de los hombres» · nataneo"
+    },
+    {
+      "name": "Anton",
+      "gender": "m",
+      "meaning": "«inestimable» · nataneo"
+    },
+    {
+      "name": "Arkadi",
+      "gender": "m",
+      "meaning": "«pastor de las tierras altas» · nataneo"
+    },
+    {
+      "name": "Askold",
+      "gender": "m",
+      "meaning": "«la lanza de los dioses» · ayutano"
+    },
+    {
+      "name": "Avdei",
+      "gender": "m",
+      "meaning": "«siervo de Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Bertold",
+      "gender": "m",
+      "meaning": "«el que gobierna con esplendor» · geismariano"
+    },
+    {
+      "name": "Bogdan",
+      "gender": "m",
+      "meaning": "«dado por lo divino» · mazarino"
+    },
+    {
+      "name": "Bogomil",
+      "gender": "m",
+      "meaning": "«querido de lo divino» · mazarino"
+    },
+    {
+      "name": "Boleslav",
+      "gender": "m",
+      "meaning": "«el más glorioso» · mazarino"
+    },
+    {
+      "name": "Borislav",
+      "gender": "m",
+      "meaning": "«gloria en la lucha» · mazarino"
+    },
+    {
+      "name": "Branimir",
+      "gender": "m",
+      "meaning": "«el que defiende la paz» · mazarino"
+    },
+    {
+      "name": "Bratislav",
+      "gender": "m",
+      "meaning": "«gloria del hermano» · mazarino"
+    },
+    {
+      "name": "Danil",
+      "gender": "m",
+      "meaning": "«Elyārān es mi juez» · nataneo litúrgico"
+    },
+    {
+      "name": "Dmitri",
+      "gender": "m",
+      "meaning": "«consagrado a la madre tierra» · nataneo"
+    },
+    {
+      "name": "Dobromir",
+      "gender": "m",
+      "meaning": "«paz buena» · mazarino"
+    },
+    {
+      "name": "Dragan",
+      "gender": "m",
+      "meaning": "«querido» · mazarino"
+    },
+    {
+      "name": "Dragomir",
+      "gender": "m",
+      "meaning": "«paz querida» · mazarino"
+    },
+    {
+      "name": "Erast",
+      "gender": "m",
+      "meaning": "«amado» · nataneo"
+    },
+    {
+      "name": "Feliks",
+      "gender": "m",
+      "meaning": "«afortunado» · nataneo"
+    },
+    {
+      "name": "Filip",
+      "gender": "m",
+      "meaning": "«amigo de los caballos» · nataneo"
+    },
+    {
+      "name": "Fridrik",
+      "gender": "m",
+      "meaning": "«el que gobierna en paz» · geismariano"
+    },
+    {
+      "name": "Gennady",
+      "gender": "m",
+      "meaning": "«noble, de buena cuna» · nataneo"
+    },
+    {
+      "name": "Gerashim",
+      "gender": "m",
+      "meaning": "«el venerable» · nataneo"
+    },
+    {
+      "name": "Gleb",
+      "gender": "m",
+      "meaning": "«heredero, el favorito» · ayutano"
+    },
+    {
+      "name": "Gotfrid",
+      "gender": "m",
+      "meaning": "«la paz de lo divino» · geismariano"
+    },
+    {
+      "name": "Grigor",
+      "gender": "m",
+      "meaning": "«el que vela» · nataneo"
+    },
+    {
+      "name": "Idin",
+      "gender": "m",
+      "meaning": "«él ha dado» · nataneo litúrgico"
+    },
+    {
+      "name": "Ignat",
+      "gender": "m",
+      "meaning": "«ardiente» · nataneo"
+    },
+    {
+      "name": "Igor",
+      "gender": "m",
+      "meaning": "«guerrero del dios del norte» · ayutano"
+    },
+    {
+      "name": "Ilya",
+      "gender": "m",
+      "meaning": "«mi señor es Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Kaleyan",
+      "gender": "m",
+      "meaning": "«bello y agraciado» · nataneo"
+    },
+    {
+      "name": "Kalinik",
+      "gender": "m",
+      "meaning": "«el de la bella victoria» · nataneo"
+    },
+    {
+      "name": "Karl",
+      "gender": "m",
+      "meaning": "«hombre libre» · geismariano"
+    },
+    {
+      "name": "Kasimir",
+      "gender": "m",
+      "meaning": "«el que impone la paz» · mazarino"
+    },
+    {
+      "name": "Konrad",
+      "gender": "m",
+      "meaning": "«consejo audaz» · geismariano"
+    },
+    {
+      "name": "Konstantin",
+      "gender": "m",
+      "meaning": "«constante» · nataneo"
+    },
+    {
+      "name": "Krasimir",
+      "gender": "m",
+      "meaning": "«paz hermosa» · mazarino"
+    },
+    {
+      "name": "Kuril",
+      "gender": "m",
+      "meaning": "«señorial» · nataneo"
+    },
+    {
+      "name": "Latshezar",
+      "gender": "m",
+      "meaning": "«Elyārān ha ayudado» · nataneo litúrgico"
+    },
+    {
+      "name": "Lavrenti",
+      "gender": "m",
+      "meaning": "«coronado de laurel» · nataneo"
+    },
+    {
+      "name": "Leonid",
+      "gender": "m",
+      "meaning": "«hijo del león» · nataneo"
+    },
+    {
+      "name": "Ludomir",
+      "gender": "m",
+      "meaning": "«paz del pueblo» · mazarino"
+    },
+    {
+      "name": "Ludvik",
+      "gender": "m",
+      "meaning": "«guerrero famoso» · geismariano"
+    },
+    {
+      "name": "Lyuben",
+      "gender": "m",
+      "meaning": "«amado» · mazarino"
+    },
+    {
+      "name": "Lyubomir",
+      "gender": "m",
+      "meaning": "«el que ama la paz» · mazarino"
+    },
+    {
+      "name": "Maksim",
+      "gender": "m",
+      "meaning": "«el más grande» · nataneo"
+    },
+    {
+      "name": "Matvei",
+      "gender": "m",
+      "meaning": "«don de Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Mikhail",
+      "gender": "m",
+      "meaning": "«¿quién como Elyārān?» · nataneo litúrgico"
+    },
+    {
+      "name": "Miroslav",
+      "gender": "m",
+      "meaning": "«gloria de la paz» · mazarino"
+    },
+    {
+      "name": "Momchil",
+      "gender": "m",
+      "meaning": "«muchacho» · mazarino"
+    },
+    {
+      "name": "Mstislav",
+      "gender": "m",
+      "meaning": "«gloria de la venganza» · mazarino"
+    },
+    {
+      "name": "Netyalko",
+      "gender": "m",
+      "meaning": "«nacido en el día de descanso» · mazarino"
+    },
+    {
+      "name": "Nikolai",
+      "gender": "m",
+      "meaning": "«victoria del pueblo» · nataneo"
+    },
+    {
+      "name": "Ognyan",
+      "gender": "m",
+      "meaning": "«el del fuego» · mazarino"
+    },
+    {
+      "name": "Oleg",
+      "gender": "m",
+      "meaning": "«sagrado, bendito» · ayutano"
+    },
+    {
+      "name": "Panteley",
+      "gender": "m",
+      "meaning": "«todo misericordia» · nataneo"
+    },
+    {
+      "name": "Pavel",
+      "gender": "m",
+      "meaning": "«pequeño, humilde» · nataneo"
+    },
+    {
+      "name": "Prokopi",
+      "gender": "m",
+      "meaning": "«el que avanza» · nataneo"
+    },
+    {
+      "name": "Radomir",
+      "gender": "m",
+      "meaning": "«alegría de la paz» · mazarino"
+    },
+    {
+      "name": "Ratibor",
+      "gender": "m",
+      "meaning": "«el que combate en la guerra» · mazarino"
+    },
+    {
+      "name": "Rodislav",
+      "gender": "m",
+      "meaning": "«gloria de la patria» · mazarino"
+    },
+    {
+      "name": "Rogvolod",
+      "gender": "m",
+      "meaning": "«el que gobierna con consejo» · ayutano"
+    },
+    {
+      "name": "Ryurik",
+      "gender": "m",
+      "meaning": "«rey famoso» · ayutano"
+    },
+    {
+      "name": "Samuil",
+      "gender": "m",
+      "meaning": "«escuchado por Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Sergey",
+      "gender": "m",
+      "meaning": "«el que sirve» · nataneo"
+    },
+    {
+      "name": "Sharukin",
+      "gender": "m",
+      "meaning": "«el rey legítimo» · nataneo litúrgico"
+    },
+    {
+      "name": "Stanimir",
+      "gender": "m",
+      "meaning": "«el que asienta la paz» · mazarino"
+    },
+    {
+      "name": "Stefan",
+      "gender": "m",
+      "meaning": "«coronado» · nataneo"
+    },
+    {
+      "name": "Stoyan",
+      "gender": "m",
+      "meaning": "«el que se mantiene en pie» · mazarino"
+    },
+    {
+      "name": "Svyatoslav",
+      "gender": "m",
+      "meaning": "«gloria santa» · mazarino"
+    },
+    {
+      "name": "Teodor",
+      "gender": "m",
+      "meaning": "«don divino» · nataneo"
+    },
+    {
+      "name": "Teofan",
+      "gender": "m",
+      "meaning": "«el que muestra lo divino» · nataneo"
+    },
+    {
+      "name": "Tikhomir",
+      "gender": "m",
+      "meaning": "«paz callada» · mazarino"
+    },
+    {
+      "name": "Timofei",
+      "gender": "m",
+      "meaning": "«el que honra lo divino» · nataneo"
+    },
+    {
+      "name": "Torvald",
+      "gender": "m",
+      "meaning": "«el que gobierna con el trueno» · ayutano"
+    },
+    {
+      "name": "Valentin",
+      "gender": "m",
+      "meaning": "«vigoroso» · nataneo"
+    },
+    {
+      "name": "Vasil",
+      "gender": "m",
+      "meaning": "«regio» · nataneo"
+    },
+    {
+      "name": "Velimir",
+      "gender": "m",
+      "meaning": "«gran paz» · mazarino"
+    },
+    {
+      "name": "Velislav",
+      "gender": "m",
+      "meaning": "«gran gloria» · mazarino"
+    },
+    {
+      "name": "Ventseslav",
+      "gender": "m",
+      "meaning": "«más gloria» · mazarino"
+    },
+    {
+      "name": "Vikenti",
+      "gender": "m",
+      "meaning": "«el que vence» · nataneo"
+    },
+    {
+      "name": "Vladislav",
+      "gender": "m",
+      "meaning": "«gloria del que gobierna» · mazarino"
+    },
+    {
+      "name": "Vlastimir",
+      "gender": "m",
+      "meaning": "«el que rige la paz» · mazarino"
+    },
+    {
+      "name": "Volodar",
+      "gender": "m",
+      "meaning": "«el que domina» · mazarino"
+    },
+    {
+      "name": "Vostan",
+      "gender": "m",
+      "meaning": "«el que se levanta» · mazarino"
+    },
+    {
+      "name": "Vsevolod",
+      "gender": "m",
+      "meaning": "«el que lo gobierna todo» · mazarino"
+    },
+    {
+      "name": "Yakov",
+      "gender": "m",
+      "meaning": "«el que sigue los pasos» · nataneo litúrgico"
+    },
+    {
+      "name": "Yan",
+      "gender": "m",
+      "meaning": "«Elyārān es misericordioso» · nataneo litúrgico"
+    },
+    {
+      "name": "Yaroslav",
+      "gender": "m",
+      "meaning": "«gloria fiera» · mazarino"
+    },
+    {
+      "name": "Yeremei",
+      "gender": "m",
+      "meaning": "«Elyārān exalta» · nataneo litúrgico"
+    },
+    {
+      "name": "Yevgeni",
+      "gender": "m",
+      "meaning": "«bien nacido» · nataneo"
+    },
+    {
+      "name": "Yosif",
+      "gender": "m",
+      "meaning": "«Elyārān añadirá» · nataneo litúrgico"
+    },
+    {
+      "name": "Zakhar",
+      "gender": "m",
+      "meaning": "«Elyārān recuerda» · nataneo litúrgico"
+    },
+    {
+      "name": "Zarin",
+      "gender": "m",
+      "meaning": "«el soberano» · mazarino"
+    },
+    {
+      "name": "Zdravko",
+      "gender": "m",
+      "meaning": "«sano» · mazarino"
+    },
+    {
+      "name": "Zharko",
+      "gender": "m",
+      "meaning": "«el ardiente, el de la ira justa» · mazarino"
+    },
+    {
+      "name": "Zhelimir",
+      "gender": "m",
+      "meaning": "«el que anhela la paz» · mazarino"
+    },
+    {
+      "name": "Zvonimir",
+      "gender": "m",
+      "meaning": "«la paz que resuena» · mazarino"
+    },
+    {
+      "name": "Agafya",
+      "gender": "f",
+      "meaning": "«buena» · nataneo"
+    },
+    {
+      "name": "Aleksandra",
+      "gender": "f",
+      "meaning": "«defensora de los hombres» · nataneo"
+    },
+    {
+      "name": "Anastasiya",
+      "gender": "f",
+      "meaning": "«la que se levanta de nuevo» · nataneo"
+    },
+    {
+      "name": "Anna",
+      "gender": "f",
+      "meaning": "«gracia» · nataneo litúrgico"
+    },
+    {
+      "name": "Antonina",
+      "gender": "f",
+      "meaning": "«inestimable» · nataneo"
+    },
+    {
+      "name": "Asta",
+      "gender": "f",
+      "meaning": "«amor» · ayutano"
+    },
+    {
+      "name": "Belit",
+      "gender": "f",
+      "meaning": "«señora» · nataneo litúrgico"
+    },
+    {
+      "name": "Bisera",
+      "gender": "f",
+      "meaning": "«perla» · mazarino"
+    },
+    {
+      "name": "Bodana",
+      "gender": "f",
+      "meaning": "«dada por lo divino» · mazarino"
+    },
+    {
+      "name": "Boyana",
+      "gender": "f",
+      "meaning": "«la combativa» · mazarino"
+    },
+    {
+      "name": "Breza",
+      "gender": "f",
+      "meaning": "«abedul» · mazarino"
+    },
+    {
+      "name": "Desislava",
+      "gender": "f",
+      "meaning": "«gloria hallada» · mazarino"
+    },
+    {
+      "name": "Dobrava",
+      "gender": "f",
+      "meaning": "«la buena» · mazarino"
+    },
+    {
+      "name": "Dobrinka",
+      "gender": "f",
+      "meaning": "«bondadosa» · mazarino"
+    },
+    {
+      "name": "Dobromila",
+      "gender": "f",
+      "meaning": "«buena y querida» · mazarino"
+    },
+    {
+      "name": "Dragana",
+      "gender": "f",
+      "meaning": "«querida» · mazarino"
+    },
+    {
+      "name": "Dubravka",
+      "gender": "f",
+      "meaning": "«la del robledal» · mazarino"
+    },
+    {
+      "name": "Dushana",
+      "gender": "f",
+      "meaning": "«alma» · mazarino"
+    },
+    {
+      "name": "Elisaveta",
+      "gender": "f",
+      "meaning": "«juramento de Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Estira",
+      "gender": "f",
+      "meaning": "«estrella» · nataneo litúrgico"
+    },
+    {
+      "name": "Evdokiya",
+      "gender": "f",
+      "meaning": "«la de buena fama» · nataneo"
+    },
+    {
+      "name": "Evgeniya",
+      "gender": "f",
+      "meaning": "«bien nacida» · nataneo"
+    },
+    {
+      "name": "Galina",
+      "gender": "f",
+      "meaning": "«calma» · nataneo"
+    },
+    {
+      "name": "Gerda",
+      "gender": "f",
+      "meaning": "«la protegida» · geismariano"
+    },
+    {
+      "name": "Gorislava",
+      "gender": "f",
+      "meaning": "«gloria ardiente» · mazarino"
+    },
+    {
+      "name": "Ingrid",
+      "gender": "f",
+      "meaning": "«la bella del dios del norte» · ayutano"
+    },
+    {
+      "name": "Irina",
+      "gender": "f",
+      "meaning": "«paz» · nataneo"
+    },
+    {
+      "name": "Iskra",
+      "gender": "f",
+      "meaning": "«chispa» · mazarino"
+    },
+    {
+      "name": "Kalina",
+      "gender": "f",
+      "meaning": "«flor del bosque» · mazarino"
+    },
+    {
+      "name": "Kira",
+      "gender": "f",
+      "meaning": "«señora» · nataneo"
+    },
+    {
+      "name": "Klavdiya",
+      "gender": "f",
+      "meaning": "«la que cojea» · nataneo"
+    },
+    {
+      "name": "Krasimira",
+      "gender": "f",
+      "meaning": "«paz hermosa» · mazarino"
+    },
+    {
+      "name": "Kseniya",
+      "gender": "f",
+      "meaning": "«hospitalaria» · nataneo"
+    },
+    {
+      "name": "Lada",
+      "gender": "f",
+      "meaning": "«armonía, la amada» · mazarino"
+    },
+    {
+      "name": "Larisa",
+      "gender": "f",
+      "meaning": "«la gaviota» · nataneo"
+    },
+    {
+      "name": "Lilya",
+      "gender": "f",
+      "meaning": "«lirio» · nataneo"
+    },
+    {
+      "name": "Ludmila",
+      "gender": "f",
+      "meaning": "«querida del pueblo» · mazarino"
+    },
+    {
+      "name": "Lyubava",
+      "gender": "f",
+      "meaning": "«amada» · mazarino"
+    },
+    {
+      "name": "Lyubov",
+      "gender": "f",
+      "meaning": "«amor» · mazarino"
+    },
+    {
+      "name": "Malina",
+      "gender": "f",
+      "meaning": "«frambuesa» · mazarino"
+    },
+    {
+      "name": "Marfa",
+      "gender": "f",
+      "meaning": "«señora de la casa» · nataneo litúrgico"
+    },
+    {
+      "name": "Margarita",
+      "gender": "f",
+      "meaning": "«perla» · nataneo"
+    },
+    {
+      "name": "Mariya",
+      "gender": "f",
+      "meaning": "«amada de Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Matilda",
+      "gender": "f",
+      "meaning": "«fuerte en la batalla» · geismariano"
+    },
+    {
+      "name": "Melaniya",
+      "gender": "f",
+      "meaning": "«la de piel oscura» · nataneo"
+    },
+    {
+      "name": "Milena",
+      "gender": "f",
+      "meaning": "«querida» · mazarino"
+    },
+    {
+      "name": "Mira",
+      "gender": "f",
+      "meaning": "«paz» · mazarino"
+    },
+    {
+      "name": "Miroslava",
+      "gender": "f",
+      "meaning": "«gloria de la paz» · mazarino"
+    },
+    {
+      "name": "Nadezhda",
+      "gender": "f",
+      "meaning": "«esperanza» · mazarino"
+    },
+    {
+      "name": "Natalya",
+      "gender": "f",
+      "meaning": "«natal» · mazarino"
+    },
+    {
+      "name": "Netyalka",
+      "gender": "f",
+      "meaning": "«nacida en el día de descanso» · mazarino"
+    },
+    {
+      "name": "Ognyana",
+      "gender": "f",
+      "meaning": "«la del fuego» · mazarino"
+    },
+    {
+      "name": "Olga",
+      "gender": "f",
+      "meaning": "«sagrada» · ayutano"
+    },
+    {
+      "name": "Paraskeva",
+      "gender": "f",
+      "meaning": "«nacida en la víspera del día santo» · nataneo"
+    },
+    {
+      "name": "Polina",
+      "gender": "f",
+      "meaning": "«pequeña» · nataneo"
+    },
+    {
+      "name": "Rada",
+      "gender": "f",
+      "meaning": "«alegre» · mazarino"
+    },
+    {
+      "name": "Radmila",
+      "gender": "f",
+      "meaning": "«alegre y querida» · mazarino"
+    },
+    {
+      "name": "Ragneda",
+      "gender": "f",
+      "meaning": "«la que aconseja» · ayutano"
+    },
+    {
+      "name": "Raisa",
+      "gender": "f",
+      "meaning": "«la despreocupada» · nataneo"
+    },
+    {
+      "name": "Rakhil",
+      "gender": "f",
+      "meaning": "«oveja» · nataneo litúrgico"
+    },
+    {
+      "name": "Rodmila",
+      "gender": "f",
+      "meaning": "«querida de la patria» · mazarino"
+    },
+    {
+      "name": "Rumena",
+      "gender": "f",
+      "meaning": "«sonrosada» · mazarino"
+    },
+    {
+      "name": "Sara",
+      "gender": "f",
+      "meaning": "«princesa» · nataneo litúrgico"
+    },
+    {
+      "name": "Sigrid",
+      "gender": "f",
+      "meaning": "«la bella victoria» · ayutano"
+    },
+    {
+      "name": "Slavena",
+      "gender": "f",
+      "meaning": "«gloriosa» · mazarino"
+    },
+    {
+      "name": "Snezhana",
+      "gender": "f",
+      "meaning": "«la de la nieve» · mazarino"
+    },
+    {
+      "name": "Sofiya",
+      "gender": "f",
+      "meaning": "«sabiduría» · nataneo"
+    },
+    {
+      "name": "Stanislava",
+      "gender": "f",
+      "meaning": "«gloria firme» · mazarino"
+    },
+    {
+      "name": "Stoyanka",
+      "gender": "f",
+      "meaning": "«la que se mantiene firme» · mazarino"
+    },
+    {
+      "name": "Susanna",
+      "gender": "f",
+      "meaning": "«lirio» · nataneo litúrgico"
+    },
+    {
+      "name": "Svetlana",
+      "gender": "f",
+      "meaning": "«la luminosa» · mazarino"
+    },
+    {
+      "name": "Svyatoslava",
+      "gender": "f",
+      "meaning": "«gloria santa» · mazarino"
+    },
+    {
+      "name": "Tatyana",
+      "gender": "f",
+      "meaning": "«del linaje de Tacio» · nataneo"
+    },
+    {
+      "name": "Teodora",
+      "gender": "f",
+      "meaning": "«don divino» · nataneo"
+    },
+    {
+      "name": "Tsvetana",
+      "gender": "f",
+      "meaning": "«flor» · mazarino"
+    },
+    {
+      "name": "Valentina",
+      "gender": "f",
+      "meaning": "«vigorosa» · nataneo"
+    },
+    {
+      "name": "Varvara",
+      "gender": "f",
+      "meaning": "«la extranjera» · nataneo"
+    },
+    {
+      "name": "Vasilisa",
+      "gender": "f",
+      "meaning": "«regia» · nataneo"
+    },
+    {
+      "name": "Velislava",
+      "gender": "f",
+      "meaning": "«gran gloria» · mazarino"
+    },
+    {
+      "name": "Vera",
+      "gender": "f",
+      "meaning": "«fe» · mazarino"
+    },
+    {
+      "name": "Veronika",
+      "gender": "f",
+      "meaning": "«la que trae la victoria» · nataneo"
+    },
+    {
+      "name": "Vesna",
+      "gender": "f",
+      "meaning": "«primavera» · mazarino"
+    },
+    {
+      "name": "Vladislava",
+      "gender": "f",
+      "meaning": "«gloria de la que gobierna» · mazarino"
+    },
+    {
+      "name": "Vlasta",
+      "gender": "f",
+      "meaning": "«poder» · mazarino"
+    },
+    {
+      "name": "Volya",
+      "gender": "f",
+      "meaning": "«libertad» · mazarino"
+    },
+    {
+      "name": "Yagoda",
+      "gender": "f",
+      "meaning": "«baya» · mazarino"
+    },
+    {
+      "name": "Yaroslava",
+      "gender": "f",
+      "meaning": "«gloria fiera» · mazarino"
+    },
+    {
+      "name": "Yasna",
+      "gender": "f",
+      "meaning": "«clara, luminosa» · mazarino"
+    },
+    {
+      "name": "Yekaterina",
+      "gender": "f",
+      "meaning": "«pura» · nataneo"
+    },
+    {
+      "name": "Yelena",
+      "gender": "f",
+      "meaning": "«la resplandeciente» · nataneo"
+    },
+    {
+      "name": "Yeva",
+      "gender": "f",
+      "meaning": "«la que da vida» · nataneo litúrgico"
+    },
+    {
+      "name": "Yudit",
+      "gender": "f",
+      "meaning": "«la alabada» · nataneo litúrgico"
+    },
+    {
+      "name": "Yuliya",
+      "gender": "f",
+      "meaning": "«del linaje de Julio» · nataneo"
+    },
+    {
+      "name": "Zdravka",
+      "gender": "f",
+      "meaning": "«sana» · mazarino"
+    },
+    {
+      "name": "Zhara",
+      "gender": "f",
+      "meaning": "«la ardiente» · mazarino"
+    },
+    {
+      "name": "Zhivka",
+      "gender": "f",
+      "meaning": "«la viva» · mazarino"
+    },
+    {
+      "name": "Zinaida",
+      "gender": "f",
+      "meaning": "«consagrada al padre de los dioses» · nataneo"
+    },
+    {
+      "name": "Zlata",
+      "gender": "f",
+      "meaning": "«dorada» · mazarino"
+    },
+    {
+      "name": "Zorya",
+      "gender": "f",
+      "meaning": "«aurora» · mazarino"
+    },
+    {
+      "name": "Zvezdana",
+      "gender": "f",
+      "meaning": "«estrella» · mazarino"
+    }
+  ],
+  "surnames": [
+    {
+      "name": "Afanasiev",
+      "meaning": "«hijo de Afanasi» · nataneo"
+    },
+    {
+      "name": "Antonov",
+      "meaning": "«hijo de Anton» · nataneo"
+    },
+    {
+      "name": "Argirov",
+      "meaning": "«hijo del platero» · nataneo"
+    },
+    {
+      "name": "Askoldov",
+      "meaning": "«hijo de Askold» · ayutano"
+    },
+    {
+      "name": "Avdeev",
+      "meaning": "«hijo de Avdei» · nataneo litúrgico"
+    },
+    {
+      "name": "Avramov",
+      "meaning": "«hijo de Avram» · nataneo litúrgico"
+    },
+    {
+      "name": "Belov",
+      "meaning": "«hijo del Blanco» · mazarino"
+    },
+    {
+      "name": "Belozerskoy",
+      "meaning": "«el del lago blanco» · mazarino"
+    },
+    {
+      "name": "Berezovski",
+      "meaning": "«el del abedular» · mazarino"
+    },
+    {
+      "name": "Bodnar",
+      "meaning": "«el tonelero» · mazarino"
+    },
+    {
+      "name": "Bystritski",
+      "meaning": "«el del río veloz» · mazarino"
+    },
+    {
+      "name": "Chernov",
+      "meaning": "«hijo del Negro» · mazarino"
+    },
+    {
+      "name": "Danilov",
+      "meaning": "«hijo de Danil» · nataneo litúrgico"
+    },
+    {
+      "name": "Didaskalov",
+      "meaning": "«hijo del maestro» · nataneo"
+    },
+    {
+      "name": "Dimitrov",
+      "meaning": "«hijo de Dmitri» · nataneo"
+    },
+    {
+      "name": "Dragomirov",
+      "meaning": "«hijo de Dragomir» · mazarino"
+    },
+    {
+      "name": "Dubrovski",
+      "meaning": "«el del robledal» · mazarino"
+    },
+    {
+      "name": "Dudash",
+      "meaning": "«el gaitero» · mazarino"
+    },
+    {
+      "name": "Dyakov",
+      "meaning": "«hijo del diácono» · mazarino"
+    },
+    {
+      "name": "Filaretov",
+      "meaning": "«el que ama la virtud» · nataneo"
+    },
+    {
+      "name": "Fogel",
+      "meaning": "«el pájaro» · geismariano"
+    },
+    {
+      "name": "Gerashimov",
+      "meaning": "«hijo de Gerashim» · nataneo"
+    },
+    {
+      "name": "Goncharov",
+      "meaning": "«hijo del alfarero» · mazarino"
+    },
+    {
+      "name": "Gorodetski",
+      "meaning": "«el de la ciudad pequeña» · mazarino"
+    },
+    {
+      "name": "Grigorov",
+      "meaning": "«hijo de Grigor» · nataneo"
+    },
+    {
+      "name": "Grinberg",
+      "meaning": "«la montaña verde» · geismariano"
+    },
+    {
+      "name": "Gromov",
+      "meaning": "«hijo del trueno» · mazarino"
+    },
+    {
+      "name": "Holub",
+      "meaning": "«la paloma» · mazarino"
+    },
+    {
+      "name": "Hrabak",
+      "meaning": "«el del carpe» · mazarino"
+    },
+    {
+      "name": "Ignatov",
+      "meaning": "«hijo de Ignat» · nataneo"
+    },
+    {
+      "name": "Ilyin",
+      "meaning": "«hijo de Ilya» · nataneo litúrgico"
+    },
+    {
+      "name": "Ingvarov",
+      "meaning": "«hijo de Ingvar» · ayutano"
+    },
+    {
+      "name": "Isakov",
+      "meaning": "«hijo de Isak» · nataneo litúrgico"
+    },
+    {
+      "name": "Kalogerov",
+      "meaning": "«hijo del monje» · nataneo"
+    },
+    {
+      "name": "Karlov",
+      "meaning": "«hijo de Karl» · geismariano"
+    },
+    {
+      "name": "Kholodov",
+      "meaning": "«el del frío» · mazarino"
+    },
+    {
+      "name": "Konstantinov",
+      "meaning": "«hijo de Konstantin» · nataneo"
+    },
+    {
+      "name": "Konyukhov",
+      "meaning": "«hijo del caballerizo» · mazarino"
+    },
+    {
+      "name": "Kozhemyakin",
+      "meaning": "«hijo del curtidor» · mazarino"
+    },
+    {
+      "name": "Kraft",
+      "meaning": "«la fuerza» · geismariano"
+    },
+    {
+      "name": "Krasnopolski",
+      "meaning": "«el del campo hermoso» · mazarino"
+    },
+    {
+      "name": "Kravchik",
+      "meaning": "«el sastrecillo» · mazarino"
+    },
+    {
+      "name": "Kurilov",
+      "meaning": "«hijo de Kuril» · nataneo"
+    },
+    {
+      "name": "Kuznetsov",
+      "meaning": "«hijo del herrero» · mazarino"
+    },
+    {
+      "name": "Lebedev",
+      "meaning": "«hijo del cisne» · mazarino"
+    },
+    {
+      "name": "Lisitsyn",
+      "meaning": "«hijo de la zorra» · mazarino"
+    },
+    {
+      "name": "Lyubenov",
+      "meaning": "«hijo de Lyuben» · mazarino"
+    },
+    {
+      "name": "Matveev",
+      "meaning": "«hijo de Matvei» · nataneo litúrgico"
+    },
+    {
+      "name": "Medvedev",
+      "meaning": "«hijo del oso» · mazarino"
+    },
+    {
+      "name": "Melnikov",
+      "meaning": "«hijo del molinero» · mazarino"
+    },
+    {
+      "name": "Mikhailov",
+      "meaning": "«hijo de Mikhail» · nataneo litúrgico"
+    },
+    {
+      "name": "Morozov",
+      "meaning": "«hijo de la helada» · mazarino"
+    },
+    {
+      "name": "Nikolov",
+      "meaning": "«hijo de Nikolai» · nataneo"
+    },
+    {
+      "name": "Novak",
+      "meaning": "«el recién llegado» · mazarino"
+    },
+    {
+      "name": "Novostarski",
+      "meaning": "«el de Novostar» · mazarino"
+    },
+    {
+      "name": "Olegov",
+      "meaning": "«hijo de Oleg» · ayutano"
+    },
+    {
+      "name": "Orlov",
+      "meaning": "«hijo del águila» · mazarino"
+    },
+    {
+      "name": "Ozerskoy",
+      "meaning": "«el de los lagos» · mazarino"
+    },
+    {
+      "name": "Pastukhov",
+      "meaning": "«hijo del pastor» · mazarino"
+    },
+    {
+      "name": "Pavlov",
+      "meaning": "«hijo de Pavel» · nataneo"
+    },
+    {
+      "name": "Pechenyak",
+      "meaning": "«el de la Estepa Blanca» · mazarino"
+    },
+    {
+      "name": "Pisarev",
+      "meaning": "«hijo del escribano» · mazarino"
+    },
+    {
+      "name": "Plotnikov",
+      "meaning": "«hijo del carpintero» · mazarino"
+    },
+    {
+      "name": "Podgorski",
+      "meaning": "«el del pie de la montaña» · mazarino"
+    },
+    {
+      "name": "Popov",
+      "meaning": "«hijo del sacerdote» · mazarino"
+    },
+    {
+      "name": "Radev",
+      "meaning": "«hijo de Rado» · mazarino"
+    },
+    {
+      "name": "Rudenko",
+      "meaning": "«hijo del Pelirrojo» · mazarino"
+    },
+    {
+      "name": "Rurikov",
+      "meaning": "«del linaje de Ryurik» · ayutano"
+    },
+    {
+      "name": "Rybakov",
+      "meaning": "«hijo del pescador» · mazarino"
+    },
+    {
+      "name": "Sedov",
+      "meaning": "«hijo del Canoso» · mazarino"
+    },
+    {
+      "name": "Shevchik",
+      "meaning": "«el zapaterillo» · mazarino"
+    },
+    {
+      "name": "Shmidt",
+      "meaning": "«el herrero» · geismariano"
+    },
+    {
+      "name": "Shtern",
+      "meaning": "«la estrella» · geismariano"
+    },
+    {
+      "name": "Sirko",
+      "meaning": "«el gris» · mazarino"
+    },
+    {
+      "name": "Smirnov",
+      "meaning": "«hijo del manso» · mazarino"
+    },
+    {
+      "name": "Snezhinski",
+      "meaning": "«el de las nieves» · mazarino"
+    },
+    {
+      "name": "Sokolov",
+      "meaning": "«hijo del halcón» · mazarino"
+    },
+    {
+      "name": "Stefanov",
+      "meaning": "«hijo de Stefan» · nataneo"
+    },
+    {
+      "name": "Stoyanov",
+      "meaning": "«hijo de Stoyan» · mazarino"
+    },
+    {
+      "name": "Strelnikov",
+      "meaning": "«hijo del arquero» · mazarino"
+    },
+    {
+      "name": "Svaikalski",
+      "meaning": "«el de Svaikal» · mazarino"
+    },
+    {
+      "name": "Svyatogorskoy",
+      "meaning": "«el del monte santo» · mazarino"
+    },
+    {
+      "name": "Teodorov",
+      "meaning": "«hijo de Teodor» · nataneo"
+    },
+    {
+      "name": "Tkachev",
+      "meaning": "«hijo del tejedor» · mazarino"
+    },
+    {
+      "name": "Toskin",
+      "meaning": "«el melancólico» · mazarino"
+    },
+    {
+      "name": "Varyagin",
+      "meaning": "«hijo del hombre del norte» · ayutano"
+    },
+    {
+      "name": "Vasilev",
+      "meaning": "«hijo de Vasil» · nataneo"
+    },
+    {
+      "name": "Velotski",
+      "meaning": "«el de Velotsk» · mazarino"
+    },
+    {
+      "name": "Vinogradov",
+      "meaning": "«el del viñedo» · mazarino"
+    },
+    {
+      "name": "Vinter",
+      "meaning": "«el invierno» · geismariano"
+    },
+    {
+      "name": "Volkov",
+      "meaning": "«hijo del lobo» · mazarino"
+    },
+    {
+      "name": "Voronov",
+      "meaning": "«hijo del cuervo» · mazarino"
+    },
+    {
+      "name": "Vysotskoy",
+      "meaning": "«el de las alturas» · mazarino"
+    },
+    {
+      "name": "Yakovlev",
+      "meaning": "«hijo de Yakov» · nataneo litúrgico"
+    },
+    {
+      "name": "Zakharov",
+      "meaning": "«hijo de Zakhar» · nataneo litúrgico"
+    },
+    {
+      "name": "Zalesski",
+      "meaning": "«el de más allá del bosque» · mazarino"
+    },
+    {
+      "name": "Zarinov",
+      "meaning": "«del linaje del Zarin» · mazarino"
+    },
+    {
+      "name": "Zaytsev",
+      "meaning": "«hijo de la liebre» · mazarino"
+    },
+    {
+      "name": "Zharov",
+      "meaning": "«hijo del Ardiente» · mazarino"
+    },
+    {
+      "name": "Zubrayski",
+      "meaning": "«el de Zubrayli» · mazarino"
+    }
+  ],
+  "surname_rules": [
+    {
+      "ending": "ov",
+      "female": "ova"
+    },
+    {
+      "ending": "ev",
+      "female": "eva"
+    },
+    {
+      "ending": "in",
+      "female": "ina"
+    },
+    {
+      "ending": "ski",
+      "female": "ska"
+    },
+    {
+      "ending": "oy",
+      "female": "aya"
+    }
+  ],
+  "patronymic_rules": [],
+  "places": [
+    {
+      "name": "Anastasievka",
+      "meaning": "«la de la resurrección» — anastasis «resurrección» + -evka · nataneo"
+    },
+    {
+      "name": "Baranovo",
+      "meaning": "«la de los carneros» — baran «carnero» + -ovo · mazarino"
+    },
+    {
+      "name": "Belogorye",
+      "meaning": "«las colinas blancas» — bely «blanco» + gorye «colinas» · mazarino"
+    },
+    {
+      "name": "Belovodye",
+      "meaning": "«las aguas blancas» — bely «blanco» + vodye «aguas» · mazarino"
+    },
+    {
+      "name": "Beloye",
+      "meaning": "«la blanca» — bely «blanco» · mazarino"
+    },
+    {
+      "name": "Berezniki",
+      "meaning": "«los abedulares» — bereza «abedul» + -niki · mazarino"
+    },
+    {
+      "name": "Blagoveshchensk",
+      "meaning": "«el de la buena nueva» — blago «bueno» + vest «noticia» + -sk · nataneo litúrgico"
+    },
+    {
+      "name": "Borovsk",
+      "meaning": "«el del pinar» — bor «pinar» + -ovsk · mazarino"
+    },
+    {
+      "name": "Boyarka",
+      "meaning": "«la de los boyardos» — boyar «noble» + -ka · mazarino"
+    },
+    {
+      "name": "Brennhof",
+      "meaning": "«la granja del alambique» — Brenn «destilar» + Hof «granja» · geismariano"
+    },
+    {
+      "name": "Brodok",
+      "meaning": "«el vadito» — brod «vado» + -ok «pequeño» · mazarino"
+    },
+    {
+      "name": "Chernavka",
+      "meaning": "«el río negro» — cherny «negro» + -avka · mazarino"
+    },
+    {
+      "name": "Chernogorsk",
+      "meaning": "«el de la montaña negra» — cherny «negro» + gora «montaña» + -sk · mazarino"
+    },
+    {
+      "name": "Dolina",
+      "meaning": "«el valle» — dolina «valle» · mazarino"
+    },
+    {
+      "name": "Dubrovo",
+      "meaning": "«el robledal» — dub «roble» + -rovo · mazarino"
+    },
+    {
+      "name": "Evdokimovo",
+      "meaning": "«la de buena fama» — eudokimos «estimado» + -ovo · nataneo"
+    },
+    {
+      "name": "Eyford",
+      "meaning": "«el vado de la isla» — ey «isla» + ford «vado» · ayutano"
+    },
+    {
+      "name": "Feodosiya",
+      "meaning": "«el don divino» — theos «dios» + dosis «don» · nataneo"
+    },
+    {
+      "name": "Feynopol",
+      "meaning": "«la ciudad de Feyn» — Feyn + polis «ciudad» · nataneo"
+    },
+    {
+      "name": "Glashutte",
+      "meaning": "«la vidriería» — Glas «vidrio» + Hütte «taller» · geismariano"
+    },
+    {
+      "name": "Glubokoye",
+      "meaning": "«la honda» — gluboky «hondo» · mazarino"
+    },
+    {
+      "name": "Gonchary",
+      "meaning": "«los alfareros» — gonchar «alfarero» · mazarino"
+    },
+    {
+      "name": "Gorkovodye",
+      "meaning": "«las aguas amargas» — gorky «amargo» + vodye «aguas» · mazarino"
+    },
+    {
+      "name": "Gorodets",
+      "meaning": "«la fortalecita» — gorod «recinto, ciudad» + -ets «pequeño» · mazarino"
+    },
+    {
+      "name": "Gorodishche",
+      "meaning": "«el viejo recinto» — gorod «recinto» + -ishche «antiguo, grande» · mazarino"
+    },
+    {
+      "name": "Gullstad",
+      "meaning": "«el lugar del oro» — gull «oro» + stad «lugar» · ayutano"
+    },
+    {
+      "name": "Gusevo",
+      "meaning": "«la de los gansos» — gus «ganso» + -evo · mazarino"
+    },
+    {
+      "name": "Hafgard",
+      "meaning": "«la cerca del mar» — haf «mar» + gard «cercado» · ayutano"
+    },
+    {
+      "name": "Hagiopol",
+      "meaning": "«la ciudad santa» — hagios «santo» + polis «ciudad» · nataneo"
+    },
+    {
+      "name": "Handelsheim",
+      "meaning": "«el hogar del comercio» — Handel «comercio» + Heim «hogar» · geismariano"
+    },
+    {
+      "name": "Haugaby",
+      "meaning": "«la aldea del túmulo» — haug «túmulo» + by «aldea» · ayutano"
+    },
+    {
+      "name": "Heidby",
+      "meaning": "«la aldea del páramo» — heid «páramo» + by «aldea» · ayutano"
+    },
+    {
+      "name": "Holmgard",
+      "meaning": "«la ciudad del islote» — holm «islote» + gard «cercado, ciudad» · ayutano"
+    },
+    {
+      "name": "Hvitby",
+      "meaning": "«la aldea blanca» — hvit «blanco» + by «aldea» · ayutano"
+    },
+    {
+      "name": "Ikonovo",
+      "meaning": "«la de los iconos» — ikona «icono» + -ovo · mazarino"
+    },
+    {
+      "name": "Jarnheim",
+      "meaning": "«el hogar del hierro» — jarn «hierro» + heim «hogar» · ayutano"
+    },
+    {
+      "name": "Kaldvatn",
+      "meaning": "«el lago frío» — kald «frío» + vatn «lago» · ayutano"
+    },
+    {
+      "name": "Kamenka",
+      "meaning": "«la pedregosa» — kamen «piedra» + -ka · mazarino"
+    },
+    {
+      "name": "Kharitonovo",
+      "meaning": "«la de la gracia» — charis «gracia» + -onovo · nataneo"
+    },
+    {
+      "name": "Kholmogory",
+      "meaning": "«las colinas» — kholm «colina» + gory «montes» · mazarino"
+    },
+    {
+      "name": "Kirkjuby",
+      "meaning": "«la aldea de la iglesia» — kirkja «iglesia» + by «aldea» · ayutano"
+    },
+    {
+      "name": "Knyazhevo",
+      "meaning": "«la del príncipe» — knyaz «príncipe» + -evo · mazarino"
+    },
+    {
+      "name": "Kohlgrund",
+      "meaning": "«la hondonada del carbón» — Kohle «carbón» + Grund «hondonada» · geismariano"
+    },
+    {
+      "name": "Konevo",
+      "meaning": "«la de los caballos» — kon «caballo» + -evo · mazarino"
+    },
+    {
+      "name": "Kozlovka",
+      "meaning": "«la de las cabras» — kozel «macho cabrío» + -ovka · mazarino"
+    },
+    {
+      "name": "Krasnogor",
+      "meaning": "«la montaña roja» — krasny «rojo, hermoso» + gor «montaña» · mazarino"
+    },
+    {
+      "name": "Krasnoselye",
+      "meaning": "«la aldea hermosa» — krasny «hermoso» + selye «aldea» · mazarino"
+    },
+    {
+      "name": "Krasnoye",
+      "meaning": "«la hermosa» — krasny «hermoso» · mazarino"
+    },
+    {
+      "name": "Krauterfeld",
+      "meaning": "«el campo de hierbas» — Kräuter «hierbas» + Feld «campo» · geismariano"
+    },
+    {
+      "name": "Kremenets",
+      "meaning": "«el del pedernal» — kremen «pedernal» + -ets · mazarino"
+    },
+    {
+      "name": "Krestovo",
+      "meaning": "«la de la cruz» — krest «cruz» + -ovo · mazarino"
+    },
+    {
+      "name": "Krutoyar",
+      "meaning": "«el barranco escarpado» — kruty «escarpado» + yar «barranco» · mazarino"
+    },
+    {
+      "name": "Kupferberg",
+      "meaning": "«el monte del cobre» — Kupfer «cobre» + Berg «monte» · geismariano"
+    },
+    {
+      "name": "Kuznetsk",
+      "meaning": "«el de los herreros» — kuznets «herrero» + -sk · mazarino"
+    },
+    {
+      "name": "Lebedyan",
+      "meaning": "«la de los cisnes» — lebed «cisne» + -yan · mazarino"
+    },
+    {
+      "name": "Lesnoye",
+      "meaning": "«la del bosque» — les «bosque» + -noye · mazarino"
+    },
+    {
+      "name": "Lipovets",
+      "meaning": "«el de los tilos» — lipa «tilo» + -ovets · mazarino"
+    },
+    {
+      "name": "Lugovoye",
+      "meaning": "«la de los prados» — lug «prado» + -ovoye · mazarino"
+    },
+    {
+      "name": "Malinovka",
+      "meaning": "«la del frambuesal» — malina «frambuesa» + -ovka · mazarino"
+    },
+    {
+      "name": "Medovo",
+      "meaning": "«la de la miel» — med «miel» + -ovo · mazarino"
+    },
+    {
+      "name": "Medvezhye",
+      "meaning": "«la del oso» — medved «oso» + -zhye · mazarino"
+    },
+    {
+      "name": "Melnitsa",
+      "meaning": "«el molino» — melnitsa «molino» · mazarino"
+    },
+    {
+      "name": "Monastyrka",
+      "meaning": "«el monasterio pequeño» — monastyr «monasterio» + -ka · mazarino"
+    },
+    {
+      "name": "Moroznoye",
+      "meaning": "«la helada» — moroz «helada» + -noye · mazarino"
+    },
+    {
+      "name": "Mostovoye",
+      "meaning": "«la del puente» — most «puente» + -ovoye · mazarino"
+    },
+    {
+      "name": "Nesby",
+      "meaning": "«la aldea del cabo» — nes «cabo» + by «aldea» · ayutano"
+    },
+    {
+      "name": "Nikopol",
+      "meaning": "«la ciudad de la victoria» — nike «victoria» + polis «ciudad» · nataneo"
+    },
+    {
+      "name": "Nordvatn",
+      "meaning": "«el lago del norte» — nord «norte» + vatn «lago» · ayutano"
+    },
+    {
+      "name": "Novoselki",
+      "meaning": "«las aldeas nuevas» — novy «nuevo» + selo «aldea» · mazarino"
+    },
+    {
+      "name": "Novostar",
+      "meaning": "«la nueva vieja» — novo «nueva» + star «vieja» · mazarino"
+    },
+    {
+      "name": "Orlovo",
+      "meaning": "«la del águila» — orel «águila» + -ovo · mazarino"
+    },
+    {
+      "name": "Ormsund",
+      "meaning": "«el estrecho de la serpiente» — orm «serpiente» + sund «estrecho» · ayutano"
+    },
+    {
+      "name": "Ostgard",
+      "meaning": "«la cerca del este» — ost «este» + gard «cercado» · ayutano"
+    },
+    {
+      "name": "Ovsyanka",
+      "meaning": "«la de la avena» — oves «avena» + -yanka · mazarino"
+    },
+    {
+      "name": "Ovtsevo",
+      "meaning": "«la de las ovejas» — ovtsa «oveja» + -evo · mazarino"
+    },
+    {
+      "name": "Ozersk",
+      "meaning": "«el de los lagos» — ozero «lago» + -sk · mazarino"
+    },
+    {
+      "name": "Patriarshy",
+      "meaning": "«el del patriarca» — patriarkh «patriarca» · nataneo litúrgico"
+    },
+    {
+      "name": "Peschanka",
+      "meaning": "«la arenosa» — pesok «arena» + -anka · mazarino"
+    },
+    {
+      "name": "Pivovar",
+      "meaning": "«la cervecería» — pivo «cerveza» + var «cocer» · mazarino"
+    },
+    {
+      "name": "Podgorye",
+      "meaning": "«al pie del monte» — pod «bajo» + gora «monte» · mazarino"
+    },
+    {
+      "name": "Pogranichny",
+      "meaning": "«el fronterizo» — po «junto a» + granitsa «frontera» · mazarino"
+    },
+    {
+      "name": "Pokrov",
+      "meaning": "«la protección» — pokrov «manto, protección» · nataneo litúrgico"
+    },
+    {
+      "name": "Polnochny",
+      "meaning": "«el del norte» — polnoch «medianoche, norte» · mazarino"
+    },
+    {
+      "name": "Polyana",
+      "meaning": "«el claro» — polyana «claro del bosque» · mazarino"
+    },
+    {
+      "name": "Popovka",
+      "meaning": "«la del cura» — pop «sacerdote» + -ovka · mazarino"
+    },
+    {
+      "name": "Pshenichnoye",
+      "meaning": "«la del trigo» — pshenitsa «trigo» + -noye · mazarino"
+    },
+    {
+      "name": "Rafnsnes",
+      "meaning": "«el cabo del cuervo» — rafn «cuervo» + nes «cabo» · ayutano"
+    },
+    {
+      "name": "Raudberg",
+      "meaning": "«el monte rojo» — raud «rojo» + berg «monte» · ayutano"
+    },
+    {
+      "name": "Rechitsa",
+      "meaning": "«el riachuelo» — reka «río» + -itsa «pequeño» · mazarino"
+    },
+    {
+      "name": "Rybaki",
+      "meaning": "«los pescadores» — rybak «pescador» · mazarino"
+    },
+    {
+      "name": "Rybnoye",
+      "meaning": "«la de los peces» — ryba «pez» + -noye · mazarino"
+    },
+    {
+      "name": "Ryzhkovo",
+      "meaning": "«la rojiza» — ryzhy «pelirrojo» + -kovo · mazarino"
+    },
+    {
+      "name": "Salzwerk",
+      "meaning": "«la salina» — Salz «sal» + Werk «obra» · geismariano"
+    },
+    {
+      "name": "Sandvik",
+      "meaning": "«la bahía de arena» — sand «arena» + vik «bahía» · ayutano"
+    },
+    {
+      "name": "Schmelzdorf",
+      "meaning": "«la aldea de la fundición» — Schmelz «fundición» + Dorf «aldea» · geismariano"
+    },
+    {
+      "name": "Serebryany",
+      "meaning": "«el plateado» — serebro «plata» · mazarino"
+    },
+    {
+      "name": "Sevastia",
+      "meaning": "«la venerable» — sebastos «venerable» · nataneo"
+    },
+    {
+      "name": "Silberbach",
+      "meaning": "«el arroyo de plata» — Silber «plata» + Bach «arroyo» · geismariano"
+    },
+    {
+      "name": "Sinegorye",
+      "meaning": "«las colinas azules» — siny «azul» + gorye «colinas» · mazarino"
+    },
+    {
+      "name": "Skogar",
+      "meaning": "«los bosques» — skog «bosque», en plural · ayutano"
+    },
+    {
+      "name": "Snezhnoye",
+      "meaning": "«la nevada» — sneg «nieve» + -noye · mazarino"
+    },
+    {
+      "name": "Sofiysk",
+      "meaning": "«el de la sabiduría» — sophia «sabiduría» + -sk · nataneo"
+    },
+    {
+      "name": "Sokolniki",
+      "meaning": "«los halconeros» — sokol «halcón» + -niki «los que» · mazarino"
+    },
+    {
+      "name": "Solevar",
+      "meaning": "«la salina» — sol «sal» + var «cocer» · mazarino"
+    },
+    {
+      "name": "Solheim",
+      "meaning": "«el hogar del sol» — sol «sol» + heim «hogar» · ayutano"
+    },
+    {
+      "name": "Sosnovka",
+      "meaning": "«la del pinar» — sosna «pino» + -ovka · mazarino"
+    },
+    {
+      "name": "Spassk",
+      "meaning": "«el del salvador» — spas «salvador» + -sk · nataneo litúrgico"
+    },
+    {
+      "name": "Staritsa",
+      "meaning": "«el cauce viejo» — stary «viejo» + -itsa · mazarino"
+    },
+    {
+      "name": "Starograd",
+      "meaning": "«la ciudad vieja» — stary «viejo» + grad «ciudad» · mazarino"
+    },
+    {
+      "name": "Storaa",
+      "meaning": "«el gran río» — stor «grande» + aa «río» · ayutano"
+    },
+    {
+      "name": "Strelets",
+      "meaning": "«el arquero» — strela «flecha» + -ets · mazarino"
+    },
+    {
+      "name": "Studenets",
+      "meaning": "«el manantial frío» — studeny «frío» + -ets · mazarino"
+    },
+    {
+      "name": "Svaikal",
+      "meaning": "«la colina santa» — svai, forma antigua de svyat «santo» + kal «colina» · mazarino"
+    },
+    {
+      "name": "Svartdal",
+      "meaning": "«el valle negro» — svart «negro» + dal «valle» · ayutano"
+    },
+    {
+      "name": "Svechino",
+      "meaning": "«la de las velas» — svecha «vela» + -ino · mazarino"
+    },
+    {
+      "name": "Svyatogorsk",
+      "meaning": "«el de la montaña santa» — svyaty «santo» + gora «montaña» + -sk · mazarino"
+    },
+    {
+      "name": "Svyatoozero",
+      "meaning": "«el lago santo» — svyaty «santo» + ozero «lago» · mazarino"
+    },
+    {
+      "name": "Teplovo",
+      "meaning": "«la cálida» — teply «templado» + -ovo · mazarino"
+    },
+    {
+      "name": "Theodorovka",
+      "meaning": "«la de Teodoro» — Theodoros «don de dios» + -ovka · nataneo"
+    },
+    {
+      "name": "Thingvik",
+      "meaning": "«la bahía de la asamblea» — thing «asamblea» + vik «bahía» · ayutano"
+    },
+    {
+      "name": "Tikhovodsk",
+      "meaning": "«el de las aguas tranquilas» — tikhy «tranquilo» + voda «agua» + -sk · mazarino"
+    },
+    {
+      "name": "Troitsk",
+      "meaning": "«el de la trinidad» — troitsa «trinidad» + -sk · nataneo litúrgico"
+    },
+    {
+      "name": "Tserkovets",
+      "meaning": "«la iglesita» — tserkov «iglesia» + -ets · mazarino"
+    },
+    {
+      "name": "Tumannoye",
+      "meaning": "«la brumosa» — tuman «niebla» + -noye · mazarino"
+    },
+    {
+      "name": "Ulfvik",
+      "meaning": "«la bahía del lobo» — ulf «lobo» + vik «bahía» · ayutano"
+    },
+    {
+      "name": "Uspenka",
+      "meaning": "«la de la dormición» — uspeniye «dormición» + -ka · nataneo litúrgico"
+    },
+    {
+      "name": "Varangard",
+      "meaning": "«la ciudad de los juramentados» — varang «el que ha jurado» + gard «ciudad» · ayutano"
+    },
+    {
+      "name": "Vatnsdal",
+      "meaning": "«el valle del lago» — vatn «lago» + dal «valle» · ayutano"
+    },
+    {
+      "name": "Velikopolye",
+      "meaning": "«el gran campo» — veliky «grande» + polye «campo» · mazarino"
+    },
+    {
+      "name": "Velotsk",
+      "meaning": "«la grande» — veliky «grande» + -otsk «lugar de» · mazarino"
+    },
+    {
+      "name": "Vetrovo",
+      "meaning": "«la ventosa» — veter «viento» + -ovo · mazarino"
+    },
+    {
+      "name": "Volkogorsk",
+      "meaning": "«el monte de los lobos» — volk «lobo» + gora «monte» + -sk · mazarino"
+    },
+    {
+      "name": "Voskresensk",
+      "meaning": "«el de la resurrección» — voskreseniye «resurrección» + -sk · nataneo litúrgico"
+    },
+    {
+      "name": "Vostochny",
+      "meaning": "«el oriental» — vostok «oriente» · mazarino"
+    },
+    {
+      "name": "Vranov",
+      "meaning": "«la del cuervo» — vran «cuervo» + -ov · mazarino"
+    },
+    {
+      "name": "Vysokoye",
+      "meaning": "«la alta» — vysoky «alto» · mazarino"
+    },
+    {
+      "name": "Yarovoye",
+      "meaning": "«la primaveral» — yar «primavera, ardor» + -ovoye · mazarino"
+    },
+    {
+      "name": "Yasnopolye",
+      "meaning": "«el campo claro» — yasny «claro» + polye «campo» · mazarino"
+    },
+    {
+      "name": "Yelovo",
+      "meaning": "«el abetal» — yel «abeto» + -ovo · mazarino"
+    },
+    {
+      "name": "Zalesye",
+      "meaning": "«tras el bosque» — za «tras» + les «bosque» · mazarino"
+    },
+    {
+      "name": "Zapadny",
+      "meaning": "«el occidental» — zapad «occidente» · mazarino"
+    },
+    {
+      "name": "Zarechye",
+      "meaning": "«al otro lado del río» — za «tras» + reka «río» · mazarino"
+    },
+    {
+      "name": "Zarinsk",
+      "meaning": "«el del Zarin» — zarin «rey» + -sk · mazarino"
+    },
+    {
+      "name": "Zelenodol",
+      "meaning": "«el valle verde» — zeleny «verde» + dol «valle» · mazarino"
+    },
+    {
+      "name": "Zhitnovo",
+      "meaning": "«la del centeno» — zhito «centeno» + -ovo · mazarino"
+    },
+    {
+      "name": "Zimogorye",
+      "meaning": "«las colinas del invierno» — zima «invierno» + gorye «colinas» · mazarino"
+    },
+    {
+      "name": "Zlatobor",
+      "meaning": "«el pinar dorado» — zlato «oro» + bor «pinar» · mazarino"
+    },
+    {
+      "name": "Zolotoy",
+      "meaning": "«el dorado» — zoloto «oro» · mazarino"
+    },
+    {
+      "name": "Zubrayli",
+      "meaning": "«los bisontes» — zubr «bisonte» + -ayli · mazarino"
+    },
+    {
+      "name": "Zvonets",
+      "meaning": "«el de las campanas» — zvon «campana» + -ets · mazarino"
+    }
+  ]
+}

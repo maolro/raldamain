@@ -1,0 +1,130 @@
+{
+  "id": "magia_acido",
+  "title": "Acid Magic",
+  "category": "Elementalismo",
+  "draft": true,
+  "image": "magia_acido.jpg",
+  "stats": [],
+  "description": "",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Carisma + Rango.",
+    "<strong>Parada mágica:</strong> Usas esta magia para tiros de parada y salvaciones."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Escupitajo Ácido",
+          "tags": [
+            "Acido",
+            "Ataque"
+          ],
+          "desc": "Provoca Roto I a la armadura del objetivo. Si es detenido con Parada, provocará Roto I al arma del objetivo.",
+          "cost": "1 Acción",
+          "range": "Medium",
+          "damage": "1d6 + CAR",
+          "damage_type": "Ácido",
+          "show_mod": false,
+          "empower": "Ataca a un objetivo adicional."
+        },
+        {
+          "name": "Aliento Tóxico",
+          "tags": [
+            "Acido",
+            "Ataque",
+            "Area"
+          ],
+          "desc": "Provoca Roto I a las armaduras de los afectados.",
+          "damage": "2d6 + CAR",
+          "damage_type": "Ácido",
+          "area": "Cono Pequeño",
+          "cost": "2 Acciones, 1 Chi",
+          "show_mod": false,
+          "empower": "Aumenta el área afectada por un paso y el daño por un dado."
+        },
+        {
+          "name": "Hijo del Pantano",
+          "tags": [
+            "Acido",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Resistencia RANGO+1 al daño Ácido y Necrótico, velocidad de Natación y no te afectan las enfermedades endémicas de los pantanos.",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Ácido, Necrótico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Muro de Ácido",
+          "tags": [
+            "Acido",
+            "Reacción"
+          ],
+          "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo RANGOx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren 1d6 + CAR daño Ácido y Roto I.",
+          "cost": "1 Reacción, 1 Chi",
+          "range": "Medium"
+        },
+        {
+          "name": "Infusión Ácida",
+          "tags": [
+            "Acido",
+            "Pasiva"
+          ],
+          "desc": "Puedes emplear tu modificador de Magia de Ácido para tus tiros de ataque con armas, o aplicar técnicas de armas a ataques de Magia de Ácido. No puede aplicarse a Armas de Fuego.",
+          "empower": "Un ataque de arma provoca 2d6 daño Ácido adicional al impactar. Este daño aumenta por un dado por cada Rango adicional que recibas"
+        },
+        {
+          "name": "Foso Devorador",
+          "tags": [
+            "Acido",
+            "Agarre",
+            "Duradera"
+          ],
+          "desc": "Un objetivo en contacto con el suelo debe tener éxito en un tiro de salvación Físico o queda Enredado y sufre 1d6 + CAR daño Ácido. Puede emplear una acción para repetir el tiro e intentar escapar, pero cada vez que fracase sufrirá el daño de nuevo y se empezará a hundir en el lodo, quedando así Agarrado con un fracaso y Ahogado con tres.",
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medium",
+          "duration": "Focus",
+          "show_mod": true,
+          "empower": "Afecta a un objetivo adicional. Si empoderas dos veces, aumenta el área afectada a un radio corto. ",
+          "area": "Radio Corto"
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": true,
+      "abilities": []
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "abilities": []
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": []
+    }
+  ],
+  "parry": {
+    "name": "Magic Parry",
+    "tag": "Ácido",
+    "against": ""
+  }
+}

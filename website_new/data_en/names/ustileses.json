@@ -1,0 +1,2828 @@
+{
+  "id": "ustileses",
+  "name": "Ustileses",
+  "description": "",
+  "format": "{name} {surname}",
+  "names": [
+    {
+      "name": "Abondio",
+      "gender": "m",
+      "meaning": "«abundante, colmado de bienes» · nataneo"
+    },
+    {
+      "name": "Acrodio",
+      "gender": "m",
+      "meaning": "«el libertador», por el que expulsó a los rakashitas y fundó el Imperio · ustilés"
+    },
+    {
+      "name": "Agatin",
+      "gender": "m",
+      "meaning": "«bueno, de buen corazón» · nataneo"
+    },
+    {
+      "name": "Agil",
+      "gender": "m",
+      "meaning": "«pantera» · temash"
+    },
+    {
+      "name": "Agostin",
+      "gender": "m",
+      "meaning": "«consagrado, venerable» · nataneo"
+    },
+    {
+      "name": "Aitor",
+      "gender": "m",
+      "meaning": "«hijo de buena cuna» · ustal"
+    },
+    {
+      "name": "Albino",
+      "gender": "m",
+      "meaning": "«blanco, luminoso» · nataneo"
+    },
+    {
+      "name": "Alcido",
+      "gender": "m",
+      "meaning": "«vigor, fuerza del brazo» · nataneo"
+    },
+    {
+      "name": "Alexio",
+      "gender": "m",
+      "meaning": "«el que defiende» · nataneo"
+    },
+    {
+      "name": "Alfero",
+      "gender": "m",
+      "meaning": "«el claro, el blanquecino» · nataneo"
+    },
+    {
+      "name": "Amadeo",
+      "gender": "m",
+      "meaning": "«el que ama lo divino» · nataneo"
+    },
+    {
+      "name": "Amastano",
+      "gender": "m",
+      "meaning": "«protector» · temash"
+    },
+    {
+      "name": "Ambrosio",
+      "gender": "m",
+      "meaning": "«inmortal» · nataneo"
+    },
+    {
+      "name": "Amilcaro",
+      "gender": "m",
+      "meaning": "«hermano de Melkhart» · melkhartiano"
+    },
+    {
+      "name": "Amnai",
+      "gender": "m",
+      "meaning": "«jinete» · temash"
+    },
+    {
+      "name": "Ampelo",
+      "gender": "m",
+      "meaning": "«la vid» · nataneo"
+    },
+    {
+      "name": "Anastasio",
+      "gender": "m",
+      "meaning": "«el que se levanta de nuevo» · nataneo"
+    },
+    {
+      "name": "Andreo",
+      "gender": "m",
+      "meaning": "«valiente, varonil» · nataneo"
+    },
+    {
+      "name": "Anir",
+      "gender": "m",
+      "meaning": "«ángel, mensajero de los Eternos» · temash"
+    },
+    {
+      "name": "Antimo",
+      "gender": "m",
+      "meaning": "«florido» · nataneo"
+    },
+    {
+      "name": "Aratar",
+      "gender": "m",
+      "meaning": "«el primogénito», por Áratar, hijo de Feyn · nataneo litúrgico"
+    },
+    {
+      "name": "Arcadio",
+      "gender": "m",
+      "meaning": "«pastor de las tierras altas» · nataneo"
+    },
+    {
+      "name": "Arimio",
+      "gender": "m",
+      "meaning": "«el constructor», por el rey que mandó levantar Trono de Feyn · ustilés"
+    },
+    {
+      "name": "Ariso",
+      "gender": "m",
+      "meaning": "«roble» · ustal"
+    },
+    {
+      "name": "Artemio",
+      "gender": "m",
+      "meaning": "«íntegro, sano» · nataneo"
+    },
+    {
+      "name": "Ascanio",
+      "gender": "m",
+      "meaning": "«el joven» · nataneo"
+    },
+    {
+      "name": "Atalio",
+      "gender": "m",
+      "meaning": "«el que une», por el rey de Elyon que unió su reino al de Deverent · nataneo"
+    },
+    {
+      "name": "Atanasio",
+      "gender": "m",
+      "meaning": "«el que no muere» · nataneo"
+    },
+    {
+      "name": "Aurelio",
+      "gender": "m",
+      "meaning": "«dorado» · nataneo"
+    },
+    {
+      "name": "Avramo",
+      "gender": "m",
+      "meaning": "«padre de muchos pueblos» · melkhartiano"
+    },
+    {
+      "name": "Axil",
+      "gender": "m",
+      "meaning": "«leopardo» · temash"
+    },
+    {
+      "name": "Baltasar",
+      "gender": "m",
+      "meaning": "«que el Señor guarde al rey» · melkhartiano"
+    },
+    {
+      "name": "Barnabe",
+      "gender": "m",
+      "meaning": "«hijo del consuelo» · nataneo"
+    },
+    {
+      "name": "Bartomeo",
+      "gender": "m",
+      "meaning": "«hijo del labrador» · nataneo"
+    },
+    {
+      "name": "Basilio",
+      "gender": "m",
+      "meaning": "«regio» · nataneo"
+    },
+    {
+      "name": "Bastian",
+      "gender": "m",
+      "meaning": "«venerado» · nataneo"
+    },
+    {
+      "name": "Belasco",
+      "gender": "m",
+      "meaning": "«cuervito» · ustal"
+    },
+    {
+      "name": "Blas",
+      "gender": "m",
+      "meaning": "«el de habla torpe» · nataneo"
+    },
+    {
+      "name": "Bodano",
+      "gender": "m",
+      "meaning": "«dado por lo divino» · mazarino"
+    },
+    {
+      "name": "Boleslao",
+      "gender": "m",
+      "meaning": "«el más glorioso» · mazarino"
+    },
+    {
+      "name": "Bonifasio",
+      "gender": "m",
+      "meaning": "«el que obra bien» · nataneo"
+    },
+    {
+      "name": "Borislao",
+      "gender": "m",
+      "meaning": "«gloria en la lucha» · mazarino"
+    },
+    {
+      "name": "Branimiro",
+      "gender": "m",
+      "meaning": "«el que defiende la paz» · mazarino"
+    },
+    {
+      "name": "Caio",
+      "gender": "m",
+      "meaning": "«alegre» · nataneo"
+    },
+    {
+      "name": "Calisto",
+      "gender": "m",
+      "meaning": "«el más bello» · nataneo"
+    },
+    {
+      "name": "Camilo",
+      "gender": "m",
+      "meaning": "«el que sirve en el altar» · nataneo"
+    },
+    {
+      "name": "Casimiro",
+      "gender": "m",
+      "meaning": "«el que proclama la paz» · mazarino"
+    },
+    {
+      "name": "Ciriaco",
+      "gender": "m",
+      "meaning": "«del Señor» · nataneo"
+    },
+    {
+      "name": "Cirilo",
+      "gender": "m",
+      "meaning": "«señorial» · nataneo"
+    },
+    {
+      "name": "Clemente",
+      "gender": "m",
+      "meaning": "«benigno, indulgente» · nataneo"
+    },
+    {
+      "name": "Clodio",
+      "gender": "m",
+      "meaning": "«el que cojea» · nataneo"
+    },
+    {
+      "name": "Cornelio",
+      "gender": "m",
+      "meaning": "«firme como el cuerno» · nataneo"
+    },
+    {
+      "name": "Daliboro",
+      "gender": "m",
+      "meaning": "«el que lucha más allá» · mazarino"
+    },
+    {
+      "name": "Damaso",
+      "gender": "m",
+      "meaning": "«domador de caballos» · nataneo"
+    },
+    {
+      "name": "Damian",
+      "gender": "m",
+      "meaning": "«el que somete» · nataneo"
+    },
+    {
+      "name": "Danilo",
+      "gender": "m",
+      "meaning": "«Elyārān es mi juez» · nataneo"
+    },
+    {
+      "name": "Demetrio",
+      "gender": "m",
+      "meaning": "«consagrado a la tierra» · nataneo"
+    },
+    {
+      "name": "Dequelio",
+      "gender": "m",
+      "meaning": "«el valiente», por Dekélio, que destruyó Melkhart · nataneo"
+    },
+    {
+      "name": "Dobroslao",
+      "gender": "m",
+      "meaning": "«gloria del bien» · mazarino"
+    },
+    {
+      "name": "Domenico",
+      "gender": "m",
+      "meaning": "«del Señor» · nataneo"
+    },
+    {
+      "name": "Donato",
+      "gender": "m",
+      "meaning": "«el dado, regalo del cielo» · nataneo"
+    },
+    {
+      "name": "Durante",
+      "gender": "m",
+      "meaning": "«el que perdura» · ustilés"
+    },
+    {
+      "name": "Eleuteiro",
+      "gender": "m",
+      "meaning": "«libre» · nataneo"
+    },
+    {
+      "name": "Elio",
+      "gender": "m",
+      "meaning": "«sol» · nataneo"
+    },
+    {
+      "name": "Eliodoro",
+      "gender": "m",
+      "meaning": "«don del sol» · nataneo"
+    },
+    {
+      "name": "Eliseo",
+      "gender": "m",
+      "meaning": "«Elyārān es salvación» · nataneo litúrgico"
+    },
+    {
+      "name": "Elnatan",
+      "gender": "m",
+      "meaning": "«don de Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Elpidio",
+      "gender": "m",
+      "meaning": "«esperanza» · nataneo"
+    },
+    {
+      "name": "Emiliano",
+      "gender": "m",
+      "meaning": "«el que se esfuerza» · nataneo"
+    },
+    {
+      "name": "Eneco",
+      "gender": "m",
+      "meaning": "«mi pequeño» · ustal"
+    },
+    {
+      "name": "Estanislao",
+      "gender": "m",
+      "meaning": "«firme en la gloria» · mazarino"
+    },
+    {
+      "name": "Eulogio",
+      "gender": "m",
+      "meaning": "«el que habla bien» · nataneo"
+    },
+    {
+      "name": "Evaristo",
+      "gender": "m",
+      "meaning": "«el excelente» · nataneo"
+    },
+    {
+      "name": "Fabian",
+      "gender": "m",
+      "meaning": "«labrador de habas» · nataneo"
+    },
+    {
+      "name": "Felix",
+      "gender": "m",
+      "meaning": "«feliz, fecundo» · nataneo"
+    },
+    {
+      "name": "Fileon",
+      "gender": "m",
+      "meaning": "«el que ama», por el emperador Fileon · nataneo"
+    },
+    {
+      "name": "Filipo",
+      "gender": "m",
+      "meaning": "«amigo de los caballos» · nataneo"
+    },
+    {
+      "name": "Flaminio",
+      "gender": "m",
+      "meaning": "«sacerdote del fuego» · nataneo"
+    },
+    {
+      "name": "Flavio",
+      "gender": "m",
+      "meaning": "«rubio, dorado» · nataneo"
+    },
+    {
+      "name": "Florin",
+      "gender": "m",
+      "meaning": "«floreciente» · nataneo"
+    },
+    {
+      "name": "Fulvio",
+      "gender": "m",
+      "meaning": "«rojizo» · nataneo"
+    },
+    {
+      "name": "Gabinio",
+      "gender": "m",
+      "meaning": "«el de la vieja ciudad de Gabia» · nataneo"
+    },
+    {
+      "name": "Gabrel",
+      "gender": "m",
+      "meaning": "«Elyārān es mi fuerza» · nataneo"
+    },
+    {
+      "name": "Gaizo",
+      "gender": "m",
+      "meaning": "«salvación» · ustal"
+    },
+    {
+      "name": "Galeaso",
+      "gender": "m",
+      "meaning": "«el del yelmo» · nataneo"
+    },
+    {
+      "name": "Garsio",
+      "gender": "m",
+      "meaning": "«oso» · ustal"
+    },
+    {
+      "name": "Gaspar",
+      "gender": "m",
+      "meaning": "«guardián del tesoro» · rakashita"
+    },
+    {
+      "name": "Gennaro",
+      "gender": "m",
+      "meaning": "«el del umbral del año» · nataneo"
+    },
+    {
+      "name": "Gerasimo",
+      "gender": "m",
+      "meaning": "«venerable» · nataneo"
+    },
+    {
+      "name": "Gervasio",
+      "gender": "m",
+      "meaning": "«el lancero» · nataneo"
+    },
+    {
+      "name": "Gianni",
+      "gender": "m",
+      "meaning": "«dios es bondadoso» · nataneo litúrgico"
+    },
+    {
+      "name": "Girolamo",
+      "gender": "m",
+      "meaning": "«nombre sagrado» · nataneo"
+    },
+    {
+      "name": "Gregorio",
+      "gender": "m",
+      "meaning": "«el que vela» · nataneo"
+    },
+    {
+      "name": "Heraclio",
+      "gender": "m",
+      "meaning": "«gloria de la reina del cielo» · nataneo"
+    },
+    {
+      "name": "Hilario",
+      "gender": "m",
+      "meaning": "«alegre» · nataneo"
+    },
+    {
+      "name": "Honorio",
+      "gender": "m",
+      "meaning": "«honra» · nataneo"
+    },
+    {
+      "name": "Horacio",
+      "gender": "m",
+      "meaning": "«nacido en buena hora» · nataneo"
+    },
+    {
+      "name": "Iago",
+      "gender": "m",
+      "meaning": "«el que sigue los pasos» · ustal"
+    },
+    {
+      "name": "Ibaio",
+      "gender": "m",
+      "meaning": "«río» · ustal"
+    },
+    {
+      "name": "Idiro",
+      "gender": "m",
+      "meaning": "«el que vive» · temash"
+    },
+    {
+      "name": "Ignacio",
+      "gender": "m",
+      "meaning": "«ardiente» · nataneo"
+    },
+    {
+      "name": "Indalecio",
+      "gender": "m",
+      "meaning": "«el fuerte» · ustal"
+    },
+    {
+      "name": "Ireneo",
+      "gender": "m",
+      "meaning": "«pacífico» · nataneo"
+    },
+    {
+      "name": "Isidro",
+      "gender": "m",
+      "meaning": "«don de la señora» · nataneo"
+    },
+    {
+      "name": "Ismael",
+      "gender": "m",
+      "meaning": "«Elyārān escucha» · nataneo"
+    },
+    {
+      "name": "Jacomo",
+      "gender": "m",
+      "meaning": "«el que sigue los pasos» · nataneo litúrgico"
+    },
+    {
+      "name": "Jairo",
+      "gender": "m",
+      "meaning": "«él ilumina» · nataneo litúrgico"
+    },
+    {
+      "name": "Jaromiro",
+      "gender": "m",
+      "meaning": "«paz ardiente» · mazarino"
+    },
+    {
+      "name": "Jimeno",
+      "gender": "m",
+      "meaning": "«el que escucha» · ustal"
+    },
+    {
+      "name": "Joaquin",
+      "gender": "m",
+      "meaning": "«dios afirma» · nataneo litúrgico"
+    },
+    {
+      "name": "Josue",
+      "gender": "m",
+      "meaning": "«dios salva» · nataneo litúrgico"
+    },
+    {
+      "name": "Julian",
+      "gender": "m",
+      "meaning": "«del linaje de Julio» · nataneo"
+    },
+    {
+      "name": "Justino",
+      "gender": "m",
+      "meaning": "«justo» · nataneo"
+    },
+    {
+      "name": "Kelsar",
+      "gender": "m",
+      "meaning": "«el del pelo largo» · mazarino"
+    },
+    {
+      "name": "Ladislao",
+      "gender": "m",
+      "meaning": "«el que gobierna con gloria» · mazarino"
+    },
+    {
+      "name": "Leonel",
+      "gender": "m",
+      "meaning": "«leoncillo» · nataneo"
+    },
+    {
+      "name": "Liandro",
+      "gender": "m",
+      "meaning": "«hombre león» · nataneo"
+    },
+    {
+      "name": "Lisandro",
+      "gender": "m",
+      "meaning": "«el que libera a los hombres» · nataneo"
+    },
+    {
+      "name": "Livio",
+      "gender": "m",
+      "meaning": "«pálido» · nataneo"
+    },
+    {
+      "name": "Loreano",
+      "gender": "m",
+      "meaning": "«coronado de laurel» · nataneo"
+    },
+    {
+      "name": "Lorenzo",
+      "gender": "m",
+      "meaning": "«de la ciudad de los laureles» · nataneo"
+    },
+    {
+      "name": "Lubomiro",
+      "gender": "m",
+      "meaning": "«el que ama la paz» · mazarino"
+    },
+    {
+      "name": "Lucian",
+      "gender": "m",
+      "meaning": "«luminoso» · nataneo"
+    },
+    {
+      "name": "Marcedo",
+      "gender": "m",
+      "meaning": "«hombre de guerra» · nataneo"
+    },
+    {
+      "name": "Masino",
+      "gender": "m",
+      "meaning": "«su señor» · temash"
+    },
+    {
+      "name": "Maximiano",
+      "gender": "m",
+      "meaning": "«el más grande» · nataneo"
+    },
+    {
+      "name": "Mazig",
+      "gender": "m",
+      "meaning": "«hombre libre» · temash"
+    },
+    {
+      "name": "Miroslao",
+      "gender": "m",
+      "meaning": "«gloria de la paz» · mazarino"
+    },
+    {
+      "name": "Narciso",
+      "gender": "m",
+      "meaning": "«el que adormece» · nataneo"
+    },
+    {
+      "name": "Nicanor",
+      "gender": "m",
+      "meaning": "«el que vence a los hombres» · nataneo"
+    },
+    {
+      "name": "Nicasio",
+      "gender": "m",
+      "meaning": "«victorioso» · nataneo"
+    },
+    {
+      "name": "Nicolo",
+      "gender": "m",
+      "meaning": "«victoria del pueblo» · nataneo"
+    },
+    {
+      "name": "Octavio",
+      "gender": "m",
+      "meaning": "«el octavo hijo» · nataneo"
+    },
+    {
+      "name": "Odeio",
+      "gender": "m",
+      "meaning": "«nube» · ustal"
+    },
+    {
+      "name": "Oiano",
+      "gender": "m",
+      "meaning": "«bosque» · ustal"
+    },
+    {
+      "name": "Orduño",
+      "gender": "m",
+      "meaning": "«afortunado» · ustal"
+    },
+    {
+      "name": "Otson",
+      "gender": "m",
+      "meaning": "«lobo» · ustal"
+    },
+    {
+      "name": "Pasqual",
+      "gender": "m",
+      "meaning": "«del paso» · ustal"
+    },
+    {
+      "name": "Pelagio",
+      "gender": "m",
+      "meaning": "«hombre del mar» · nataneo"
+    },
+    {
+      "name": "Pietro",
+      "gender": "m",
+      "meaning": "«piedra» · nataneo"
+    },
+    {
+      "name": "Plinio",
+      "gender": "m",
+      "meaning": "«colmado» · nataneo"
+    },
+    {
+      "name": "Porfirio",
+      "gender": "m",
+      "meaning": "«vestido de púrpura» · nataneo"
+    },
+    {
+      "name": "Quintin",
+      "gender": "m",
+      "meaning": "«el quinto hijo» · nataneo"
+    },
+    {
+      "name": "Radomiro",
+      "gender": "m",
+      "meaning": "«alegría de la paz» · mazarino"
+    },
+    {
+      "name": "Radoslao",
+      "gender": "m",
+      "meaning": "«gloria alegre» · mazarino"
+    },
+    {
+      "name": "Rafanel",
+      "gender": "m",
+      "meaning": "«Elyārān sana» · nataneo litúrgico"
+    },
+    {
+      "name": "Regulo",
+      "gender": "m",
+      "meaning": "«pequeño rey» · nataneo"
+    },
+    {
+      "name": "Remigio",
+      "gender": "m",
+      "meaning": "«remero» · nataneo"
+    },
+    {
+      "name": "Samuel",
+      "gender": "m",
+      "meaning": "«escuchado por Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Sancho",
+      "gender": "m",
+      "meaning": "«santo» · ustal"
+    },
+    {
+      "name": "Servando",
+      "gender": "m",
+      "meaning": "«el que guarda» · nataneo"
+    },
+    {
+      "name": "Stepano",
+      "gender": "m",
+      "meaning": "«corona» · nataneo"
+    },
+    {
+      "name": "Talmando",
+      "gender": "m",
+      "meaning": "«el liberador» · nataneo litúrgico"
+    },
+    {
+      "name": "Teodomiro",
+      "gender": "m",
+      "meaning": "«paz divina» · nataneo y mazarino"
+    },
+    {
+      "name": "Teodoro",
+      "gender": "m",
+      "meaning": "«don de lo divino» · nataneo"
+    },
+    {
+      "name": "Teodoxio",
+      "gender": "m",
+      "meaning": "«don de lo divino» · nataneo"
+    },
+    {
+      "name": "Timoteo",
+      "gender": "m",
+      "meaning": "«el que honra lo divino» · nataneo"
+    },
+    {
+      "name": "Toribio",
+      "gender": "m",
+      "meaning": "«bullicioso» · nataneo"
+    },
+    {
+      "name": "Tulio",
+      "gender": "m",
+      "meaning": "«el que se eleva» · nataneo"
+    },
+    {
+      "name": "Unaio",
+      "gender": "m",
+      "meaning": "«pastor de vacas» · ustal"
+    },
+    {
+      "name": "Valentin",
+      "gender": "m",
+      "meaning": "«valeroso» · nataneo"
+    },
+    {
+      "name": "Valerio",
+      "gender": "m",
+      "meaning": "«el que vale» · nataneo"
+    },
+    {
+      "name": "Vardel",
+      "gender": "m",
+      "meaning": "«el caballero» · ustal"
+    },
+    {
+      "name": "Variago",
+      "gender": "m",
+      "meaning": "«compañero jurado» · mazarino"
+    },
+    {
+      "name": "Velimiro",
+      "gender": "m",
+      "meaning": "«gran paz» · mazarino"
+    },
+    {
+      "name": "Veliriano",
+      "gender": "m",
+      "meaning": "«el primero» · nataneo"
+    },
+    {
+      "name": "Venceslao",
+      "gender": "m",
+      "meaning": "«más gloria» · mazarino"
+    },
+    {
+      "name": "Virgilio",
+      "gender": "m",
+      "meaning": "«el que florece» · nataneo"
+    },
+    {
+      "name": "Vito",
+      "gender": "m",
+      "meaning": "«vida» · nataneo"
+    },
+    {
+      "name": "Vitor",
+      "gender": "m",
+      "meaning": "«vencedor» · nataneo"
+    },
+    {
+      "name": "Vlademiro",
+      "gender": "m",
+      "meaning": "«señor de la paz» · mazarino"
+    },
+    {
+      "name": "Zacarias",
+      "gender": "m",
+      "meaning": "«Elyārān recuerda» · nataneo litúrgico"
+    },
+    {
+      "name": "Zarino",
+      "gender": "m",
+      "meaning": "«el señor» · mazarino"
+    },
+    {
+      "name": "Zorzo",
+      "gender": "m",
+      "meaning": "«labrador» · nataneo"
+    },
+    {
+      "name": "Agata",
+      "gender": "f",
+      "meaning": "«buena» · nataneo"
+    },
+    {
+      "name": "Agostina",
+      "gender": "f",
+      "meaning": "«consagrada» · nataneo"
+    },
+    {
+      "name": "Aizea",
+      "gender": "f",
+      "meaning": "«viento» · ustal"
+    },
+    {
+      "name": "Alaia",
+      "gender": "f",
+      "meaning": "«alegre» · ustal"
+    },
+    {
+      "name": "Amaia",
+      "gender": "f",
+      "meaning": "«el fin, el cumplimiento» · ustal"
+    },
+    {
+      "name": "Amara",
+      "gender": "f",
+      "meaning": "«la que no se marchita» · nataneo"
+    },
+    {
+      "name": "Aminta",
+      "gender": "f",
+      "meaning": "«protectora» · nataneo"
+    },
+    {
+      "name": "Andreia",
+      "gender": "f",
+      "meaning": "«valiente» · nataneo"
+    },
+    {
+      "name": "Apolina",
+      "gender": "f",
+      "meaning": "«la del sol» · nataneo"
+    },
+    {
+      "name": "Argina",
+      "gender": "f",
+      "meaning": "«luz» · ustal"
+    },
+    {
+      "name": "Arselia",
+      "gender": "f",
+      "meaning": "«cofrecillo, tesoro» · nataneo"
+    },
+    {
+      "name": "Avelina",
+      "gender": "f",
+      "meaning": "«avellana» · nataneo"
+    },
+    {
+      "name": "Betania",
+      "gender": "f",
+      "meaning": "«casa de la aflicción» · nataneo litúrgico"
+    },
+    {
+      "name": "Bogdana",
+      "gender": "f",
+      "meaning": "«dada por lo divino» · mazarino"
+    },
+    {
+      "name": "Calista",
+      "gender": "f",
+      "meaning": "«la más bella» · nataneo"
+    },
+    {
+      "name": "Candela",
+      "gender": "f",
+      "meaning": "«luz pequeña» · ustilés"
+    },
+    {
+      "name": "Carmela",
+      "gender": "f",
+      "meaning": "«jardín, viña» · nataneo litúrgico"
+    },
+    {
+      "name": "Carmina",
+      "gender": "f",
+      "meaning": "«canción» · nataneo"
+    },
+    {
+      "name": "Catarina",
+      "gender": "f",
+      "meaning": "«pura» · nataneo"
+    },
+    {
+      "name": "Cipriana",
+      "gender": "f",
+      "meaning": "«la de la isla del cobre» · nataneo"
+    },
+    {
+      "name": "Clarisa",
+      "gender": "f",
+      "meaning": "«clara, ilustre» · nataneo"
+    },
+    {
+      "name": "Clementina",
+      "gender": "f",
+      "meaning": "«benigna» · nataneo"
+    },
+    {
+      "name": "Clodia",
+      "gender": "f",
+      "meaning": "«del linaje de los Clodios» · nataneo"
+    },
+    {
+      "name": "Concordia",
+      "gender": "f",
+      "meaning": "«armonía entre diferencias» · ustilés"
+    },
+    {
+      "name": "Cornelia",
+      "gender": "f",
+      "meaning": "«firme como el cuerno» · nataneo"
+    },
+    {
+      "name": "Costanza",
+      "gender": "f",
+      "meaning": "«constante» · nataneo"
+    },
+    {
+      "name": "Cresensa",
+      "gender": "f",
+      "meaning": "«la que crece» · nataneo"
+    },
+    {
+      "name": "Dafne",
+      "gender": "f",
+      "meaning": "«laurel» · nataneo"
+    },
+    {
+      "name": "Dalia",
+      "gender": "f",
+      "meaning": "«flor del sur» · ustilés"
+    },
+    {
+      "name": "Diana",
+      "gender": "f",
+      "meaning": "«la luminosa» · nataneo"
+    },
+    {
+      "name": "Dihia",
+      "gender": "f",
+      "meaning": "«la bella» · temash"
+    },
+    {
+      "name": "Dobrava",
+      "gender": "f",
+      "meaning": "«la buena» · mazarino"
+    },
+    {
+      "name": "Dorotea",
+      "gender": "f",
+      "meaning": "«don de lo divino» · nataneo"
+    },
+    {
+      "name": "Elena",
+      "gender": "f",
+      "meaning": "«antorcha» · nataneo"
+    },
+    {
+      "name": "Elia",
+      "gender": "f",
+      "meaning": "«luz del sol» · nataneo"
+    },
+    {
+      "name": "Elisa",
+      "gender": "f",
+      "meaning": "«juramento de Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Elurna",
+      "gender": "f",
+      "meaning": "«nieve» · ustal"
+    },
+    {
+      "name": "Emilia",
+      "gender": "f",
+      "meaning": "«la que se esfuerza» · nataneo"
+    },
+    {
+      "name": "Enara",
+      "gender": "f",
+      "meaning": "«golondrina» · ustal"
+    },
+    {
+      "name": "Ercilia",
+      "gender": "f",
+      "meaning": "«esforzada» · nataneo"
+    },
+    {
+      "name": "Erminia",
+      "gender": "f",
+      "meaning": "«consagrada al mensajero» · nataneo"
+    },
+    {
+      "name": "Estera",
+      "gender": "f",
+      "meaning": "«estrella» · nataneo"
+    },
+    {
+      "name": "Estevana",
+      "gender": "f",
+      "meaning": "«coronada» · nataneo"
+    },
+    {
+      "name": "Eufemia",
+      "gender": "f",
+      "meaning": "«la de buena fama» · nataneo"
+    },
+    {
+      "name": "Evarista",
+      "gender": "f",
+      "meaning": "«excelente» · nataneo"
+    },
+    {
+      "name": "Evelia",
+      "gender": "f",
+      "meaning": "«la que da vida» · nataneo litúrgico"
+    },
+    {
+      "name": "Felicia",
+      "gender": "f",
+      "meaning": "«feliz» · nataneo"
+    },
+    {
+      "name": "Fidelia",
+      "gender": "f",
+      "meaning": "«fiel» · nataneo"
+    },
+    {
+      "name": "Flavia",
+      "gender": "f",
+      "meaning": "«dorada» · nataneo"
+    },
+    {
+      "name": "Florentina",
+      "gender": "f",
+      "meaning": "«floreciente» · nataneo"
+    },
+    {
+      "name": "Garbina",
+      "gender": "f",
+      "meaning": "«pura» · ustal"
+    },
+    {
+      "name": "Gloria",
+      "gender": "f",
+      "meaning": "«gloria» · ustilés"
+    },
+    {
+      "name": "Graciela",
+      "gender": "f",
+      "meaning": "«graciosa» · nataneo"
+    },
+    {
+      "name": "Hilaria",
+      "gender": "f",
+      "meaning": "«alegre» · nataneo"
+    },
+    {
+      "name": "Hipolita",
+      "gender": "f",
+      "meaning": "«la que suelta los caballos» · nataneo"
+    },
+    {
+      "name": "Iliana",
+      "gender": "f",
+      "meaning": "«luz del sol» · nataneo"
+    },
+    {
+      "name": "Iraida",
+      "gender": "f",
+      "meaning": "«heroica» · nataneo"
+    },
+    {
+      "name": "Irene",
+      "gender": "f",
+      "meaning": "«paz» · nataneo"
+    },
+    {
+      "name": "Isabel",
+      "gender": "f",
+      "meaning": "«juramento de Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Isidora",
+      "gender": "f",
+      "meaning": "«don de la diosa» · nataneo"
+    },
+    {
+      "name": "Itria",
+      "gender": "f",
+      "meaning": "«estrella» · temash"
+    },
+    {
+      "name": "Jacinta",
+      "gender": "f",
+      "meaning": "«flor de jacinto» · nataneo"
+    },
+    {
+      "name": "Jimena",
+      "gender": "f",
+      "meaning": "«la que escucha» · ustal"
+    },
+    {
+      "name": "Juana",
+      "gender": "f",
+      "meaning": "«Elyārān es misericordioso» · nataneo litúrgico"
+    },
+    {
+      "name": "Judit",
+      "gender": "f",
+      "meaning": "«la alabada» · nataneo litúrgico"
+    },
+    {
+      "name": "Juliana",
+      "gender": "f",
+      "meaning": "«del linaje de Julio» · nataneo"
+    },
+    {
+      "name": "Lara",
+      "gender": "f",
+      "meaning": "«protectora del hogar» · nataneo"
+    },
+    {
+      "name": "Leire",
+      "gender": "f",
+      "meaning": "«nombre de un santuario ustal» · ustal"
+    },
+    {
+      "name": "Letisia",
+      "gender": "f",
+      "meaning": "«alegría» · nataneo"
+    },
+    {
+      "name": "Liliana",
+      "gender": "f",
+      "meaning": "«lirio» · nataneo"
+    },
+    {
+      "name": "Lisandra",
+      "gender": "f",
+      "meaning": "«la que libera» · nataneo"
+    },
+    {
+      "name": "Liuba",
+      "gender": "f",
+      "meaning": "«amor» · mazarino"
+    },
+    {
+      "name": "Lorea",
+      "gender": "f",
+      "meaning": "«flor» · ustal"
+    },
+    {
+      "name": "Luciana",
+      "gender": "f",
+      "meaning": "«luminosa» · nataneo"
+    },
+    {
+      "name": "Lucila",
+      "gender": "f",
+      "meaning": "«lucecita» · nataneo"
+    },
+    {
+      "name": "Ludmila",
+      "gender": "f",
+      "meaning": "«querida del pueblo» · mazarino"
+    },
+    {
+      "name": "Marcia",
+      "gender": "f",
+      "meaning": "«guerrera» · nataneo"
+    },
+    {
+      "name": "Marina",
+      "gender": "f",
+      "meaning": "«la del mar» · nataneo"
+    },
+    {
+      "name": "Melisa",
+      "gender": "f",
+      "meaning": "«abeja» · nataneo"
+    },
+    {
+      "name": "Milena",
+      "gender": "f",
+      "meaning": "«querida» · mazarino"
+    },
+    {
+      "name": "Mireia",
+      "gender": "f",
+      "meaning": "«admirable» · nataneo"
+    },
+    {
+      "name": "Misreya",
+      "gender": "f",
+      "meaning": "«la sacerdotisa» · nataneo litúrgico"
+    },
+    {
+      "name": "Monica",
+      "gender": "f",
+      "meaning": "«la solitaria» · nataneo"
+    },
+    {
+      "name": "Naiara",
+      "gender": "f",
+      "meaning": "«la de entre las aguas» · ustal"
+    },
+    {
+      "name": "Natalia",
+      "gender": "f",
+      "meaning": "«natal» · mazarino"
+    },
+    {
+      "name": "Octavia",
+      "gender": "f",
+      "meaning": "«la octava hija» · nataneo"
+    },
+    {
+      "name": "Oiana",
+      "gender": "f",
+      "meaning": "«selva» · ustal"
+    },
+    {
+      "name": "Olivia",
+      "gender": "f",
+      "meaning": "«olivo» · nataneo"
+    },
+    {
+      "name": "Orelia",
+      "gender": "f",
+      "meaning": "«dorada» · nataneo"
+    },
+    {
+      "name": "Ortensia",
+      "gender": "f",
+      "meaning": "«del huerto» · nataneo"
+    },
+    {
+      "name": "Otalia",
+      "gender": "f",
+      "meaning": "«la que habla bien» · nataneo"
+    },
+    {
+      "name": "Patricia",
+      "gender": "f",
+      "meaning": "«noble, de los padres» · nataneo"
+    },
+    {
+      "name": "Petronela",
+      "gender": "f",
+      "meaning": "«firme como la piedra» · nataneo"
+    },
+    {
+      "name": "Polina",
+      "gender": "f",
+      "meaning": "«pequeña» · mazarino"
+    },
+    {
+      "name": "Radmila",
+      "gender": "f",
+      "meaning": "«alegre y querida» · mazarino"
+    },
+    {
+      "name": "Rebeca",
+      "gender": "f",
+      "meaning": "«lazo» · nataneo litúrgico"
+    },
+    {
+      "name": "Regina",
+      "gender": "f",
+      "meaning": "«reina» · nataneo"
+    },
+    {
+      "name": "Renata",
+      "gender": "f",
+      "meaning": "«renacida» · nataneo"
+    },
+    {
+      "name": "Rosalinda",
+      "gender": "f",
+      "meaning": "«rosa hermosa» · ustilés"
+    },
+    {
+      "name": "Sabrina",
+      "gender": "f",
+      "meaning": "«la del río» · nataneo"
+    },
+    {
+      "name": "Sairena",
+      "gender": "f",
+      "meaning": "«tranquila» · ustilés"
+    },
+    {
+      "name": "Sandra",
+      "gender": "f",
+      "meaning": "«defensora» · nataneo"
+    },
+    {
+      "name": "Selena",
+      "gender": "f",
+      "meaning": "«luna» · nataneo"
+    },
+    {
+      "name": "Selina",
+      "gender": "f",
+      "meaning": "«celestial» · nataneo"
+    },
+    {
+      "name": "Sera",
+      "gender": "f",
+      "meaning": "«la esposa» · nataneo litúrgico"
+    },
+    {
+      "name": "Serafina",
+      "gender": "f",
+      "meaning": "«ardiente» · nataneo litúrgico"
+    },
+    {
+      "name": "Tafsut",
+      "gender": "f",
+      "meaning": "«primavera» · temash"
+    },
+    {
+      "name": "Tatiana",
+      "gender": "f",
+      "meaning": "«del linaje de Tacio» · mazarino"
+    },
+    {
+      "name": "Teodora",
+      "gender": "f",
+      "meaning": "«don de lo divino» · nataneo"
+    },
+    {
+      "name": "Teresa",
+      "gender": "f",
+      "meaning": "«la que cosecha» · nataneo"
+    },
+    {
+      "name": "Tilelia",
+      "gender": "f",
+      "meaning": "«libertad» · temash"
+    },
+    {
+      "name": "Tinina",
+      "gender": "f",
+      "meaning": "«la de las tiendas» · temash"
+    },
+    {
+      "name": "Tiziri",
+      "gender": "f",
+      "meaning": "«luz de luna» · temash"
+    },
+    {
+      "name": "Usue",
+      "gender": "f",
+      "meaning": "«paloma» · ustal"
+    },
+    {
+      "name": "Valeria",
+      "gender": "f",
+      "meaning": "«la valerosa» · nataneo"
+    },
+    {
+      "name": "Vesna",
+      "gender": "f",
+      "meaning": "«primavera» · mazarino"
+    },
+    {
+      "name": "Victoria",
+      "gender": "f",
+      "meaning": "«victoria» · nataneo"
+    },
+    {
+      "name": "Viviana",
+      "gender": "f",
+      "meaning": "«viva» · nataneo"
+    },
+    {
+      "name": "Zlata",
+      "gender": "f",
+      "meaning": "«dorada» · mazarino"
+    },
+    {
+      "name": "Zorza",
+      "gender": "f",
+      "meaning": "«labradora» · ustal"
+    }
+  ],
+  "surnames": [
+    {
+      "name": "Abadeli",
+      "meaning": "«los de la abadía pequeña» · ustilés"
+    },
+    {
+      "name": "Abat",
+      "meaning": "«el abad» · ustilés"
+    },
+    {
+      "name": "Abatangelo",
+      "meaning": "«abad y ángel» · ustilés"
+    },
+    {
+      "name": "Acardi",
+      "meaning": "«los tercos» · ustilés"
+    },
+    {
+      "name": "Acorso",
+      "meaning": "«el que acudió en socorro» · ustilés"
+    },
+    {
+      "name": "Agamastan",
+      "meaning": "«el hijo de Amastan» · temash"
+    },
+    {
+      "name": "Agatini",
+      "meaning": "«los de Agatino» · ustilés"
+    },
+    {
+      "name": "Agidir",
+      "meaning": "«el hijo de Idir» · temash"
+    },
+    {
+      "name": "Agneli",
+      "meaning": "«los corderos» · ustilés"
+    },
+    {
+      "name": "Agostinis",
+      "meaning": "«hijo de Agostin» · ustilés"
+    },
+    {
+      "name": "Aguiar",
+      "meaning": "«nido de águilas» · ustilés"
+    },
+    {
+      "name": "Alamila",
+      "meaning": "«la pequeña alameda» · ustilés"
+    },
+    {
+      "name": "Albanesi",
+      "meaning": "«los del monte blanco» · ustilés"
+    },
+    {
+      "name": "Albarado",
+      "meaning": "«la tierra albar, blanquecina» · ustilés"
+    },
+    {
+      "name": "Albori",
+      "meaning": "«los de la primera luz» · ustilés"
+    },
+    {
+      "name": "Aldesi",
+      "meaning": "«los de las alturas» · ustilés"
+    },
+    {
+      "name": "Alinari",
+      "meaning": "«los alados» · ustilés"
+    },
+    {
+      "name": "Almeida",
+      "meaning": "«la llanura alta» · ustilés"
+    },
+    {
+      "name": "Altoviti",
+      "meaning": "«los de las vides altas» · ustilés"
+    },
+    {
+      "name": "Amador",
+      "meaning": "«el que ama» · ustilés"
+    },
+    {
+      "name": "Amantea",
+      "meaning": "«la amada» · ustilés"
+    },
+    {
+      "name": "Ambrosis",
+      "meaning": "«hijo de Ambrosio» · ustilés"
+    },
+    {
+      "name": "Andrade",
+      "meaning": "«el bosque viejo» · ustal"
+    },
+    {
+      "name": "Anzoli",
+      "meaning": "«los angelitos» · ustilés"
+    },
+    {
+      "name": "Araldi",
+      "meaning": "«los heraldos» · ustilés"
+    },
+    {
+      "name": "Araúxo",
+      "meaning": "«la tierra de arados» · ustilés"
+    },
+    {
+      "name": "Ardelan",
+      "meaning": "«el de más allá del bosque» · ustal"
+    },
+    {
+      "name": "Ardovin",
+      "meaning": "«los del vino ardiente» · ustilés"
+    },
+    {
+      "name": "Arias",
+      "meaning": "«los de las eras» · ustilés"
+    },
+    {
+      "name": "Arriola",
+      "meaning": "«el pedregal» · ustal"
+    },
+    {
+      "name": "Arze",
+      "meaning": "«el arce» · ustilés"
+    },
+    {
+      "name": "Ascanis",
+      "meaning": "«hijo de Ascanio» · ustilés"
+    },
+    {
+      "name": "Avelis",
+      "meaning": "«hijo de Avel» · ustilés"
+    },
+    {
+      "name": "Barbeiri",
+      "meaning": "«los barberos» · ustilés"
+    },
+    {
+      "name": "Barnabeis",
+      "meaning": "«hijo de Barnabe» · ustilés"
+    },
+    {
+      "name": "Barseti",
+      "meaning": "«los de la barca pequeña» · ustilés"
+    },
+    {
+      "name": "Becari",
+      "meaning": "«los carniceros» · ustilés"
+    },
+    {
+      "name": "Belascis",
+      "meaning": "«hijo de Belasco» · ustilés"
+    },
+    {
+      "name": "Belasco",
+      "meaning": "«el cuervito» · ustal"
+    },
+    {
+      "name": "Belmonte",
+      "meaning": "«el monte hermoso» · ustilés"
+    },
+    {
+      "name": "Belon",
+      "meaning": "«el hermoso» · ustilés"
+    },
+    {
+      "name": "Benedeti",
+      "meaning": "«los bendecidos» · ustilés"
+    },
+    {
+      "name": "Benigni",
+      "meaning": "«el buenecito» · ustilés"
+    },
+    {
+      "name": "Bodanescis",
+      "meaning": "«hijo de Bodano» · mazarino"
+    },
+    {
+      "name": "Boleslais",
+      "meaning": "«hijo de Boleslao» · ustilés"
+    },
+    {
+      "name": "Borghi",
+      "meaning": "«los del arrabal» · ustilés"
+    },
+    {
+      "name": "Borgino",
+      "meaning": "«el del arrabal pequeño» · ustilés"
+    },
+    {
+      "name": "Branimiris",
+      "meaning": "«hijo de Branimiro» · ustilés"
+    },
+    {
+      "name": "Breda",
+      "meaning": "«la llanura húmeda» · ustilés"
+    },
+    {
+      "name": "Cabreira",
+      "meaning": "«el lugar de las cabras» · ustilés"
+    },
+    {
+      "name": "Caivani",
+      "meaning": "«el del campo hondo» · ustilés"
+    },
+    {
+      "name": "Calandri",
+      "meaning": "«las alondras» · ustilés"
+    },
+    {
+      "name": "Calderon",
+      "meaning": "«el calderero» · ustilés"
+    },
+    {
+      "name": "Caligaris",
+      "meaning": "«los zapateros» · ustilés"
+    },
+    {
+      "name": "Camatxo",
+      "meaning": "«el cojo» · ustal"
+    },
+    {
+      "name": "Caputo",
+      "meaning": "«el cabezón» · ustilés"
+    },
+    {
+      "name": "Cardenas",
+      "meaning": "«la tierra de cardos» · ustilés"
+    },
+    {
+      "name": "Cardoso",
+      "meaning": "«el cardizal» · ustilés"
+    },
+    {
+      "name": "Carlevaro",
+      "meaning": "«el del carnaval» · ustilés"
+    },
+    {
+      "name": "Carmona",
+      "meaning": "«la del jardín» · ustilés"
+    },
+    {
+      "name": "Carrilo",
+      "meaning": "«los arrieros» · ustilés"
+    },
+    {
+      "name": "Caruso",
+      "meaning": "«el rapado» · ustilés"
+    },
+    {
+      "name": "Carvallo",
+      "meaning": "«el robledal» · ustilés"
+    },
+    {
+      "name": "Casales",
+      "meaning": "«los caseríos» · ustilés"
+    },
+    {
+      "name": "Ciprianis",
+      "meaning": "«hijo de Cipriano» · ustilés"
+    },
+    {
+      "name": "Clemente",
+      "meaning": "«el clemente» · ustilés"
+    },
+    {
+      "name": "Cremona",
+      "meaning": "«la colina quemada» · ustilés"
+    },
+    {
+      "name": "Crespo",
+      "meaning": "«el de pelo rizado» · ustilés"
+    },
+    {
+      "name": "Cuelar",
+      "meaning": "«el collado» · ustilés"
+    },
+    {
+      "name": "Damianis",
+      "meaning": "«los hijos de Damian» · ustilés"
+    },
+    {
+      "name": "Delgado",
+      "meaning": "«el flaco» · ustilés"
+    },
+    {
+      "name": "Durante",
+      "meaning": "«el que perdura» · ustilés"
+    },
+    {
+      "name": "Elisondo",
+      "meaning": "«junto a la iglesia» · ustal"
+    },
+    {
+      "name": "Escamila",
+      "meaning": "«la escalerilla» · ustilés"
+    },
+    {
+      "name": "Esposito",
+      "meaning": "«el expósito» · ustilés"
+    },
+    {
+      "name": "Estrada",
+      "meaning": "«el camino» · ustilés"
+    },
+    {
+      "name": "Etxeberri",
+      "meaning": "«la casa nueva» · ustal"
+    },
+    {
+      "name": "Favero",
+      "meaning": "«el herrero» · ustilés"
+    },
+    {
+      "name": "Fero",
+      "meaning": "«el hierro» · ustilés"
+    },
+    {
+      "name": "Ferreira",
+      "meaning": "«las herrerías» · ustilés"
+    },
+    {
+      "name": "Ferreiro",
+      "meaning": "«el herrero» · ustilés"
+    },
+    {
+      "name": "Figueira",
+      "meaning": "«la higuera» · ustilés"
+    },
+    {
+      "name": "Fonseca",
+      "meaning": "«la fuente seca» · ustilés"
+    },
+    {
+      "name": "Galardo",
+      "meaning": "«el gallardo» · ustilés"
+    },
+    {
+      "name": "Galeasis",
+      "meaning": "«hijo de Galeaso» · ustilés"
+    },
+    {
+      "name": "Galvis",
+      "meaning": "«hijo de Galvo» · ustilés"
+    },
+    {
+      "name": "Garfanin",
+      "meaning": "«los de los valles altos» · ustilés"
+    },
+    {
+      "name": "Garrido",
+      "meaning": "«el apuesto» · ustilés"
+    },
+    {
+      "name": "Gianescis",
+      "meaning": "«hijo de Gianni» · mazarino"
+    },
+    {
+      "name": "Goicoetxea",
+      "meaning": "«la casa de arriba» · ustal"
+    },
+    {
+      "name": "Gontzalis",
+      "meaning": "«hijo de Gontzalo» · ustilés"
+    },
+    {
+      "name": "Gouveia",
+      "meaning": "«la ladera» · ustilés"
+    },
+    {
+      "name": "Guarneiri",
+      "meaning": "«los guardianes» · ustilés"
+    },
+    {
+      "name": "Guerreiro",
+      "meaning": "«el guerrero» · ustilés"
+    },
+    {
+      "name": "Ibarra",
+      "meaning": "«la vega» · ustal"
+    },
+    {
+      "name": "Iturbe",
+      "meaning": "«bajo la fuente» · ustal"
+    },
+    {
+      "name": "Jimenis",
+      "meaning": "«hijo de Jimeno» · ustilés"
+    },
+    {
+      "name": "Julianis",
+      "meaning": "«hijo de Julian» · ustilés"
+    },
+    {
+      "name": "Lasaris",
+      "meaning": "«hijo de Lasaro» · ustilés"
+    },
+    {
+      "name": "Laterza",
+      "meaning": "«la tercera» · ustilés"
+    },
+    {
+      "name": "Longo",
+      "meaning": "«el largo» · ustilés"
+    },
+    {
+      "name": "Losano",
+      "meaning": "«el lozano» · ustilés"
+    },
+    {
+      "name": "Lucianis",
+      "meaning": "«hijo de Lucian» · ustilés"
+    },
+    {
+      "name": "Lusato",
+      "meaning": "«el de la tierra lejana» · ustilés"
+    },
+    {
+      "name": "Marchesi",
+      "meaning": "«los del marqués» · ustilés"
+    },
+    {
+      "name": "Marin",
+      "meaning": "«el del mar» · ustilés"
+    },
+    {
+      "name": "Marteli",
+      "meaning": "«los martillos» · ustilés"
+    },
+    {
+      "name": "Mateos",
+      "meaning": "«don de Elyārān» · nataneo litúrgico"
+    },
+    {
+      "name": "Medeiros",
+      "meaning": "«las tierras medianeras» · ustilés"
+    },
+    {
+      "name": "Mendieta",
+      "meaning": "«el lugar de los montes» · ustal"
+    },
+    {
+      "name": "Merino",
+      "meaning": "«el juez de los pastos» · ustilés"
+    },
+    {
+      "name": "Mesana",
+      "meaning": "«la del estrecho» · ustilés"
+    },
+    {
+      "name": "Miroslais",
+      "meaning": "«hijo de Miroslao» · ustilés"
+    },
+    {
+      "name": "Molina",
+      "meaning": "«el molino» · ustilés"
+    },
+    {
+      "name": "Mondunio",
+      "meaning": "«el del monte» · ustilés"
+    },
+    {
+      "name": "Montanari",
+      "meaning": "«los montañeses» · ustilés"
+    },
+    {
+      "name": "Montoia",
+      "meaning": "«el monte» · ustal"
+    },
+    {
+      "name": "Morelo",
+      "meaning": "«el moreno» · ustilés"
+    },
+    {
+      "name": "Muntean",
+      "meaning": "«el montañés» · mazarino"
+    },
+    {
+      "name": "Nardovin",
+      "meaning": "«el vino de nardo» · ustilés"
+    },
+    {
+      "name": "Narvais",
+      "meaning": "«el de Narvaja» · ustal"
+    },
+    {
+      "name": "Nasimbeni",
+      "meaning": "«nacido en buena hora» · ustilés"
+    },
+    {
+      "name": "Neli",
+      "meaning": "«los menudos» · ustilés"
+    },
+    {
+      "name": "Nerveti",
+      "meaning": "«los nervudos» · ustilés"
+    },
+    {
+      "name": "Nogarola",
+      "meaning": "«el nogal pequeño» · ustilés"
+    },
+    {
+      "name": "Nogueira",
+      "meaning": "«el nogal» · ustilés"
+    },
+    {
+      "name": "Olmos",
+      "meaning": "«los olmos» · ustilés"
+    },
+    {
+      "name": "Orsini",
+      "meaning": "«los ositos» · ustilés"
+    },
+    {
+      "name": "Oteiro",
+      "meaning": "«el otero, la colina» · ustilés"
+    },
+    {
+      "name": "Ozeda",
+      "meaning": "«el hojarascal» · ustilés"
+    },
+    {
+      "name": "Padila",
+      "meaning": "«los panaderos» · ustilés"
+    },
+    {
+      "name": "Palmeiri",
+      "meaning": "«los peregrinos que traen palma» · ustilés"
+    },
+    {
+      "name": "Parixi",
+      "meaning": "«los iguales» · ustilés"
+    },
+    {
+      "name": "Paserin",
+      "meaning": "«el pajarillo» · ustilés"
+    },
+    {
+      "name": "Pelagis",
+      "meaning": "«hijo de Pelagio» · ustilés"
+    },
+    {
+      "name": "Peralta",
+      "meaning": "«la peña alta» · ustilés"
+    },
+    {
+      "name": "Pesaro",
+      "meaning": "«el pesador» · ustilés"
+    },
+    {
+      "name": "Pineiro",
+      "meaning": "«el pino» · ustilés"
+    },
+    {
+      "name": "Pisani",
+      "meaning": "«los de las aguas» · ustilés"
+    },
+    {
+      "name": "Pontecorvo",
+      "meaning": "«el puente del cuervo» · ustilés"
+    },
+    {
+      "name": "Queladrar",
+      "meaning": "«la gente de la montaña» · temash"
+    },
+    {
+      "name": "Quelaman",
+      "meaning": "«la gente del agua» · temash"
+    },
+    {
+      "name": "Quisada",
+      "meaning": "«la mandíbula» · ustilés"
+    },
+    {
+      "name": "Radomiri",
+      "meaning": "«los de Radomiro» · mazarino"
+    },
+    {
+      "name": "Radosli",
+      "meaning": "«los de Radoslao» · mazarino"
+    },
+    {
+      "name": "Ragno",
+      "meaning": "«la araña» · ustilés"
+    },
+    {
+      "name": "Remiji",
+      "meaning": "«los de Remijo» · ustilés"
+    },
+    {
+      "name": "Rendon",
+      "meaning": "«el que remienda» · ustilés"
+    },
+    {
+      "name": "Riberio",
+      "meaning": "«el de la ribera» · ustilés"
+    },
+    {
+      "name": "Richeti",
+      "meaning": "«los ricos» · ustilés"
+    },
+    {
+      "name": "Rissi",
+      "meaning": "«los de pelo rizado» · ustilés"
+    },
+    {
+      "name": "Rivas",
+      "meaning": "«las riberas» · ustilés"
+    },
+    {
+      "name": "Romerio",
+      "meaning": "«el peregrino» · ustilés"
+    },
+    {
+      "name": "Rossino",
+      "meaning": "«el pelirrojo» · ustilés"
+    },
+    {
+      "name": "Sabadin",
+      "meaning": "«nacido en el día de descanso» · ustilés"
+    },
+    {
+      "name": "Salsedo",
+      "meaning": "«el sauzal» · ustilés"
+    },
+    {
+      "name": "Salusi",
+      "meaning": "«los de buena salud» · ustilés"
+    },
+    {
+      "name": "Salvi",
+      "meaning": "«los salvados» · ustilés"
+    },
+    {
+      "name": "Sanchis",
+      "meaning": "«los hijos de Santxo» · ustilés"
+    },
+    {
+      "name": "Santana",
+      "meaning": "«la santa» · ustilés"
+    },
+    {
+      "name": "Sartin",
+      "meaning": "«el sastrecillo» · ustilés"
+    },
+    {
+      "name": "Selvatisi",
+      "meaning": "«los del bosque, los salvajes» · ustilés"
+    },
+    {
+      "name": "Sepulveda",
+      "meaning": "«la tierra de los sepulcros» · ustilés"
+    },
+    {
+      "name": "Serpico",
+      "meaning": "«la serpiente» · ustilés"
+    },
+    {
+      "name": "Silvestri",
+      "meaning": "«los de la selva» · ustilés"
+    },
+    {
+      "name": "Solis",
+      "meaning": "«los hijos del sol» · ustilés"
+    },
+    {
+      "name": "Sorian",
+      "meaning": "«el del monte» · ustilés"
+    },
+    {
+      "name": "Spinoxa",
+      "meaning": "«el espinar» · ustilés"
+    },
+    {
+      "name": "Tavares",
+      "meaning": "«las tabernas» · ustilés"
+    },
+    {
+      "name": "Tesaro",
+      "meaning": "«el tejedor» · ustilés"
+    },
+    {
+      "name": "Toseli",
+      "meaning": "«los muchachos» · ustilés"
+    },
+    {
+      "name": "Traversi",
+      "meaning": "«los que cruzan» · ustilés"
+    },
+    {
+      "name": "Trevisani",
+      "meaning": "«el de las tres vías» · ustilés"
+    },
+    {
+      "name": "Tudesco",
+      "meaning": "«el extranjero del norte» · ustilés"
+    },
+    {
+      "name": "Tumiseli",
+      "meaning": "«los de los montículos» · ustilés"
+    },
+    {
+      "name": "Urrutia",
+      "meaning": "«el lejano» · ustal"
+    },
+    {
+      "name": "Valenti",
+      "meaning": "«los valientes» · ustilés"
+    },
+    {
+      "name": "Vaqueiro",
+      "meaning": "«el vaquero» · ustilés"
+    },
+    {
+      "name": "Varela",
+      "meaning": "«la vara» · ustilés"
+    },
+    {
+      "name": "Vilalba",
+      "meaning": "«la villa blanca» · ustilés"
+    },
+    {
+      "name": "Vilar",
+      "meaning": "«la granja» · ustilés"
+    },
+    {
+      "name": "Zabala",
+      "meaning": "«el ancho» · ustal"
+    },
+    {
+      "name": "Zaneti",
+      "meaning": "«los de Zuanito» · ustilés"
+    },
+    {
+      "name": "Zangari",
+      "meaning": "«los errantes» · ustilés"
+    },
+    {
+      "name": "Zentil",
+      "meaning": "«el gentil, de buena familia» · ustilés"
+    },
+    {
+      "name": "Zunin",
+      "meaning": "«el pequeño» · ustilés"
+    }
+  ],
+  "surname_rules": [],
+  "patronymic_rules": [],
+  "places": [
+    {
+      "name": "Acquaviva",
+      "meaning": "«el agua viva» — acqua «agua» + viva «viva» · ustilés"
+    },
+    {
+      "name": "Adrarberkan",
+      "meaning": "«la montaña negra» — adrar «montaña» + aberkan «negra» · temash"
+    },
+    {
+      "name": "Agadirt",
+      "meaning": "«el granerito» — agadir «granero fortificado» + -t «pequeño» · temash"
+    },
+    {
+      "name": "Akropolis",
+      "meaning": "«la ciudad alta» — akros «alto» + polis «ciudad» · nataneo"
+    },
+    {
+      "name": "Alamnai",
+      "meaning": "«los hijos del jinete» — al «los de, la familia de» + amnai «jinete» · temash"
+    },
+    {
+      "name": "Altavilla",
+      "meaning": "«la villa alta» — alta «alta» + villa «villa» · ustilés"
+    },
+    {
+      "name": "Ardiola",
+      "meaning": "«el redil de las ovejas» — ardi «oveja» + ola «cabaña» · ustal"
+    },
+    {
+      "name": "Asifouzzal",
+      "meaning": "«el río del hierro» — asif «río» + ouzzal «hierro» · temash"
+    },
+    {
+      "name": "Augustia",
+      "meaning": "«la augusta» — augustus «venerable, consagrado» · nataneo"
+    },
+    {
+      "name": "Aurelia",
+      "meaning": "«la dorada» — aureus «de oro» · nataneo"
+    },
+    {
+      "name": "Azaghar",
+      "meaning": "«la llanura» — azaghar «llano» · temash"
+    },
+    {
+      "name": "Azrougan",
+      "meaning": "«las rocas» — azrou «roca», en plural · temash"
+    },
+    {
+      "name": "Basozabal",
+      "meaning": "«el bosque ancho» — baso «bosque» + zabal «ancho» · ustal"
+    },
+    {
+      "name": "Bellavista",
+      "meaning": "«la bella vista» — bella «bella» + vista «vista» · ustilés"
+    },
+    {
+      "name": "Belmonte",
+      "meaning": "«el monte hermoso» — bel «hermoso» + monte «monte» · ustilés"
+    },
+    {
+      "name": "Bielopolia",
+      "meaning": "«el campo blanco» — bielo «blanco» + polia «campo», a la ustilesa · mazarino"
+    },
+    {
+      "name": "Borgoreale",
+      "meaning": "«el burgo real» — borgo «burgo» + reale «real» · ustilés"
+    },
+    {
+      "name": "Brezanica",
+      "meaning": "«la del abedular» — breza «abedul» + -nica «lugar de» · mazarino"
+    },
+    {
+      "name": "Buenaguardia",
+      "meaning": "«la buena guardia» — buena «buena» + guardia «guardia, atalaya» · ustilés"
+    },
+    {
+      "name": "Campofrio",
+      "meaning": "«el campo frío» — campo «campo» + frio «frío» · ustilés"
+    },
+    {
+      "name": "Campolargo",
+      "meaning": "«el campo largo» — campo «campo» + largo «largo» · ustilés"
+    },
+    {
+      "name": "Cardosa",
+      "meaning": "«la tierra de cardos» — cardo «cardo» + -osa «abundante en» · ustilés"
+    },
+    {
+      "name": "Casalbuono",
+      "meaning": "«el buen caserío» — casale «caserío» + buono «bueno» · ustilés"
+    },
+    {
+      "name": "Castelfiore",
+      "meaning": "«el castillo de las flores» — castel «castillo» + fiore «flor» · ustilés"
+    },
+    {
+      "name": "Castelmare",
+      "meaning": "«el castillo del mar» — castel «castillo» + mare «mar» · ustilés"
+    },
+    {
+      "name": "Castelvello",
+      "meaning": "«el castillo viejo» — castel «castillo» + vello «viejo» · ustilés"
+    },
+    {
+      "name": "Castra",
+      "meaning": "«los campamentos» — castra «campamentos fortificados» · nataneo"
+    },
+    {
+      "name": "Castromayor",
+      "meaning": "«el castillo mayor» — castro «castillo» + mayor «mayor» · ustilés"
+    },
+    {
+      "name": "Chrysopolis",
+      "meaning": "«la ciudad de oro» — chrysos «oro» + polis «ciudad» · nataneo"
+    },
+    {
+      "name": "Collerosso",
+      "meaning": "«la colina roja» — colle «colina» + rosso «rojo» · ustilés"
+    },
+    {
+      "name": "Concordia",
+      "meaning": "«la concordia» — concordia «acuerdo de los corazones» · nataneo"
+    },
+    {
+      "name": "Costanova",
+      "meaning": "«la costa nueva» — costa «costa» + nova «nueva» · ustilés"
+    },
+    {
+      "name": "Deumasia",
+      "meaning": "«la tierra consagrada» — deum «dios» + -asia «tierra de» · nataneo"
+    },
+    {
+      "name": "Deverentio",
+      "meaning": "«la reverente» — de verentia «respeto, reverencia» · nataneo"
+    },
+    {
+      "name": "Dubrava",
+      "meaning": "«el robledal» — dub «roble» + -rava «bosque de» · mazarino"
+    },
+    {
+      "name": "Elorrio",
+      "meaning": "«el espinar» — elorri «espino» + -o · ustal"
+    },
+    {
+      "name": "Elyon",
+      "meaning": "«la de Elyārān» — del nombre del dios, Elyārān · nataneo"
+    },
+    {
+      "name": "Ermidella",
+      "meaning": "«la ermita pequeña» — ermida «ermita» + -ella «pequeña» · ustilés"
+    },
+    {
+      "name": "Etxegorri",
+      "meaning": "«la casa roja» — etxe «casa» + gorri «roja» · ustal"
+    },
+    {
+      "name": "Etxezahar",
+      "meaning": "«la casa vieja» — etxe «casa» + zahar «vieja» · ustal"
+    },
+    {
+      "name": "Eudoxia",
+      "meaning": "«la de buena fama» — eu «bien» + doxa «fama» · nataneo"
+    },
+    {
+      "name": "Faggeto",
+      "meaning": "«el hayedo» — faggio «haya» + -eto «arboleda de» · ustilés"
+    },
+    {
+      "name": "Felicia",
+      "meaning": "«la feliz» — felix «feliz, fértil» · nataneo"
+    },
+    {
+      "name": "Ferraria",
+      "meaning": "«las minas de hierro» — ferro «hierro» + -aria «lugar de» · ustilés"
+    },
+    {
+      "name": "Fiumefreddo",
+      "meaning": "«el río frío» — fiume «río» + freddo «frío» · ustilés"
+    },
+    {
+      "name": "Fontanella",
+      "meaning": "«la fontanita» — fontana «fuente» + -ella «pequeña» · ustilés"
+    },
+    {
+      "name": "Fontealba",
+      "meaning": "«la fuente del alba» — fonte «fuente» + alba «alba» · ustilés"
+    },
+    {
+      "name": "Fuentesanta",
+      "meaning": "«la fuente santa» — fuente «fuente» + santa «santa» · ustilés"
+    },
+    {
+      "name": "Gorizza",
+      "meaning": "«la de la colina» — gora «colina» + -izza, a la ustilesa · mazarino"
+    },
+    {
+      "name": "Granaria",
+      "meaning": "«los graneros» — grano «grano» + -aria «lugar de» · ustilés"
+    },
+    {
+      "name": "Guardiola",
+      "meaning": "«la atalayita» — guardia «atalaya» + -ola «pequeña» · ustilés"
+    },
+    {
+      "name": "Haitzgain",
+      "meaning": "«la cima de la peña» — haitz «peña» + gain «cima» · ustal"
+    },
+    {
+      "name": "Haritzeta",
+      "meaning": "«el robledal» — haritz «roble» + -eta «lugar de» · ustal"
+    },
+    {
+      "name": "Harrigorri",
+      "meaning": "«la piedra roja» — harri «piedra» + gorri «roja» · ustal"
+    },
+    {
+      "name": "Heliopolis",
+      "meaning": "«la ciudad del sol» — helios «sol» + polis «ciudad» · nataneo"
+    },
+    {
+      "name": "Hieron",
+      "meaning": "«el santuario» — hieron «lugar sagrado» · nataneo"
+    },
+    {
+      "name": "Ibaieta",
+      "meaning": "«el lugar del río» — ibai «río» + -eta «lugar de» · ustal"
+    },
+    {
+      "name": "Ibarluze",
+      "meaning": "«la vega larga» — ibar «vega» + luze «larga» · ustal"
+    },
+    {
+      "name": "Ifriwen",
+      "meaning": "«las cuevas» — ifri «cueva», en plural · temash"
+    },
+    {
+      "name": "Ighilaberkan",
+      "meaning": "«la loma negra» — ighil «loma» + aberkan «negro» · temash"
+    },
+    {
+      "name": "Imiasif",
+      "meaning": "«la boca del río» — imi «boca» + asif «río» · temash"
+    },
+    {
+      "name": "Iturrialde",
+      "meaning": "«junto a la fuente» — iturri «fuente» + alde «lado» · ustal"
+    },
+    {
+      "name": "Iturrizuri",
+      "meaning": "«la fuente blanca» — iturri «fuente» + zuri «blanca» · ustal"
+    },
+    {
+      "name": "Kalliroe",
+      "meaning": "«la de buena corriente» — kallos «belleza» + rhoe «corriente» · nataneo"
+    },
+    {
+      "name": "Kamenizza",
+      "meaning": "«el pedregal» — kamen «piedra» + -izza «lugar de», a la ustilesa · mazarino"
+    },
+    {
+      "name": "Lagonero",
+      "meaning": "«el lago negro» — lago «lago» + nero «negro» · ustilés"
+    },
+    {
+      "name": "Larreta",
+      "meaning": "«los pastos» — larre «pasto» + -eta «lugar de» · ustal"
+    },
+    {
+      "name": "Lipana",
+      "meaning": "«la de los tilos» — lipa «tilo» + -ana · mazarino"
+    },
+    {
+      "name": "Lizarraga",
+      "meaning": "«el fresnedal» — lizar «fresno» + -aga «lugar de» · ustal"
+    },
+    {
+      "name": "Lucentia",
+      "meaning": "«la luminosa» — lucens «que brilla» · nataneo"
+    },
+    {
+      "name": "Lumiera",
+      "meaning": "«la luminosa» — lume «luz» + -iera · ustilés"
+    },
+    {
+      "name": "Lurberri",
+      "meaning": "«la tierra nueva» — lur «tierra» + berri «nueva» · ustal"
+    },
+    {
+      "name": "Magnathalassa",
+      "meaning": "«el gran mar» — magna «grande» + thalassa «mar» · nataneo"
+    },
+    {
+      "name": "Marsalina",
+      "meaning": "«la marisma salina» — mar «mar» + salina «salina» · ustilés"
+    },
+    {
+      "name": "Medvegna",
+      "meaning": "«la del oso» — medved «oso» + -egna, a la ustilesa · mazarino"
+    },
+    {
+      "name": "Mendibeltz",
+      "meaning": "«el monte negro» — mendi «monte» + beltz «negro» · ustal"
+    },
+    {
+      "name": "Mendizabal",
+      "meaning": "«el monte ancho» — mendi «monte» + zabal «ancho» · ustal"
+    },
+    {
+      "name": "Miraflores",
+      "meaning": "«el mirador de las flores» — mira «mirador» + flores «flores» · ustilés"
+    },
+    {
+      "name": "Molinella",
+      "meaning": "«el molinito» — molino «molino» + -ella «pequeño» · ustilés"
+    },
+    {
+      "name": "Montecuervo",
+      "meaning": "«el monte del cuervo» — monte «monte» + cuervo «cuervo» · ustilés"
+    },
+    {
+      "name": "Montefalco",
+      "meaning": "«el monte del halcón» — monte «monte» + falco «halcón» · ustilés"
+    },
+    {
+      "name": "Monteferro",
+      "meaning": "«el monte de hierro» — monte «monte» + ferro «hierro» · ustilés"
+    },
+    {
+      "name": "Montoliva",
+      "meaning": "«el monte de los olivos» — monte «monte» + oliva «olivo» · ustilés"
+    },
+    {
+      "name": "Neapolis",
+      "meaning": "«la ciudad nueva» — nea «nueva» + polis «ciudad» · nataneo"
+    },
+    {
+      "name": "Nikaia",
+      "meaning": "«la victoriosa» — nike «victoria» · nataneo"
+    },
+    {
+      "name": "Nogareda",
+      "meaning": "«el nogueral» — nogar «nogal» + -eda «arboleda de» · ustilés"
+    },
+    {
+      "name": "Novigrada",
+      "meaning": "«la ciudad nueva» — novi «nueva» + grada «ciudad», a la ustilesa · mazarino"
+    },
+    {
+      "name": "Olaberri",
+      "meaning": "«la ferrería nueva» — ola «ferrería» + berri «nueva» · ustal"
+    },
+    {
+      "name": "Olivares",
+      "meaning": "«los olivares» — olivar «olivar», en plural · ustilés"
+    },
+    {
+      "name": "Oliveto",
+      "meaning": "«el olivar» — oliva «olivo» + -eto «arboleda de» · ustilés"
+    },
+    {
+      "name": "Otsandi",
+      "meaning": "«el gran lobo» — otso «lobo» + handi «grande» · ustal"
+    },
+    {
+      "name": "Pacensia",
+      "meaning": "«la de la paz» — pax «paz» + -ensia · nataneo"
+    },
+    {
+      "name": "Pagoeta",
+      "meaning": "«el hayedo» — pago «haya» + -eta «lugar de» · ustal"
+    },
+    {
+      "name": "Paludella",
+      "meaning": "«la cienaguita» — palude «ciénaga» + -ella «pequeña» · ustilés"
+    },
+    {
+      "name": "Pescaria",
+      "meaning": "«la pesquería» — pesca «pesca» + -aria «lugar de» · ustilés"
+    },
+    {
+      "name": "Pietrarossa",
+      "meaning": "«la piedra roja» — pietra «piedra» + rossa «roja» · ustilés"
+    },
+    {
+      "name": "Pievealta",
+      "meaning": "«la parroquia alta» — pieve «parroquia rural» + alta «alta» · ustilés"
+    },
+    {
+      "name": "Pinedo",
+      "meaning": "«el pinar» — pino «pino» + -edo «arboleda de» · ustilés"
+    },
+    {
+      "name": "Pontesecco",
+      "meaning": "«el puente seco» — ponte «puente» + secco «seco» · ustilés"
+    },
+    {
+      "name": "Pontevella",
+      "meaning": "«el puente viejo» — ponte «puente» + vella «vieja» · ustilés"
+    },
+    {
+      "name": "Portosalvo",
+      "meaning": "«el puerto seguro» — porto «puerto» + salvo «a salvo» · ustilés"
+    },
+    {
+      "name": "Portoverde",
+      "meaning": "«el puerto verde» — porto «puerto» + verde «verde» · ustilés"
+    },
+    {
+      "name": "Portunia",
+      "meaning": "«la del puerto» — portus «puerto» + -ia · nataneo"
+    },
+    {
+      "name": "Prataverde",
+      "meaning": "«la pradera verde» — prata «pradera» + verde «verde» · ustilés"
+    },
+    {
+      "name": "Pratolungo",
+      "meaning": "«el prado largo» — prato «prado» + lungo «largo» · ustilés"
+    },
+    {
+      "name": "Querciola",
+      "meaning": "«el roblecito» — quercia «roble» + -ola «pequeño» · ustilés"
+    },
+    {
+      "name": "Quintana",
+      "meaning": "«la casa de campo» — quintana «granja que pagaba la quinta parte» · ustilés"
+    },
+    {
+      "name": "Radovia",
+      "meaning": "«la alegre» — rad «alegre» + -ovia · mazarino"
+    },
+    {
+      "name": "Riberalta",
+      "meaning": "«la ribera alta» — ribera «orilla» + alta «alta» · ustilés"
+    },
+    {
+      "name": "Ripalta",
+      "meaning": "«la orilla alta» — ripa «orilla» + alta «alta» · ustilés"
+    },
+    {
+      "name": "Rivabella",
+      "meaning": "«la orilla bella» — riva «orilla» + bella «bella» · ustilés"
+    },
+    {
+      "name": "Rizad",
+      "meaning": "«el cruce» — riz «cruzar» + -ad: la ciudad del canal entre los dos continentes · temash"
+    },
+    {
+      "name": "Rocabruna",
+      "meaning": "«la roca parda» — roca «roca» + bruna «parda» · ustilés"
+    },
+    {
+      "name": "Roccanera",
+      "meaning": "«la fortaleza negra» — rocca «roca, fortaleza» + nera «negra» · ustilés"
+    },
+    {
+      "name": "Sabbioneta",
+      "meaning": "«el arenal» — sabbione «arena gruesa» + -eta «pequeño» · ustilés"
+    },
+    {
+      "name": "Sagardui",
+      "meaning": "«el manzanal» — sagar «manzana» + -dui «lugar de» · ustal"
+    },
+    {
+      "name": "Salceda",
+      "meaning": "«la sauceda» — salce «sauce» + -eda «arboleda de» · ustilés"
+    },
+    {
+      "name": "Salinella",
+      "meaning": "«las salinitas» — salina «salina» + -ella «pequeña» · ustilés"
+    },
+    {
+      "name": "Salutia",
+      "meaning": "«la saludable» — salus «salud» + -ia · nataneo"
+    },
+    {
+      "name": "Selvanova",
+      "meaning": "«la selva nueva» — selva «bosque» + nova «nueva» · ustilés"
+    },
+    {
+      "name": "Serralonga",
+      "meaning": "«la sierra larga» — serra «sierra» + longa «larga» · ustilés"
+    },
+    {
+      "name": "Soprarrocca",
+      "meaning": "«sobre la roca» — sopra «sobre» + rocca «roca» · ustilés"
+    },
+    {
+      "name": "Tafsut",
+      "meaning": "«la primavera» — tafsut «primavera» · temash"
+    },
+    {
+      "name": "Talamellal",
+      "meaning": "«la fuente blanca» — tala «fuente» + amellal «blanca» · temash"
+    },
+    {
+      "name": "Tamdawt",
+      "meaning": "«la lagunita» — tamda «laguna» + -wt «pequeña» · temash"
+    },
+    {
+      "name": "Taourirt",
+      "meaning": "«el cerro» — taourirt «colina, otero» · temash"
+    },
+    {
+      "name": "Termia",
+      "meaning": "«las termas» — thermai «aguas calientes» · nataneo"
+    },
+    {
+      "name": "Terranova",
+      "meaning": "«la tierra nueva» — terra «tierra» + nova «nueva» · ustilés"
+    },
+    {
+      "name": "Thalos",
+      "meaning": "«la floreciente» — thallos «brote, retoño» · nataneo"
+    },
+    {
+      "name": "Theopolis",
+      "meaning": "«la ciudad de los dioses» — theos «dios» + polis «ciudad» · nataneo"
+    },
+    {
+      "name": "Tiziamellal",
+      "meaning": "«el paso blanco» — tizi «paso, collado» + amellal «blanco» · temash"
+    },
+    {
+      "name": "Torralba",
+      "meaning": "«la torre del alba» — torre «torre» + alba «alba» · ustilés"
+    },
+    {
+      "name": "Torrebianca",
+      "meaning": "«la torre blanca» — torre «torre» + bianca «blanca» · ustilés"
+    },
+    {
+      "name": "Torrequemada",
+      "meaning": "«la torre quemada» — torre «torre» + quemada «quemada» · ustilés"
+    },
+    {
+      "name": "Urgain",
+      "meaning": "«sobre el agua» — ur «agua» + gain «sobre, cima» · ustal"
+    },
+    {
+      "name": "Urkieta",
+      "meaning": "«el abedular» — urki «abedul» + -eta «lugar de» · ustal"
+    },
+    {
+      "name": "Valdeoro",
+      "meaning": "«el valle del oro» — val «valle» + de oro «del oro» · ustilés"
+    },
+    {
+      "name": "Valderrobles",
+      "meaning": "«el valle de los robles» — val «valle» + de robles «de los robles» · ustilés"
+    },
+    {
+      "name": "Valentia",
+      "meaning": "«la vigorosa» — valens «fuerte, sano» · nataneo"
+    },
+    {
+      "name": "Valfonda",
+      "meaning": "«el valle hondo» — val «valle» + fonda «honda» · ustilés"
+    },
+    {
+      "name": "Vallombrosa",
+      "meaning": "«el valle umbrío» — valle «valle» + ombrosa «umbría» · ustilés"
+    },
+    {
+      "name": "Verdelago",
+      "meaning": "«el lago verde» — verde «verde» + lago «lago» · ustilés"
+    },
+    {
+      "name": "Vignale",
+      "meaning": "«el viñedo» — vigna «viña» + -ale «lugar de» · ustilés"
+    },
+    {
+      "name": "Vignalta",
+      "meaning": "«la viña alta» — vigna «viña» + alta «alta» · ustilés"
+    },
+    {
+      "name": "Villalibre",
+      "meaning": "«la villa libre» — villa «villa» + libre «libre de tributos» · ustilés"
+    },
+    {
+      "name": "Villanera",
+      "meaning": "«la villa negra» — villa «granja, villa» + nera «negra» · ustilés"
+    },
+    {
+      "name": "Villaroja",
+      "meaning": "«la villa roja» — villa «villa» + roja «roja» · ustilés"
+    },
+    {
+      "name": "Zlatina",
+      "meaning": "«la dorada» — zlato «oro» + -ina · mazarino"
+    },
+    {
+      "name": "Zubiondo",
+      "meaning": "«junto al puente» — zubi «puente» + ondo «junto a» · ustal"
+    },
+    {
+      "name": "Zubizuri",
+      "meaning": "«el puente blanco» — zubi «puente» + zuri «blanco» · ustal"
+    }
+  ]
+}

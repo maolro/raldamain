@@ -1,0 +1,282 @@
+{
+  "id": "magia_tormenta",
+  "title": "Storm Magic",
+  "category": "Elementalismo",
+  "draft": true,
+  "image": "magia_tormenta.jpg",
+  "stats": [
+    "Carisma",
+    "Chi"
+  ],
+  "description": "Controlas la faceta más destructiva del clima, desatando descargas eléctricas devastadoras y truenos ensordecedores. Aprovechas la conductividad del campo de batalla, te mueves a la velocidad del rayo y desatas tormentas que amplifican cada uno de tus ataques.",
+  "parry": {
+    "name": "Magic Parry",
+    "tag": "Tormenta",
+    "against": "Tormenta, Fuego, Radiante, Tierra y Naturaleza"
+  },
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Sabiduría/Carisma + Rango.",
+    "<strong>Parada mágica:</strong> Usas Magia de Tormenta para tiros de parada y salvaciones contra Tormenta, Fuego, Radiante, Tierra y Naturaleza."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Arco Eléctrico",
+          "tags": [
+            "Tormenta",
+            "Ataque",
+            "Eléctrico"
+          ],
+          "cost": "1 Acción",
+          "range": "Medium",
+          "desc": "Los objetivos con armadura metálica tienen Desventaja defendiéndose.",
+          "empower": "Ataca a un objetivo adicional.",
+          "damage": "1d6 + SAB/CAR",
+          "damage_type": "Eléctrico"
+        },
+        {
+          "name": "Onda Trueno",
+          "tags": [
+            "Tormenta",
+            "Ataque",
+            "Área",
+            "Sónico"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "area": "Radio corto",
+          "duration": "Instantáneo",
+          "empower": "Aumenta el daño base por un dado. Si has empoderado dos veces, aumenta el área por un paso.",
+          "desc": "Los afectados deben tener éxito en un tiro de Voluntad o sufren 1d6 + SAB/CAR daño Sónico y quedan Desconcertados una ronda. Este ataque destruye objetos frágiles e interrumpe efectos auditivos."
+        },
+        {
+          "name": "Alma de la Tormenta",
+          "tags": [
+            "Tormenta",
+            "Innata",
+            "Pasiva"
+          ],
+          "desc": "Obtienes Resistencia RANGO+1 al daño Eléctrico y Sónico. Puedes sentir la presencia de todo aquello que conduzca corriente eléctrica a distancia media.",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Eléctrico, Sónico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "passive": "Aumenta tu estadística de Destreza por 1.",
+      "abilities": [
+        {
+          "name": "Barrera Eléctrica",
+          "tags": [
+            "Tormenta",
+            "Defensivo",
+            "Duradera"
+          ],
+          "cost": "1 Acción/Reacción, 1 chi",
+          "range": "Medium",
+          "area": "Esfera pequeña o línea mediana",
+          "duration": "Focus",
+          "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo RANGOx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren 1d6 + CAR daño Eléctrico y Ralentizado I. "
+        },
+        {
+          "name": "Relámpago",
+          "tags": [
+            "Tormenta",
+            "Ataque",
+            "Eléctrico"
+          ],
+          "cost": "1+ Acciones, 1 Chi",
+          "area": "Línea grande",
+          "desc": "Los objetivos con armadura metálica tienen Desventaja en sus tiros defensivos. Puedes cargar con acciones adicionales, aumentando el daño en un dado por carga (máximo 2 veces).",
+          "empower": "El relámpago salta hacia otra dirección, atacando a todos los objetivos en una línea distinta.",
+          "damage": "2d6 + CAR ",
+          "damage_type": "Eléctrico"
+        },
+        {
+          "name": "Ataques Infundidos",
+          "tags": [
+            "Tormenta",
+            "Pasiva"
+          ],
+          "desc": "Puedes emplear tu modificador de Magia de Tormenta para tus tiros de ataque con armas y esquiva, o aplicar técnicas de armas a ataques de Magia de Tormenta. No puede aplicarse a Armas de Fuego.",
+          "empower": "Provoca 2d6 daño Eléctrico al impactar con un ataque natural o hecho con un arma metálica. Este daño aumenta por un dado por cada Rango adicional que recibas. "
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": true,
+      "passive": "Todos tus hechizos de Tormenta sustituyen sus dados de daño por d8.",
+      "abilities": [
+        {
+          "name": "Llamar la Tormenta",
+          "tags": [
+            "Tormenta",
+            "Ambiental",
+            "Duradera",
+            "Mejora"
+          ],
+          "cost": "2 Acciones, 2 chi",
+          "area": "Radio grande",
+          "duration": "Focus",
+          "desc": "Cargas el aire a tu alrededor de electricidad estática, desatando una tormenta contenida. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Tormenta y recibes un dado de daño adicional en tus ataques. Puedes lanzar hechizos de Tormenta contra cualquier punto dentro del área afectada, haciendo así que los rayos caigan directamente del cielo y no pueden ser bloqueados por barreras o muros.",
+          "empower": "Reduce el coste en acciones del siguiente hechizo de Tormenta en 1 (mínimo 1)."
+        },
+        {
+          "name": "Velocidad del Rayo",
+          "tags": [
+            "Tormenta",
+            "Reacción",
+            "Eléctrico"
+          ],
+          "cost": "1 Reacción, 1 chi",
+          "duration": "Instantáneo",
+          "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande.",
+          "empower": "Al reaparecer, realizas un ataque de Toque Chispeante gratuito contra un objetivo adyacente."
+        },
+        {
+          "name": "Desatar la Tormenta",
+          "tags": [
+            "Tormenta",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "1 Acción, 2 chi",
+          "duration": "Instantáneo",
+          "crit": "Los afectados quedan con Aturdido-2 durante una ronda.",
+          "empower": "Aumenta el área de efecto de este hechizo por un paso y el daño por un dado adicional, o ataca de nuevo a todas las criaturas en el área afectada.",
+          "area": "Esfera pequeña",
+          "desc": "Crea una explosión centrada en ti que inflige 3d8 + CAR daño Eléctrico y Sónico al impactar y ensordece durante una ronda.Todos los objetivos con armadura metálica solo podrán defenderse con un tiro de Voluntad."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "passive": "Aumenta tu estadística de Carisma por 1.",
+      "abilities": [
+        {
+          "name": "Electroshock",
+          "tags": [
+            "Tormenta",
+            "Reacción",
+            "Sanación"
+          ],
+          "cost": "1 Acción/Reacción, 1 chi",
+          "duration": "Instantáneo",
+          "desc": "Canaliza una descarga eléctrica a través de tu propio cuerpo para reiniciarte. Recuperas Vitalidad igual a tu Rango x 2 y eliminas un efecto de estado negativo. Esta habilidad solo puede emplearse si te encuentras en una zona de tormenta o al recibir un ataque de daño Eléctrico, cuyo daño se anula de inmediato.",
+          "empower": "Recuperas Vitalidad adicional igual a tu Rango y reduces el nivel de Herido (permanente) por un paso."
+        },
+        {
+          "name": "Esferas del Relámpago",
+          "tags": [
+            "Tormenta",
+            "Defensivo",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "duration": "Focus",
+          "desc": "Rodeas tu cuerpo de esferas de energía eléctrica que absorben los golpes y fulminan a tus atacantes. Obtienes contadores de escudo iguales a tu Rango. Cada vez que gastes un contador de escudo por un ataque cuerpo a cuerpo, puedes infligir 1d8 daño Eléctrico al atacante (máximo 6d8). Si el atacante lleva objetos metálicos, recibe 2d8 en su lugar.",
+          "empower": "Recuperas la mitad de tus contadores de escudo (redondeando hacia abajo)."
+        },
+        {
+          "name": "Torbellino Eléctrico",
+          "tags": [
+            "Tormenta",
+            "Ataque",
+            "Área",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "area": "Cilindro pequeño",
+          "duration": "Focus",
+          "crit": "Los afectados quedan con Aturdido-2 durante una ronda.",
+          "desc": "Crea un torbellino de electricidad y viento que inflige 3d8 + CAR daño Eléctrico a todos los que alcance y los ralentiza una ronda. El torbellino puede moverse como acción. Las criaturas con armadura metálica tienen Desventaja para resistir sus efectos.",
+          "empower": "Crea un torbellino adicional o aumenta el daño del existente en 1d8 y su alcance un paso durante una ronda."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Todos tus hechizos de Tormenta sustituyen sus dados de daño por d10.",
+      "abilities": [
+        {
+          "name": "Descenso Relampagueante",
+          "tags": [
+            "Tormenta",
+            "Ataque",
+            "Área",
+            "Eléctrico"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "area": "Línea grande",
+          "duration": "Instantáneo",
+          "crit": "Los afectados quedan con Aturdido-2 automáticamente sin tiro de salvación.",
+          "desc": "Invoca un rayo devastador que desciende desde las nubes sobre el área afectada, infligiendo 4d10 + CAR daño Eléctrico a todos los que alcance y ralentizándolos. Los afectados deben superar un tiro de salvación de Voluntad o quedan con Aturdido-2 durante una ronda. Si se emplea desde una tormenta activa, cae directamente del cielo y no puede ser bloqueado por barreras ni muros.",
+          "empower": "Invoca un segundo rayo sobre el mismo área o uno diferente."
+        },
+        {
+          "name": "Relámpago Viviente",
+          "tags": [
+            "Tormenta",
+            "Reacción",
+            "Duradera"
+          ],
+          "cost": "1 Acción/Reacción, 2 chi",
+          "duration": "Focus",
+          "desc": "Te disuelves en electricidad pura, obteniendo así Inmunidad a efectos Físicos no mágicos, Agarres, Mentales y Aflicciones, pero pierdes toda tu Defensa y recibes Vulnerabilidad a efectos de Tierra. Solo puedes emplear Magia de Tormenta mientras estés en esta forma. Esta habilidad puede emplearse como reacción para evitar automáticamente un efecto.",
+          "empower": "Al convertirte, emites una descarga que inflige 3d10 + CAR daño Eléctrico a todos los enemigos en distancia media."
+        },
+        {
+          "name": "Voltio Cruel",
+          "tags": [
+            "Tormenta",
+            "Ataque",
+            "Eléctrico",
+            "Toque"
+          ],
+          "cost": "1 acción, 3 chi",
+          "range": "Melee",
+          "duration": "Instantáneo",
+          "crit": "El objetivo sufre Herido-4 (Herida Crítica Incurable).",
+          "desc": "Desatas toda la electricidad acumulada en tu cuerpo a través del contacto directo. Inflige 5d10 + CAR daño Eléctrico, Herido-3 y deja al objetivo con Aturdido-2. Los objetivos con armadura metálica no pueden defenderse de este ataque.",
+          "empower": "Afecta a un objetivo adicional adyacente al primero."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "passive": "Aumenta tu estadística de Inteligencia por 1.",
+      "abilities": [
+        {
+          "name": "Forma Elemental",
+          "tags": [
+            "Tormenta",
+            "Mejora",
+            "Duradera"
+          ],
+          "cost": "1 acción, 5 chi",
+          "duration": "Seis rondas",
+          "desc": "Obtienes +20 Vitalidad temporal. Tus estadísticas físicas y CAR pasan a 12, tu Defensa base pasa a ser 20 y añades +1 dado de daño a tus hechizos. Obtienes Inmunidad a Aflicciones y efectos de Toque, y tienes activos los hechizos Llamar la Tormenta Esferas del Relámpago, recibiendo así Ventaja en Magia de Tormenta y contadores de escudo iguales a tu Rango (el dado de daño ya está incluido). Tus hechizos de Magia de Tormenta de Rango III o menos no te costarán chi para ser lanzados."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "ascendencia_draconica",
+  "title": "Draconic Ancestry",
+  "category": "Ascendencias",
+  "draft": true,
+  "image": "ascendencia_draconica.jpg",
+  "stats": [],
+  "description": "",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Carisma/Constitución + Rango.",
+    "<strong>Poder Elemental:</strong> Al escoger este Rango, debe escoger un elemento entre Fuego, Frío, Eléctrico y Ácido. Esta elección es irreversible y decidirá varias habilidades que otorga. "
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Furia Dracónica",
+          "tags": [
+            "Draconica",
+            "Mejora"
+          ],
+          "desc": "Despiertas el poder interno de un dragón. Mientras dure este efecto, recibes Ventaja en todos tus tiros y aumentas todos tus Umbrales por RANGO+1. No obstante, cuando acabe este efecto reducirás tus Impactos máximos en 1 por cada dos rondas pasadas en él. ",
+          "cost": "1 Acción",
+          "duration": "Máx 6 rondas",
+          "toggle": {
+            "label": "Furia Dracónica",
+            "adv_all": true,
+            "umbrales": [
+              {
+                "value": "RANGO+1",
+                "categories": "General"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aliento del Dragón",
+          "tags": [
+            "Draconica",
+            "Ataque",
+            "Area"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "area": "Cono pequeño",
+          "damage": "2d6 + CAR/CON",
+          "damage_type": "Fuego/Frío/Eléctrico/Ácido",
+          "desc": "El daño de este ataque será igual al elemento escogido. Recibe además un dado de daño adicional y aumenta su tamaño base en un paso por cada tamaño superior a mediano que tengas. ",
+          "empower": "Aumenta el daño base por un dado. Si empoderas dos veces, el área afectada aumentará por un paso."
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Vínculo Elemental",
+          "tags": [
+            "Draconica",
+            "Pasiva"
+          ],
+          "desc": "Obtienes una habilidad Pasiva relacionada con tu elemento escogido, que será una entre Fuego Interior (Fuego), Alma de Tormenta (Eléctrico), Hijo del Pantano (Ácido) o Adaptación al Frío (Hielo). Aprendes además dos hechizos de Rango II o menos relacionados con dicho elemento, para los cuales podrás emplear tus modificadores de Magia Dracónica. ",
+          "spell_grants": [
+            {
+              "count": 1,
+              "options": [
+                "magia_fuego--1--fuego-interno",
+                "magia_acido--1--hijo-del-pantano",
+                "magia_tormenta--1--alma-de-la-tormenta",
+                "magia_hielo--1--adaptacion-al-frio"
+              ],
+              "label": "Pasiva Elemental"
+            },
+            {
+              "count": 2,
+              "spell_rank": 2,
+              "sources": [
+                "rank:magia_fuego",
+                "rank:magia_hielo",
+                "rank:magia_acido",
+                "rank:magia_tormenta"
+              ],
+              "from_rank": 2
+            }
+          ]
+        },
+        {
+          "name": "Sentidos Dracónicos",
+          "tags": [
+            "Draconica",
+            "Pasiva"
+          ],
+          "desc": "Tienes un sentido de olfato en un radio grande y puedes sentir el calor de todas las criaturas a distancia media. Posees también un sexto sentido que te permite detectar la posición de objetos valiosos cercanos a ti."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": true,
+      "abilities": []
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "abilities": []
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": []
+    },
+    {
+      "rank": "VI",
+      "title": "Legend",
+      "draft": true,
+      "abilities": []
+    }
+  ]
+}

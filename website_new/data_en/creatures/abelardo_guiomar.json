@@ -1,0 +1,242 @@
+{
+  "id": "abelardo_guiomar",
+  "name": "Abelardo Guiomar",
+  "type": "Humanoide",
+  "size": "Medium",
+  "level": 8,
+  "description": "",
+  "hits": 6,
+  "saves": {
+    "FÍS": "+9+1d6",
+    "VOL": "+9+1d6",
+    "MEN": "+9+2d6"
+  },
+  "umbrales": [
+    {
+      "value": 10,
+      "categories": "General",
+      "tier_tpl": "T"
+    },
+    {
+      "value": 15,
+      "categories": "Físico",
+      "tier_tpl": "T+1"
+    },
+    {
+      "value": 15,
+      "categories": "Magia",
+      "tier_tpl": "T+1"
+    }
+  ],
+  "immune": [],
+  "senses": "Sentido Divino, Sentido Arcano, Leer Pensamientos",
+  "speed": "Paso 1",
+  "combat": {
+    "acciones": 3,
+    "reacciones": 2
+  },
+  "traits": [
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "desc": "Sus ataques de armas provocan 3d8 daño adicional de un elemento de su eleccion. Además, al impactar a un enemigo este tira VOL +9 + 2d6 o quedará maldito, teniendo así Desventaja en todos los tiros relacionados con una estadística de su elección hasta que se recupere (podrá repetir el tiro cada ronda). Si tiene éxito en el tiro, no podrá volver a ser maldito. Puede provocar otras maldiciones a discreción del DJ, las cuales pueden tener otras condiciones de activación y eliminación.",
+      "effects": {
+        "extra_damage": [
+          {
+            "dice": "DD",
+            "type": "Fuego",
+            "on": "fisicos",
+            "choose": true,
+            "dice_value": "3d8"
+          }
+        ]
+      },
+      "name": "Azote Castigador",
+      "tags": [
+        "Divina"
+      ],
+      "ability_id": "ab_1794088121470",
+      "mod_tpl": {
+        "desc": "Sus ataques de armas provocan DD daño adicional de un elemento de su eleccion. Además, al impactar a un enemigo este tira VOL +MOD o quedará maldito, teniendo así Desventaja en todos los tiros relacionados con una estadística de su elección hasta que se recupere (podrá repetir el tiro cada ronda). Si tiene éxito en el tiro, no podrá volver a ser maldito. Puede provocar otras maldiciones a discreción del DJ, las cuales pueden tener otras condiciones de activación y eliminación."
+      },
+      "type": "passive",
+      "cost": "",
+      "bonus": "",
+      "range": "",
+      "area": "",
+      "damage": "",
+      "damage_tier": "",
+      "damage_base_type": "",
+      "save": "",
+      "move": ""
+    }
+  ],
+  "actions": [
+    {
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": "1",
+      "damage_base_type": "Cortante",
+      "damage_tier": "MID",
+      "name": "Espada",
+      "tags": [
+        "Arma",
+        "Fisico",
+        "Ataque"
+      ],
+      "ability_id": "ab_1793105102759",
+      "damage": "3d8 + 6 Cortante",
+      "bonus": "+9 + 2d6",
+      "type": "action",
+      "range": "Adyacente",
+      "area": "",
+      "save": "",
+      "move": "",
+      "desc": ""
+    },
+    {
+      "area": "Radio Corto",
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "damage_base_type": "Fuego",
+      "damage_tier": "MID",
+      "desc": "Quema los objetos inflamables en el área afectada.",
+      "name": "Bola de Fuego",
+      "range": "Medium",
+      "tags": [
+        "Fuego",
+        "Ataque",
+        "Area"
+      ],
+      "ability_id": "ab_1793280610420",
+      "damage": "2d8 + 6 Fuego",
+      "bonus": "+9 + 2d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": true,
+      "cost": 1,
+      "desc": "El objetivo está Enredado (FÍS +9 + 2d6 para escapar), o Agarrado si ya se encuentra Enredado. Mientras se encuentre Enredado o Agarrado por este efecto, no podrá lanzar hechizos. ",
+      "name": "Retener Persona",
+      "tags": [
+        "Protectora",
+        "Agarre"
+      ],
+      "ability_id": "ab_1793638445258",
+      "mod_tpl": {
+        "desc": "El objetivo está Enredado (FÍS +MOD para escapar), o Agarrado si ya se encuentra Enredado. Mientras se encuentre Enredado o Agarrado por este efecto, no podrá lanzar hechizos. "
+      },
+      "bonus": "+9 + 2d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 2,
+      "desc": "Hace tres ataques de coste máximo una Acción. Cada ataque consecutivo recibirá un modificador +2 al tiro de ataque y daño. ",
+      "name": "Combo Mortal",
+      "tags": [
+        "Duelo",
+        "Marcial",
+        "Mejora"
+      ],
+      "ability_id": "ab_1793232584202"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Salta dos pasos hacia el cielo y ataca a cada objetivo en una columna media, aumentando el daño base por dos dados. Si impacta a un objetivo volador, deberá tener éxito en un tiro FÍS +9 + 2d6 o caerá al suelo.",
+      "name": "Tajo Aéreo",
+      "tags": [
+        "Duelo",
+        "Marcial",
+        "Mejora"
+      ],
+      "ability_id": "ab_1793232509904",
+      "mod_tpl": {
+        "desc": "Salta dos pasos hacia el cielo y ataca a cada objetivo en una columna media, aumentando el daño base por dos dados. Si impacta a un objetivo volador, deberá tener éxito en un tiro FÍS +MOD o caerá al suelo."
+      }
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Irradia una presencia sobrecogedora. Sus aliados reducen sus efectos de Miedo, Confusión o Desconcertado por un paso, y sus enemigos tiran VOL +9 + 2d6 o sufren Miedo II hasta que se recuperen. Esta habilidad no afectará a enemigos de nivel mayor, y aquellos que tengan éxito no pueden volver a ser afectados por ella.",
+      "name": "Presencia Divina",
+      "tags": [
+        "Divina",
+        "Miedo"
+      ],
+      "ability_id": "ab_1794088036458",
+      "mod_tpl": {
+        "desc": "Irradia una presencia sobrecogedora. Sus aliados reducen sus efectos de Miedo, Confusión o Desconcertado por un paso, y sus enemigos tiran VOL +MOD o sufren Miedo II hasta que se recuperen. Esta habilidad no afectará a enemigos de nivel mayor, y aquellos que tengan éxito no pueden volver a ser afectados por ella."
+      }
+    },
+    {
+      "cost": 1,
+      "desc": "El objetivo recupera 1 Impacto o se recupera de un efecto de estado. Si afecta a un no-muerto, tira VOL +9 + 2d6 o sufre 2d8 + 6 daño Radiante.",
+      "name": "Toque Sanador",
+      "range": "Adyacente",
+      "tags": [
+        "Vida",
+        "Sanacion"
+      ],
+      "ability_id": "toque-sanador_1778751359599",
+      "mod_tpl": {
+        "desc": "El objetivo recupera 1 Impacto o se recupera de un efecto de estado. Si afecta a un no-muerto, tira VOL +MOD o sufre MID daño Radiante."
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry / Dodge",
+      "desc": "",
+      "mod_tpl": {
+        "bonus": "+MOD"
+      },
+      "bonus": "+9 + 2d6"
+    },
+    {
+      "attacks": 1,
+      "bonus_scaled": false,
+      "cost": 1,
+      "desc": "Recibe +10 en un tiro de salvación contra un hechizo de cualquier tipo.",
+      "name": "Aura Protectora",
+      "tags": [
+        "Divina"
+      ],
+      "ability_id": "ab_1794087997914"
+    },
+    {
+      "cost": 1,
+      "desc": "Un objetivo a distancia media repite un tiro y se queda con el resultado que más te convenga. Puede ser anulada con otras habilidades de repetición.",
+      "name": "Milagro Menor",
+      "tags": [
+        "Divina"
+      ],
+      "ability_id": "milagro-menor_1778753435883"
+    },
+    {
+      "cost": 1,
+      "desc": "Obtiene +10 a un tiro de Esquiva o de salvación Físico, y se mueve hasta un paso sin provocar aperturas.",
+      "name": "Evasión",
+      "tags": [
+        "Reflejos",
+        "Defensiva"
+      ],
+      "ability_id": "evasion_1778692238910"
+    }
+  ],
+  "lore": "",
+  "tags": [],
+  "published": false,
+  "tier": "Miniboss",
+  "save_scale": {
+    "FÍS": "mid",
+    "VOL": "mid",
+    "MEN": "bonus"
+  },
+  "image": "abelardo_guiomar.jpg",
+  "image_v": "84baa8aff8"
+}

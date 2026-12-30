@@ -1,0 +1,97 @@
+{
+  "acrobatics": {
+    "name": "Acrobatics",
+    "stat": "dex",
+    "level": 0
+  },
+  "performance": {
+    "name": "Performance",
+    "stat": "cha",
+    "level": 0
+  },
+  "arcana": {
+    "name": "Arcana",
+    "stat": "itl",
+    "level": 0
+  },
+  "athletics": {
+    "name": "Athletics",
+    "stat": "str",
+    "level": 0
+  },
+  "insight": {
+    "name": "Insight",
+    "stat": "wis",
+    "level": 0
+  },
+  "focus": {
+    "name": "Focus",
+    "stat": "itl",
+    "level": 0
+  },
+  "wreck": {
+    "name": "Wreck",
+    "stat": "str",
+    "level": 0
+  },
+  "deception": {
+    "name": "Deception",
+    "stat": "cha",
+    "level": 0
+  },
+  "heroics": {
+    "name": "Heroics",
+    "stat": "str",
+    "level": 0
+  },
+  "intimidate": {
+    "name": "Intimidation",
+    "stat": "str/cha",
+    "level": 0
+  },
+  "sleight-of-hand": {
+    "name": "Sleight of Hand",
+    "stat": "dex",
+    "level": 0
+  },
+  "perception": {
+    "name": "Perception",
+    "stat": "wis",
+    "level": 0
+  },
+  "persuasion": {
+    "name": "Persuasion",
+    "stat": "cha",
+    "level": 0
+  },
+  "first-aid": {
+    "name": "First Aid",
+    "stat": "wis",
+    "level": 0
+  },
+  "health": {
+    "name": "Health",
+    "stat": "con",
+    "level": 0
+  },
+  "stealth": {
+    "name": "Stealth",
+    "stat": "dex",
+    "level": 0
+  },
+  "survival": {
+    "name": "Survival",
+    "stat": "wis",
+    "level": 0
+  },
+  "tinker": {
+    "name": "Tinker",
+    "stat": "itl",
+    "level": 0
+  },
+  "willpower": {
+    "name": "Willpower",
+    "stat": "cha",
+    "level": 0
+  }
+}

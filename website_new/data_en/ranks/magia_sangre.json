@@ -1,0 +1,121 @@
+{
+  "id": "magia_sangre",
+  "title": "Blood Magic",
+  "category": "Elementalismo",
+  "draft": true,
+  "image": "magia_sangre.jpg",
+  "stats": [],
+  "description": "",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Sabiduría/Carisma + Rango.",
+    "<strong>Parada mágica:</strong> Usas esta magia para tiros de parada y salvaciones."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Espasmos",
+          "tags": [
+            "Sangre",
+            "Afliccion"
+          ],
+          "desc": "El objetivo debe tener éxito en un tiro de salvación de Voluntad o se mueve de manera incontrolada, sufriendo Enfermado I y moviéndose un paso en una dirección aleatoria.",
+          "cost": "1 Acción",
+          "range": "Medium",
+          "empower": "Afecta a un objetivo adicional que puedas alcanzar."
+        },
+        {
+          "name": "Sentido Sanguíneo",
+          "tags": [
+            "Sangre",
+            "Pasiva"
+          ],
+          "desc": "Aumenta tu umbral al daño Necrótico por Rango + 1, y puedes sentir la presencia de todas las criaturas con sangre a distancia media. ",
+          "umbrales": [
+            {
+              "value": "RANGO+1",
+              "categories": "Necrótico"
+            }
+          ]
+        },
+        {
+          "name": "Drenar Sangre",
+          "tags": [
+            "Sangre",
+            "Afliccion"
+          ],
+          "desc": "El objetivo debe tener éxito en un tiro de salvación de Voluntad o sufre 1d6 + INT/SAB daño Necrótico (la mitad de daño en caso de fracaso). Si este ataque provoca por lo menos un impacto, te recuperas un impacto. Aquellos objetivos que hayan sufrido por lo menos un Impacto tienen Desventaja en este tiro.",
+          "cost": "1 Acción, 1 Chi",
+          "range": "Adyacente",
+          "empower": "Aumenta el daño por un dado y te recuperas hasta un impacto adicional si has provocado 2 o más impactos."
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Biografía Sanguínea",
+          "tags": [
+            "Sangre",
+            "Duradera"
+          ],
+          "desc": "Analizas cuidadosamente una muestra de sangre durante un minuto para obtener información valiosa sobre ella, como el tiempo que lleva extraída, la salud de su propietario, sus capacidades físicas u otra información que vea adecuada el DJ. Si te vuelves a encontrar con un objetivo del que tengas una muestra, tendrás Ventaja en todos tus tiros de Magia de Sangre contra él.",
+          "cost": "3 Acciones, 1 Chi",
+          "duration": "Permanente",
+          "toggle": {
+            "label": "Biografía Sanguínea",
+            "adv_tags": [
+              "Sangre"
+            ]
+          }
+        },
+        {
+          "name": "Defensa Sanguínea",
+          "tags": [
+            "Sangre",
+            "Reacción"
+          ],
+          "desc": "Un objetivo que te haya impactado deberá tener éxito en un tiro de salvación de Voluntad o falla automáticamente su ataque. ",
+          "cost": "1 Reacción, 1 Chi",
+          "range": "Medium"
+        },
+        {
+          "name": "Armas de Sangre",
+          "tags": [
+            "Sangre",
+            "Duradera"
+          ],
+          "desc": "Crea un arma a partir de su propia sangre, la cual empleará su modificador de Magia de Sangre para todos sus tiros, costar  una Acción para utilizar y tendrá 2d6 daño base, el cual estará modificado por su estadística de SAB o CAR. ",
+          "cost": "1 Acción",
+          "duration": "6 rondas",
+          "empower": "Un ataque natural o de arma de sangre provoca 1d6 daño Necrótico al impactar. Si empodera una segunda vez, podrá curarse un impacto si ha provocado por lo menos un impacto con su arma de igual manera que Drenar Sangre."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": true,
+      "abilities": []
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "abilities": []
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": []
+    }
+  ]
+}

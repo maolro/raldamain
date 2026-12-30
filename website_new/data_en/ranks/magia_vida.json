@@ -1,0 +1,303 @@
+{
+  "id": "magia_vida",
+  "title": "Life Magic",
+  "category": "Ocultismo",
+  "draft": true,
+  "image": "magia_vida.jpg",
+  "stats": [
+    "Sabiduría",
+    "Chi"
+  ],
+  "description": "Conoces los secretos de la energía vital pura que permea el universo. Sanas heridas, purgas venenos y usas la luz como arma para castigar a los impíos o crear explosiones de energía pura.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Sabiduría/Carisma + Rango.",
+    "<strong>Fuerza vital:</strong> La potencia depende del entorno (Ventaja/Desventaja según flujo de energía).",
+    "<strong>Defensa vital:</strong> Usas Magia de Vida para tiros defensivos y salvaciones contra Vida, Sombría, Muerte y Fuego."
+  ],
+  "rules_refs": [
+    "Contadores de Escudo (ver manual_core.md § Valores Defensivos)",
+    "Concentración (ver manual_core.md § El Combate)",
+    "Tipos de Daño - Radiante (ver manual_core.md § El Combate)"
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Toque Sanador",
+          "tags": [
+            "Vida",
+            "Sanación",
+            "Toque",
+            "Magia"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Touch",
+          "desc": "Cura un impacto a un aliado adyacente. Si esta habilidad se usa en un no-muerto, este deberá tener éxito en un tiro de salvación de Voluntad o sufrirá 1d6 + SAB/CAR daño Radiante.",
+          "empower": "Cura un impacto o elimina un efecto de estado adicional, o añade un dado de daño adicional is afectas a un no-muerto.",
+          "show_mod": true
+        },
+        {
+          "name": "Rayo Luminoso",
+          "tags": [
+            "Vida",
+            "Ataque",
+            "A Distancia",
+            "Radiante",
+            "Magia"
+          ],
+          "cost": "1 Acción",
+          "range": "Medium",
+          "empower": "Añade un dado de daño adicional.",
+          "damage": "1d6 + SAB/CAR",
+          "damage_type": "Radiante"
+        },
+        {
+          "name": "Halo Cegador",
+          "tags": [
+            "Vida",
+            "Visual",
+            "Área",
+            "Radiante",
+            "Magia"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "area": "Radio corto",
+          "desc": "Los objetivos deben tener éxito en un tiro de Voluntad o sufren 1d6 + SAB/CAR daño Radiante y quedan Desconcertados una ronda. ",
+          "empower": "Permanece como un aura durante una ronda, haciendo así que todo objetivo que te impacte sufra sus efectos."
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Vínculo Vital",
+          "tags": [
+            "Vida",
+            "Sanación",
+            "Toque",
+            "Duradero"
+          ],
+          "range": "Adyacente",
+          "duration": "Focus",
+          "desc": "Compartes vida con el objetivo, permitiéndote absorber hasta la mitad de los impactos que reciba (redondeando hacia arriba). Solo puedes tener un vínculo activo y es necesario que se encuentre a distancia media.",
+          "cost": "2 Acciones, 1 Chi",
+          "empower": "El aliado vinculado recupera un impacto. "
+        },
+        {
+          "name": "Barrera Luminosa",
+          "tags": [
+            "Vida",
+            "Reacción",
+            "Radiante"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "range": "Medium",
+          "area": "Esfera pequeña o línea media",
+          "duration": "Una Ronda",
+          "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo RANGOx3 puntos de daño. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación de Voluntad o sufren 1d6 + SAB/CAR daño Radiante y Desconcertado I durante una ronda."
+        },
+        {
+          "name": "Infusión Luminosa",
+          "tags": [
+            "Vida",
+            "Pasiva"
+          ],
+          "desc": "Puedes emplear tu modificador de Magia de Vidapara tus tiros de ataque con armas y esquiva, o aplicar técnicas de armas a ataques de Magia de Vida. No puede aplicarse a Armas de Fuego.",
+          "replace_mod": [
+            "Esquiva",
+            "Arma"
+          ],
+          "empower": "Un ataque físico provoca 2d6 daño Radiante adicional. Este daño adicional aumenta por un dado por cada Rango adicional que recibas.",
+          "toggle": {
+            "label": "",
+            "damage": "+(RANGO)d6",
+            "damage_type": "Radiante"
+          }
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "passive": "Todos los dados de daño de Vida pasan a ser d8.",
+      "abilities": [
+        {
+          "name": "Luz Viviente",
+          "tags": [
+            "Vida",
+            "Reacción"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "desc": "Te transformas en luz, evitando automáticamente un ataque enemigo y teletransportándote a otra posición a distancia media. Esta habilidad no funciona si te encuentras en un lugar a oscuras ni contra ataques de área del tamaño suficiente."
+        },
+        {
+          "name": "Sanación Superior",
+          "tags": [
+            "Vida",
+            "Curación",
+            "Toque"
+          ],
+          "cost": "1 Acción, 2 Chi",
+          "range": "Adyacente",
+          "desc": "El objetivo recupera 2 Impactos y se cura de todos los efectos de estado que tenga activos. ",
+          "empower": "Afecta a un objetivo adicional."
+        },
+        {
+          "name": "Telaraña de Vida",
+          "tags": [
+            "Vida",
+            "Curación",
+            "Ambiental"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "area": "Radio medio",
+          "duration": "Focus",
+          "desc": "urante el resto del combate recibes Ventaja en todos tus tiros de Magia de Vida y aumenta su daño base de habilidades de Vida por un dado adicional. El espacio a distancia grande brillará con luz, requiriendo que todos los efectos Sombríos te superen en un tiro enfrentado además que no podrán crearse No-Muertos.",
+          "show_mod": true,
+          "toggle": {
+            "label": "Telaraña de Vida",
+            "damage": "+1 dado",
+            "damage_tags": [
+              "Vida"
+            ],
+            "adv_tags": [
+              "Vida"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Espadas de Justicia",
+          "tags": [
+            "Vida",
+            "Defensiva",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "duration": "Focus",
+          "desc": "Invocas espadas de luz que te protegen. Obtienes contadores de escudo iguales a tu Rango. Mientras el hechizo persista, puedes lanzar Rayo de Luz o Toque Sanador como acción bonus a distancia media.",
+          "empower": "Repones un contador de escudo perdido."
+        },
+        {
+          "name": "Transferencia Vital",
+          "tags": [
+            "Vida",
+            "Curación",
+            "Toque",
+            "Duradera"
+          ],
+          "cost": "3 acciones, 2 chi",
+          "range": "Touch",
+          "duration": "Una hora",
+          "desc": "Vinculas a 2 aliados contigo. El daño recibido por cualquiera de los vinculados se reparte entre todos (ignora resistencias). La sanación recibida puede compartirse a voluntad entre los vinculados.",
+          "empower": "Tu siguiente sanación afecta a todos los vinculados."
+        },
+        {
+          "name": "Castigo Celestial",
+          "tags": [
+            "Vida",
+            "Ataque",
+            "Área",
+            "Radiante"
+          ],
+          "cost": "1 acción, 2 chi",
+          "area": "Línea Mediana",
+          "crit": "El objetivo sufre quemadura media y queda con Confundido-1 durante 1 ronda.",
+          "duration": "Instantáneo",
+          "desc": "Desatas un rayo devastador de luz que inflige 2d8 + CAR daño Radiante e inflige quemadura leve. A distancia corta, el ataque no puede ser esquivado.",
+          "empower": "Realizas un segundo ataque en una dirección diferente."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "passive": "Todos los dados de daño de Vida pasan a ser d10.",
+      "abilities": [
+        {
+          "name": "Explosión Solar",
+          "tags": [
+            "Vida",
+            "Ataque",
+            "Área",
+            "Sanación",
+            "Visual"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "area": "Esfera mediana",
+          "crit": "Los objetivos sufren quemadura media y quedan con Confundido-1 durante 1 ronda.",
+          "duration": "Instantáneo",
+          "desc": "Liberas una explosión de energía solar que inflige 2d10 + CAR daño Radiante e inflige quemadura media a los enemigos. Los aliados vinculados en el área se curan Rango + 2 Vitalidad y reducen su Herido (permanente) un nivel.",
+          "empower": "Aumenta el radio un paso y permite seleccionar objetivos individuales para daño o curación."
+        },
+        {
+          "name": "Milagro de Sanación",
+          "tags": [
+            "Vida",
+            "Sanación",
+            "Toque"
+          ],
+          "cost": "1 acción, 3 chi",
+          "range": "Touch",
+          "duration": "Instantáneo",
+          "desc": "Restauras toda la Vitalidad del objetivo y Rango + 2 PV. Eliminas todo el Herido (permanente) y aflicciones. Puede resucitar a una criatura muerta hace menos de 1 hora.",
+          "empower": "Puedes lanzarlo sobre ti mismo como acción bonus."
+        },
+        {
+          "name": "Sello de Regeneración",
+          "tags": [
+            "Vida",
+            "Curación",
+            "Toque",
+            "Duradero"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "range": "Touch",
+          "duration": "Seis rondas",
+          "desc": "Colocas un sello de regeneración sobre el objetivo. Al inicio de cada turno, el objetivo recupera Rango + 2 Vitalidad y reduce Herido (permanente) o aflicción un paso.",
+          "empower": "El objetivo regenera el doble esta ronda."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Ascended",
+      "draft": true,
+      "passive": "Hechizos de Vida de Rango IV cuestan -1 acción.",
+      "abilities": [
+        {
+          "name": "Fuente de toda la vida",
+          "tags": [
+            "Vida",
+            "Ambiental",
+            "Ataque",
+            "Área",
+            "Sostenida",
+            "Radiante"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "area": "Radio grande",
+          "crit": "Los objetivos quedan con Confundido-1 durante una ronda.",
+          "duration": "Siete rondas",
+          "desc": "Desatas una fuente de energía vital pura. El ataque inicial inflige 3d10 + CAR daño Radiante. Durante la sobrecarga: obtienes Ventaja en tiros de Vida, las criaturas vivas aliadas recuperan Rango + 2 Vitalidad al inicio de cada turno, las criaturas que mueran resucitan inmediatamente a 1 PV (una vez) y los no-muertos y criaturas malignas sufren daño continuo.",
+          "empower": "N/A"
+        }
+      ]
+    }
+  ]
+}

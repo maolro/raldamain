@@ -1,0 +1,305 @@
+{
+  "id": "magia_aire",
+  "title": "Air Magic",
+  "category": "Elementalismo",
+  "draft": true,
+  "image": "magia_aire.jpg",
+  "stats": [
+    "Sabiduría",
+    "Carisma",
+    "Chi"
+  ],
+  "description": "Tienes un control absoluto sobre el aire, manipulándolo para crear desde brisas hasta huracanes y desastres naturales. Tus hechizos se centran en el movimiento, empujar enemigos, crear barreras de viento y asfixiar a tus oponentes.",
+  "parry": {
+    "name": "Magic Parry",
+    "tag": "Aire",
+    "against": "Naturaleza, Gravitatoria, Agua y Telekinesia"
+  },
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Sabiduría/Carisma + Rango.",
+    "<strong>Parada mágica:</strong> Usas Magia de Aire para tiros de parada y salvaciones contra Naturaleza, Gravitatoria, Agua y Telekinesia."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Vendaval",
+          "tags": [
+            "Aire",
+            "Maniobra",
+            "Físico",
+            "Área"
+          ],
+          "cost": "2 Acciones, 1 Chi",
+          "desc": "Todos los objetivos en el área afectada deben tener éxito en un tiro de salvación Físico o sufren 3d6 + SAB daño Contundente y son empujados dos pasos. Este ataque disipará todos los efectos gaseosos a su paso y las criaturas voladoras afectadas caen al suelo. ",
+          "empower": "Vuelve a emplear este hechizo en la misma zona sin la necesidad de gastar acciones adicionales.",
+          "area": "Cono Medio",
+          "show_mod": true
+        },
+        {
+          "name": "Tajo de los Vientos",
+          "tags": [
+            "Aire",
+            "Ataque",
+            "A distancia",
+            "Físico"
+          ],
+          "cost": "1+ Acciones",
+          "range": "Medium",
+          "desc": "Este ataque ignora ocultamiento. Puedes gastar una acción adicional para incrementar el daño base de este ataque por un dado.",
+          "empower": "Haz un ataque contra un objetivo adicional o haz un segundo ataque contra el mismo objetivo.",
+          "damage": "1d6 + SAB/CAR",
+          "damage_type": "Cortante",
+          "show_mod": false
+        },
+        {
+          "name": "Agilidad del Aire",
+          "tags": [
+            "Aire",
+            "Pasiva"
+          ],
+          "desc": "Aumenta todas tus velocidades por un paso y obtienes velocidad de Salto igual a tu velocidad base, además que no sufres daño de caída salvo que estés incapacitado. Puedes también emplear tu modificador de Magia de Aire para todos tus tiros de salvación Físicos o Esquiva en el caso que sea más alto.",
+          "replace_mod": [
+            "Físico",
+            "Esquiva"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Muro de los Vientos",
+          "tags": [
+            "Aire",
+            "Defensiva",
+            "Duradera"
+          ],
+          "cost": "1 Reacción, 1 Chi",
+          "range": "Medium",
+          "area": "Esfera pequeña o línea mediana",
+          "duration": "Focus",
+          "desc": "Crea un muro que protege a todos en un radio corto, absorbiendo RANGOx3 puntos de daño e impidiendo el paso de efectos gaseosos. Todos los enemigos que te hagan ataques cuerpo a cuerpo deben tener éxito en un tiro de salvación Físico o sufren 1d6 + CAR daño Cortante y son empujados un paso."
+        },
+        {
+          "tags": [
+            "Aire",
+            "Agarre"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "range": "Medium",
+          "name": "Agarre del Aire",
+          "desc": "El afectado debe tener éxito en un tiro de salvación Físico o queda Enredado y es arrastrado un paso en cualquier dirección, lo cual le provocaría 1d6 + SAB/CAR daño Contundente si choca con una superficie sólida. Si ya está Enredado por este efecto, pasará a estar Agarrado.",
+          "empower": "Afecta a un objetivo adicional que alcances con este hechizo."
+        },
+        {
+          "tags": [
+            "Pasiva",
+            "Aire"
+          ],
+          "desc": "Tus ataques físicos cuentan como mágicos y aumentan su alance por un paso. Además, puedes emplear tu modificador de Magia de Aire para todos tus tiros de ataque, defensa y técnicas de combate relacionados con ellos. No puede aplicarse a Armas de Fuego.",
+          "name": "Infusión de Viento",
+          "replace_mod": [
+            "Arma",
+            "Parada"
+          ],
+          "empower": "Aumenta el daño base de un ataque Físico o Natural por un dado."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": true,
+      "passive": "Todos tus hechizos de Aire sustituyen sus dados de daño por d8.",
+      "abilities": [
+        {
+          "name": "Agarre del Aire",
+          "tags": [
+            "Aire",
+            "Agarre",
+            "Físico",
+            "Duradera"
+          ],
+          "cost": "2 chi",
+          "range": "Medium",
+          "crit": "Objetivo con Fatigado-1.",
+          "duration": "Focus",
+          "desc": "Un objetivo que logres empujar o derribar con un efecto de Aire debe tener éxito en un tiro de salvación Físico o queda agarrado. Este agarre durará hasta que reciba un impacto o se libere, además que puedes emplear una acción para moverlo un paso en cualquier dirección.",
+          "empower": "Afecta a una criatura adicional con este hechizo."
+        },
+        {
+          "name": "Controlar Vientos",
+          "tags": [
+            "Aire",
+            "Ambiental",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "area": "Esfera grande",
+          "duration": "Focus",
+          "desc": "Generas vientos fuertes que crean terreno difícil para vuelo y disipan efectos gaseosos. Mientras este efecto permanezca activo, recibes Ventaja en todos tus tiros de Magia de Aire y provocas un dado de daño adicional con ellos (si tienes también Magia de Tormenta, esta habilidad le dará las mismas mejoras). Además, todos los ataques A Distancia recibirán Desventaja salvo que tú lo decidas.",
+          "empower": "El siguiente hechizo de Aire cuesta -1 acción (mínimo 1)"
+        },
+        {
+          "tags": [
+            "Aire",
+            "Duradera"
+          ],
+          "desc": "Obtienes Velocidad de Vuelo 2 y Ventaja en todos tus tiros de Esquiva. Este hechizo solo puede lanzarse en entornos con vientos fuertes.",
+          "name": "Viajero de los Cielos",
+          "cost": "1 acción, 2 chi",
+          "duration": "Focus",
+          "empower": "Suma +10 a un tiro de Esquiva o salvación Físico, y vuela un paso en cualquier dirección. "
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Tornado",
+          "tags": [
+            "Aire",
+            "Ataque",
+            "Área",
+            "Agarre",
+            "Físico",
+            "Duradero"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "area": "Cilindro pequeño",
+          "crit": "Fallo automático en agarre o no puede escapar.",
+          "duration": "Focus",
+          "desc": "Todos los objetivos en el área afectada sufren 3d8 + SAB/CAR daño Contundente y quedan enredados (deben tener éxito en un tiro de salvación físico para escapar). Mientras estén enredados, quedarán suspendidos en el aire y se moverán con el tornado además que con cada intento fracasado sufrirán 2d8 + SAB/CAR daño Contundente. \nMientras el tornado permanezca activo, puedes moverlo un paso como acción, atacando con él a cada criatura que se encuentre en su camino,",
+          "empower": "Crea un tornado adicional o aumenta el tamaño un paso y su daño por un dado."
+        },
+        {
+          "name": "Vientos Protectores",
+          "tags": [
+            "Aire",
+            "Defensivo",
+            "Duradero"
+          ],
+          "cost": "1 acción, 2 chi",
+          "duration": "Focus",
+          "desc": "Obtienes Resistencia a ataques a distancia e Inmunidad a efectos Gaseosos además de contadores de escudo iguales a tu Rango. Puedes gastar un contador de escudo para emplear la habilidad de Empoderar de Viajero de los Cielos.",
+          "empower": "Recupera 1 contador de escudo (+1 adicional si hay vientos fuertes)."
+        },
+        {
+          "tags": [
+            "Aire",
+            "Ataque",
+            "Área",
+            "Físico"
+          ],
+          "cost": "1 acción, 2 chi",
+          "area": "Cono mediano",
+          "crit": "Inflige Herido-2 (permanente) a todos los afectados.",
+          "duration": "Instantáneo",
+          "desc": "Haz un ataque contra todos los objetivos el el área afectada que inflige 4d8 + SAB/CAR daño Cortante al impactar y Herido-1 (permanente). Los afectados tienen Desventaja en tiros de Esquiva y perderán un contador de escudo.",
+          "empower": "El siguiente uso este turno de este hechizo no cuesta chi o aumenta el daño por un dado y el área afectada por un paso.",
+          "name": "Viento Cortante"
+        }
+      ],
+      "passive": "Aumenta estadística de Sabiduría por 1"
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "passive": "Todos tus hechizos de Aire sustituyen sus dados de daño por d10. ",
+      "abilities": [
+        {
+          "name": "Huracán",
+          "tags": [
+            "Aire",
+            "Ataque",
+            "Área",
+            "Físico"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "area": "Cono grande",
+          "duration": "Instantáneo",
+          "desc": "Haz un ataque contra todos los objetivos en el área afectada que provoca 4d10 + SAB/CAR daño Contundente además de empujar dos pasos y tropezar. Este ataque destruirá todas las estructuras frágiles y las criaturas voladoras tienen Desventaja defendiéndose y caerán al suelo al fallar.\n\nHasta el principio de tu siguiente turno, el aire será terreno difícil para voladores y forzando a toda criatura que intente alzar el vuelo a superar un tiro de salvación Físico.",
+          "empower": "Lanza de nuevo este ataque contra la misma zona afectada.",
+          "crit": "Los afectados sufren Herido-1 (permanente)."
+        },
+        {
+          "name": "Esfera de Vacío",
+          "tags": [
+            "Aire",
+            "Aflicción",
+            "Área",
+            "Duradero",
+            "Físico"
+          ],
+          "cost": "2 acciones, 3 chi",
+          "area": "Esfera pequeña",
+          "crit": "Los afectados quedan con Fatigado-3.",
+          "duration": "Focus",
+          "desc": "Drenas todo el aire de la zona afectada, forzando a tus objetivos a tener éxito en un tiro de salvación Físico o quedan con Fatigado-1 y sufren 3d10 + SAB/CAR daño Necrótico. La esfera permanecerá hasta que pierdas la conecntración y quienes permanezcan en ella al final de su turno o se muevan ahí sufrirán de nuevo sus efectos.",
+          "empower": "Recuperas 5 Vitalidad por cada fallo enemigo."
+        },
+        {
+          "name": "Uno con el Viento",
+          "tags": [
+            "Aire",
+            "Ataque",
+            "Físico"
+          ],
+          "cost": "1 reacción, 2 chi",
+          "duration": "Concentración/Una ronda",
+          "desc": "Te transformas en aire viviente, recibiendo así Inmunidad a efectos Físicos, Aflicciones, Mentales, Miedo y Agarres a costa de Vulnerabilidad a efectos de Aire (quienes podrán agarrarte con normalidad).\n\nEste efecto permanecerá activo hasta que pierdas la concentración o pase una ronda. Hasta que eso ocurra, contarás como incorpóreo y serás invisible, pero solo podrás emplear hechizos de Magia de Aire.",
+          "empower": "Extiende el efecto durante una ronda adicional."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Forma Elemental",
+          "tags": [
+            "Aire",
+            "Duradera"
+          ],
+          "desc": "Obtienes +20 Vitalidad temporal. Tus estadísticas de DES, CON, SAB y CAR pasan a 12, tu Defensa base pasa a ser 20 y añades +1 dado de daño a tus hechizos. Obtienes Inmunidad a Aflicciones y efectos de Toque además que estás bajo los efectos de Viajero de los Cielos y Vientos Protectores, recibiendo así vuelo y contadores de escudo iguales a tu Rango. Tus hechizos de Magia de Aire de Rango III o menos no te costarán chi para ser lanzados.",
+          "cost": "1 acción, 5 chi",
+          "duration": "Seis rondas",
+          "toggle": {
+            "label": "Forma Elemental",
+            "damage": "+1 dado",
+            "adv": [
+              "Aire"
+            ],
+            "stat_min": 12,
+            "stat_min_list": [
+              "des",
+              "con",
+              "sab",
+              "car"
+            ],
+            "immunities": [
+              "Affliction",
+              "Touch"
+            ],
+            "ce": "rango"
+          }
+        }
+      ],
+      "passive": "Aumenta estadística de Carisma por 1"
+    }
+  ]
+}

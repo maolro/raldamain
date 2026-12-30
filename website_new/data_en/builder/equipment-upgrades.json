@@ -1,0 +1,321 @@
+{
+  "armor": {
+    "arcana": {
+      "description": "Aumenta su umbral Mágico tanto como su armadura aumenta el umbral Físico",
+      "ep": 2,
+      "magical": true,
+      "name": "Arcana",
+      "umbral_mirror": "Magia"
+    },
+    "ignifuga": {
+      "description": "Aumenta su umbral de Fuego tanto como su Material Superior aumenta el Físico.",
+      "ep": 1,
+      "magical": true,
+      "name": "Ignífuga",
+      "umbral_mirror": "Fuego"
+    },
+    "infundida-1": {
+      "chi": 2,
+      "description": "Otorga +2 Chi y dos hechizos de Rango I, lanzados con modificador +5 si el tuyo no es mayor.",
+      "ep": 2,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida I",
+      "spells": {
+        "count": 2,
+        "mod": 5,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 1
+      }
+    },
+    "infundida-2": {
+      "chi": 3,
+      "description": "Otorga +3 Chi y tres hechizos de Rango II o menos, lanzados con modificador +7 si el tuyo no es mayor.",
+      "ep": 3,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida II",
+      "spells": {
+        "count": 3,
+        "mod": 7,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 2
+      }
+    },
+    "infundida-3": {
+      "chi": 4,
+      "description": "Otorga +4 Chi y cuatro hechizos de Rango III o menos, lanzados con modificador +9 si el tuyo no es mayor.",
+      "ep": 4,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida III",
+      "spells": {
+        "count": 4,
+        "mod": 9,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 3
+      }
+    },
+    "infundida-4": {
+      "chi": 5,
+      "description": "Otorga +5 Chi y cinco hechizos de Rango IV o menos, lanzados con modificador +11 si el tuyo no es mayor.",
+      "ep": 5,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida IV",
+      "spells": {
+        "count": 5,
+        "mod": 11,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 4
+      }
+    },
+    "infundida-5": {
+      "chi": 6,
+      "description": "Otorga +6 Chi y cinco hechizos de Rango V o menos, lanzados con modificador +13 si el tuyo no es mayor.",
+      "ep": 6,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida V",
+      "spells": {
+        "count": 5,
+        "mod": 13,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 5
+      }
+    },
+    "invernal": {
+      "description": "Aumenta su umbral de Frío tanto como su Material Superior aumenta el Físico.",
+      "ep": 1,
+      "magical": true,
+      "name": "Invernal",
+      "umbral_mirror": "Frío"
+    },
+    "material-superior-1": {
+      "description": "Aumenta su umbral Físico en 2. Solo puede romperla un arma de Material Superior I o superior.",
+      "ep": 1,
+      "group": "material",
+      "name": "Material Superior I",
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 2
+        }
+      ]
+    },
+    "material-superior-2": {
+      "description": "Aumenta su umbral Físico en 4. Solo puede romperla un arma de Material Superior II o superior.",
+      "ep": 2,
+      "group": "material",
+      "name": "Material Superior II",
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 4
+        }
+      ]
+    },
+    "material-superior-3": {
+      "description": "Aumenta su umbral Físico en 6. Solo puede romperla un arma de Material Superior III o superior.",
+      "ep": 3,
+      "group": "material",
+      "name": "Material Superior III",
+      "umbrales": [
+        {
+          "categories": "Físico",
+          "value": 6
+        }
+      ]
+    },
+    "prisa": {
+      "actions": 1,
+      "description": "Quien la lleva tiene +1 Acción por ronda.",
+      "ep": 2,
+      "magical": true,
+      "name": "Prisa"
+    }
+  },
+  "weapons": {
+    "gelida": {
+      "description": "Al impactar inflige además daño Frío igual a su daño base sin modificar.",
+      "ep": 2,
+      "extra_damage_type": "Frío",
+      "magical": true,
+      "name": "Gélida"
+    },
+    "hiriente": {
+      "description": "Su daño reduce los impactos máximos del objetivo. Solo se recuperan con magia curativa de Rango III o superior, o con un descanso largo.",
+      "ep": 2,
+      "magical": true,
+      "name": "Hiriente"
+    },
+    "ignea": {
+      "description": "Al impactar inflige además daño Fuego igual a su daño base sin modificar.",
+      "ep": 2,
+      "extra_damage_type": "Fuego",
+      "magical": true,
+      "name": "Ígnea"
+    },
+    "infundida-1": {
+      "chi": 2,
+      "description": "Otorga +2 Chi y dos hechizos de Rango I, lanzados con modificador +5 si el tuyo no es mayor.",
+      "ep": 2,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida I",
+      "spells": {
+        "count": 2,
+        "mod": 5,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 1
+      }
+    },
+    "infundida-2": {
+      "chi": 3,
+      "description": "Otorga +3 Chi y tres hechizos de Rango II o menos, lanzados con modificador +7 si el tuyo no es mayor.",
+      "ep": 3,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida II",
+      "spells": {
+        "count": 3,
+        "mod": 7,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 2
+      }
+    },
+    "infundida-3": {
+      "chi": 4,
+      "description": "Otorga +4 Chi y cuatro hechizos de Rango III o menos, lanzados con modificador +9 si el tuyo no es mayor.",
+      "ep": 4,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida III",
+      "spells": {
+        "count": 4,
+        "mod": 9,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 3
+      }
+    },
+    "infundida-4": {
+      "chi": 5,
+      "description": "Otorga +5 Chi y cinco hechizos de Rango IV o menos, lanzados con modificador +11 si el tuyo no es mayor.",
+      "ep": 5,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida IV",
+      "spells": {
+        "count": 5,
+        "mod": 11,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 4
+      }
+    },
+    "infundida-5": {
+      "chi": 6,
+      "description": "Otorga +6 Chi y cinco hechizos de Rango V o menos, lanzados con modificador +13 si el tuyo no es mayor.",
+      "ep": 6,
+      "group": "infundida",
+      "magical": true,
+      "name": "Infundida V",
+      "spells": {
+        "count": 5,
+        "mod": 13,
+        "sources": [
+          "cat:Arcana",
+          "cat:Elementalismo",
+          "cat:Ocultismo",
+          "cat:Religión"
+        ],
+        "tier": 5
+      }
+    },
+    "material-superior-1": {
+      "description": "Aumenta sus dados de daño un paso. Solo puede romperla un arma de Material Superior I o superior.",
+      "dice_steps": 1,
+      "ep": 1,
+      "group": "material",
+      "name": "Material Superior I"
+    },
+    "material-superior-2": {
+      "description": "Aumenta sus dados de daño dos pasos. Solo puede romperla un arma de Material Superior II o superior.",
+      "dice_steps": 2,
+      "ep": 2,
+      "group": "material",
+      "name": "Material Superior II"
+    },
+    "material-superior-3": {
+      "description": "Aumenta sus dados de daño tres pasos. Solo puede romperla un arma de Material Superior III o superior.",
+      "dice_steps": 3,
+      "ep": 3,
+      "group": "material",
+      "name": "Material Superior III"
+    },
+    "necrotica": {
+      "description": "Al impactar inflige además daño Necrótico igual a su daño base sin modificar.",
+      "ep": 2,
+      "extra_damage_type": "Necrótico",
+      "magical": true,
+      "name": "Necrótica"
+    },
+    "radiante": {
+      "description": "Al impactar inflige además daño Radiante igual a su daño base sin modificar.",
+      "ep": 2,
+      "extra_damage_type": "Radiante",
+      "magical": true,
+      "name": "Radiant"
+    },
+    "tajo-dimensional": {
+      "description": "Su daño cuenta como Mágico en lugar de Físico, y puede golpear a criaturas Desplazadas, Desfasadas o tras paredes.",
+      "ep": 3,
+      "magical": true,
+      "name": "Tajo Dimensional"
+    }
+  }
+}

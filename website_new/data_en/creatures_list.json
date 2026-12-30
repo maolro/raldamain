@@ -1,0 +1,515 @@
+[
+  {
+    "id": "elemental_fuego",
+    "name": "Elemental de Fuego",
+    "type": "Espíritu",
+    "level": 5,
+    "size": "Large",
+    "image": "creatures/elemental_fuego.jpg",
+    "description": "",
+    "image_v": "44aefa3b60"
+  },
+  {
+    "id": "elemental_agua",
+    "name": "Elemental de Agua",
+    "type": "Espíritu",
+    "level": 5,
+    "size": "Large",
+    "image": "creatures/elemental_agua.jpg",
+    "description": "",
+    "image_v": "7ed8ab69ba"
+  },
+  {
+    "id": "fenix_oscuro",
+    "name": "Fénix Oscuro",
+    "type": "Espíritu",
+    "level": 17,
+    "size": "Large",
+    "image": "",
+    "description": "",
+    "image_v": "7b528669f7"
+  },
+  {
+    "id": "filo_de_los_cielos",
+    "name": "Filo de los Cielos",
+    "type": "Humanoide",
+    "level": 17,
+    "size": "Medium",
+    "image": "",
+    "description": "",
+    "image_v": "77d22717ca"
+  },
+  {
+    "id": "dragon_abisal",
+    "name": "Dragón Abisal",
+    "type": "Abisal",
+    "level": 17,
+    "size": "Huge",
+    "image": "",
+    "description": "",
+    "image_v": "10caa48e0b"
+  },
+  {
+    "id": "contemplador",
+    "name": "Contemplador",
+    "type": "Abisal",
+    "level": 14,
+    "size": "Large",
+    "image": "",
+    "description": "",
+    "image_v": "fd38561bc2"
+  },
+  {
+    "id": "kurungor",
+    "name": "Kurungor",
+    "type": "Abisal",
+    "level": 17,
+    "size": "Gigantic",
+    "image": "",
+    "description": "",
+    "image_v": "61badc3c23"
+  },
+  {
+    "id": "tirano_sombrio",
+    "name": "Tirano Sombrío",
+    "type": "Abisal",
+    "level": 20,
+    "size": "Medium",
+    "image": "",
+    "description": "",
+    "image_v": "a1ab507fa3"
+  },
+  {
+    "id": "fenix_mitico",
+    "name": "Fénix Mítico",
+    "type": "Espíritu",
+    "level": 23,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "titan_mitico",
+    "name": "Titán Mítico",
+    "type": "Humanoide",
+    "level": 23,
+    "size": "Gigantic",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "veterano",
+    "name": "Veterano",
+    "type": "Humanoide",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "elemental_de_planta",
+    "name": "Elemental de Planta",
+    "type": "Espíritu",
+    "level": 5,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "driada",
+    "name": "Dríada",
+    "type": "Espíritu",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "sabueso_infernal",
+    "name": "Sabueso Infernal",
+    "type": "Infernal",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "spator",
+    "name": "Spator",
+    "type": "Infernal",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "lobo_invernal",
+    "name": "Lobo Invernal",
+    "type": "Espíritu",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "oso",
+    "name": "Oso",
+    "type": "Bestia",
+    "level": 5,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "aguila_gigante",
+    "name": "Águila Gigante",
+    "type": "Bestia",
+    "level": 5,
+    "size": "Large",
+    "image": "aguila_gigante.jpg",
+    "description": "",
+    "image_v": "b7964ff437"
+  },
+  {
+    "id": "rinoceronte",
+    "name": "Rinoceronte",
+    "type": "Bestia",
+    "level": 8,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "pulpo_gigante",
+    "name": "Pulpo Gigante",
+    "type": "Bestia",
+    "level": 8,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "samsotiq",
+    "name": "Samsotiq",
+    "type": "Abisal",
+    "level": 8,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "ulataaki",
+    "name": "Ulataaki",
+    "type": "Abisal",
+    "level": 8,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "golem_guardian",
+    "name": "Gólem Guardián",
+    "type": "Constructo",
+    "level": 11,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "automata",
+    "name": "Autómata",
+    "type": "Constructo",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "espectro",
+    "name": "Espectro",
+    "type": "No-muerto",
+    "level": 5,
+    "size": "Medium",
+    "image": "espectro.jpg",
+    "description": "",
+    "image_v": "e3776351fb"
+  },
+  {
+    "id": "sombra",
+    "name": "Shadow",
+    "type": "No-muerto",
+    "level": 5,
+    "size": "Medium",
+    "image": "sombra.jpg",
+    "description": "",
+    "image_v": "29416957ca"
+  },
+  {
+    "id": "esqueleto",
+    "name": "Esqueleto",
+    "type": "No-muerto",
+    "level": 0,
+    "size": "Medium",
+    "image": "esqueleto.jpg",
+    "description": "",
+    "image_v": "ec801c4e17"
+  },
+  {
+    "id": "gul",
+    "name": "Gul",
+    "type": "No-muerto",
+    "level": 2,
+    "size": "Medium",
+    "image": "gul.jpg",
+    "description": "",
+    "image_v": "41fcf3e00e"
+  },
+  {
+    "id": "usiu",
+    "name": "Usiu, Sabueso Celestial",
+    "type": "Celestial",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": "Espíritus celestiales que poseen el cuerpo de perros. Son extremadamente leales a sus amos y su manada, luchando a su lado hasta el final y protegiéndolos del mal.",
+    "image_v": "d01ef127fb"
+  },
+  {
+    "id": "aucuses",
+    "name": "Aucuses",
+    "type": "Celestial",
+    "level": 11,
+    "size": "Medium",
+    "image": "",
+    "description": "",
+    "image_v": "8c1cc88132"
+  },
+  {
+    "id": "elementalista_de_fuego",
+    "name": "Elementalista de Fuego",
+    "type": "Humanoide",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "asesino",
+    "name": "Asesino",
+    "type": "Humanoide",
+    "level": 8,
+    "size": "Medium",
+    "image": "asesino.jpg",
+    "description": "",
+    "image_v": "bdf4b42158"
+  },
+  {
+    "id": "caballero_arcano",
+    "name": "Caballero Arcano",
+    "type": "Humanoide",
+    "level": 8,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "nigromante",
+    "name": "Nigromante",
+    "type": "Humanoide",
+    "level": 8,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "barbaro",
+    "name": "Bárbaro",
+    "type": "Humanoide",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "hada",
+    "name": "Hada",
+    "type": "Espíritu",
+    "level": 5,
+    "size": "Tiny",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "elemental_tierra",
+    "name": "Elemental de Tierra",
+    "type": "Espíritu",
+    "level": 5,
+    "size": "Large",
+    "image": "creatures/elemental_tierra.jpg",
+    "description": "",
+    "image_v": "90d15bdc10"
+  },
+  {
+    "id": "elemental_aire",
+    "name": "Elemental de Aire",
+    "type": "Espíritu",
+    "level": 5,
+    "size": "Large",
+    "image": "creatures/elemental_aire.jpg",
+    "description": "",
+    "image_v": "3611c762c1"
+  },
+  {
+    "id": "diablillo",
+    "name": "Diablillo",
+    "type": "Infernal",
+    "level": 5,
+    "size": "Tiny",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "kidemon",
+    "name": "Kidemon",
+    "type": "Infernal",
+    "level": 8,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "enjambre_de_ratas",
+    "name": "Enjambre de Ratas",
+    "type": "Bestia",
+    "level": 2,
+    "size": "Large",
+    "image": "enjambre_de_ratas.jpg",
+    "description": "",
+    "image_v": "8a64a7160b"
+  },
+  {
+    "id": "maton",
+    "name": "Matón",
+    "type": "Humanoide",
+    "level": 2,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "bandido",
+    "name": "Bandido",
+    "type": "Humanoide",
+    "level": 0,
+    "size": "Medium",
+    "image": "bandido.jpg",
+    "description": "",
+    "image_v": "e17764d0db"
+  },
+  {
+    "id": "druida",
+    "name": "Druida",
+    "type": "Humanoide",
+    "level": 5,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "sectario",
+    "name": "Sectario",
+    "type": "Humanoide",
+    "level": 2,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "elemental_agua_anciano",
+    "name": "Elemental de Agua Primigenio",
+    "type": "Espíritu",
+    "level": 11,
+    "size": "Gigantic",
+    "image": "creatures/elemental_agua.jpg",
+    "description": "",
+    "image_v": "4a0b8229b0"
+  },
+  {
+    "id": "elemental_fuego_anciano",
+    "name": "Elemental de Fuego Primigenio",
+    "type": "Espíritu",
+    "level": 11,
+    "size": "Gigantic",
+    "image": "creatures/elemental_fuego.jpg",
+    "description": "",
+    "image_v": "db8a2bf7a8"
+  },
+  {
+    "id": "antasia_scarletti",
+    "name": "Antasia Scarletti",
+    "type": "Humanoide",
+    "level": 5,
+    "size": "Medium",
+    "image": "antasia_scarletti.jpg",
+    "description": "",
+    "image_v": "a18a60ddb6"
+  },
+  {
+    "id": "espia",
+    "name": "Espía",
+    "type": "Humanoide",
+    "level": 2,
+    "size": "Medium",
+    "image": "espia.jpg",
+    "description": "",
+    "image_v": "91e0e1a414"
+  },
+  {
+    "id": "dagredo_merante",
+    "name": "Dagredo Merante",
+    "type": "Humanoide",
+    "level": 5,
+    "size": "Medium",
+    "image": "dagredo_merante.jpg",
+    "description": "",
+    "image_v": "f6db8e9695"
+  },
+  {
+    "id": "capitan_ustilus",
+    "name": "Capitán Ustilus",
+    "type": "Humanoide",
+    "level": 2,
+    "size": "Medium",
+    "image": "capitan_ustilus.jpg",
+    "description": "",
+    "image_v": "579afe9d69"
+  },
+  {
+    "id": "lara_pedralba_estudiante",
+    "name": "Lara Pedralba (estudiante)",
+    "type": "Humanoide",
+    "level": 2,
+    "size": "Medium",
+    "image": "lara_pedralba_estudiante.jpg",
+    "description": "",
+    "image_v": "4f81bb0acd"
+  },
+  {
+    "id": "perro",
+    "name": "Perro",
+    "type": "Bestia",
+    "level": 0,
+    "size": "Medium",
+    "image": "",
+    "description": ""
+  },
+  {
+    "id": "enjambre_de_muricelagos",
+    "name": "Enjambre de Muricélagos",
+    "type": "Bestia",
+    "level": 2,
+    "size": "Large",
+    "image": "",
+    "description": ""
+  }
+]

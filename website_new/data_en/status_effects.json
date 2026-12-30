@@ -1,0 +1,526 @@
+{
+  "_doc": "Efectos de estado (editados en el Rank Editor → Efectos de estado). Cada nivel tiene penalizadores: Desventaja (dice = dados de −1d6) y/o un modificador fijo (mod) en ciertos tiros (rolls: Ataque, Defensa, Salvación, Talento, Habilidad, Iniciativa; vacío = todos) que usen ciertas estadísticas (stats: FUE, DES, CON, INT, SAB, CAR; vacío = cualquiera). Una salvación usa las suyas: FÍS = FUE/DES, VOL = CON/CAR, MEN = INT/SAB. Además: acciones/reacciones de menos, sin acciones/reacciones, coste extra de las habilidades. El Tablero los aplica a las tiradas hechas desde la ficha del token.",
+  "rolls": [
+    "Ataque",
+    "Defensa",
+    "Salvación",
+    "Talento",
+    "Habilidad",
+    "Iniciativa"
+  ],
+  "stats": [
+    "FUE",
+    "DES",
+    "CON",
+    "INT",
+    "SAB",
+    "CAR"
+  ],
+  "effects": [
+    {
+      "id": "tumbado",
+      "name": "Tumbado",
+      "description": "Tumbado en el suelo (derribado, dormido…). En 3D la figura se tumba (T).",
+      "levels": [
+        {
+          "name": "",
+          "penalties": [],
+          "notes": "En 3D la figura se tumba."
+        }
+      ]
+    },
+    {
+      "id": "fuera-de-combate",
+      "name": "Fuera de combate",
+      "description": "Muerto o moribundo: una X roja sobre el token, en 2D y 3D.",
+      "levels": [
+        {
+          "name": "",
+          "penalties": [],
+          "no_actions": true,
+          "no_reactions": true,
+          "notes": "Una X roja sobre el token."
+        }
+      ]
+    },
+    {
+      "id": "tropezado",
+      "name": "Tropezado",
+      "description": "Está en el suelo (Derribado). Levantarse cuesta 1 acción.",
+      "levels": [
+        {
+          "name": "",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            }
+          ],
+          "notes": "Levantarse cuesta 1 acción."
+        }
+      ]
+    },
+    {
+      "id": "agarrado",
+      "name": "Agarrado",
+      "levels": [
+        {
+          "name": "",
+          "penalties": [
+            {
+              "rolls": [
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            }
+          ],
+          "notes": "No puede emplear habilidades de Concentración. Librarse: 1 Acción y una salvación FÍS."
+        }
+      ]
+    },
+    {
+      "id": "cegado",
+      "name": "Cegado",
+      "description": "Desventaja en todos sus tiros de ataque y defensa, y no puede hacer ataques a distancia.",
+      "levels": [
+        {
+          "name": "",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            }
+          ],
+          "notes": "No puede atacar a distancia."
+        }
+      ]
+    },
+    {
+      "id": "enredado",
+      "name": "Enredado",
+      "description": "No puede moverse y tiene Desventaja en sus tiros de ataque y defensa. Librarse: 1 acción y una salvación FÍS.",
+      "levels": [
+        {
+          "name": "",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            }
+          ],
+          "notes": "No puede moverse. Liberarse: 1 Acción + Salvación FÍS"
+        }
+      ]
+    },
+    {
+      "id": "desconcertado",
+      "name": "Dazed",
+      "levels": [
+        {
+          "name": "I",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            },
+            {
+              "rolls": [
+                "Salvación",
+                "Talento",
+                "Habilidad"
+              ],
+              "stats": [
+                "INT",
+                "SAB",
+                "CAR"
+              ],
+              "dice": 1
+            }
+          ]
+        },
+        {
+          "name": "II",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            },
+            {
+              "rolls": [
+                "Salvación",
+                "Talento",
+                "Habilidad"
+              ],
+              "stats": [
+                "INT",
+                "SAB",
+                "CAR"
+              ],
+              "dice": 1
+            }
+          ],
+          "notes": "Pierde una Acción y una Reacción"
+        }
+      ]
+    },
+    {
+      "id": "fatigado",
+      "name": "Fatigado",
+      "description": "Cansancio y dificultades luchando",
+      "levels": [
+        {
+          "name": "I",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            },
+            {
+              "rolls": [],
+              "stats": [
+                "FUE"
+              ],
+              "dice": 1
+            }
+          ]
+        },
+        {
+          "name": "II",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 2
+            },
+            {
+              "rolls": [
+                "Salvación",
+                "Talento",
+                "Habilidad"
+              ],
+              "stats": [
+                "FUE"
+              ],
+              "dice": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ralentizado",
+      "name": "Ralentizado",
+      "description": "Movimientos torpes y lentos.",
+      "levels": [
+        {
+          "name": "I",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            },
+            {
+              "rolls": [
+                "Talento",
+                "Habilidad",
+                "Salvación"
+              ],
+              "stats": [
+                "DES"
+              ],
+              "dice": 1
+            }
+          ]
+        },
+        {
+          "name": "II",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            },
+            {
+              "rolls": [
+                "Talento",
+                "Habilidad",
+                "Salvación"
+              ],
+              "stats": [
+                "DES"
+              ],
+              "dice": 1
+            }
+          ],
+          "no_reactions": true
+        }
+      ]
+    },
+    {
+      "id": "enfermado",
+      "name": "Enfermado",
+      "description": "Mareos y Náuseas.",
+      "levels": [
+        {
+          "name": "I",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            },
+            {
+              "rolls": [
+                "Salvación",
+                "Talento",
+                "Habilidad"
+              ],
+              "stats": [
+                "CON"
+              ],
+              "dice": 1
+            }
+          ]
+        },
+        {
+          "name": "II",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 2
+            },
+            {
+              "rolls": [
+                "Salvación",
+                "Talento",
+                "Habilidad"
+              ],
+              "stats": [],
+              "dice": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miedo",
+      "name": "Fear",
+      "description": "Progresivo: recibir miedo estando afectado sube un nivel.",
+      "levels": [
+        {
+          "name": "I",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            },
+            {
+              "rolls": [
+                "Salvación",
+                "Talento",
+                "Habilidad"
+              ],
+              "stats": [
+                "CAR"
+              ],
+              "dice": 1
+            }
+          ]
+        },
+        {
+          "name": "II",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 1
+            },
+            {
+              "rolls": [
+                "Salvación",
+                "Talento",
+                "Habilidad"
+              ],
+              "stats": [
+                "CAR"
+              ],
+              "dice": 2
+            }
+          ],
+          "notes": "No puede acercarse voluntariamente a la fuente del miedo."
+        },
+        {
+          "name": "III",
+          "penalties": [
+            {
+              "rolls": [
+                "Ataque",
+                "Defensa"
+              ],
+              "stats": [],
+              "dice": 2
+            },
+            {
+              "rolls": [
+                "Salvación",
+                "Talento",
+                "Habilidad"
+              ],
+              "stats": [
+                "INT",
+                "SAB",
+                "CAR"
+              ],
+              "dice": 2
+            }
+          ],
+          "notes": "Debe huir como pueda de la fuente del miedo."
+        },
+        {
+          "name": "IV",
+          "penalties": [],
+          "no_actions": true,
+          "no_reactions": true,
+          "notes": "Cae completamente Inconsciente"
+        }
+      ]
+    },
+    {
+      "id": "invisible",
+      "name": "Invisible",
+      "description": "No puede ser visto: los ataques contra él tienen Desventaja; él tiene Ventaja en ataques.",
+      "levels": [
+        {
+          "name": "",
+          "penalties": [],
+          "notes": "Ataques contra él: Desventaja. Sus ataques: Ventaja."
+        }
+      ]
+    },
+    {
+      "id": "herido",
+      "name": "Wounded",
+      "description": "",
+      "levels": [
+        {
+          "name": "I",
+          "penalties": [
+            {
+              "rolls": [],
+              "stats": [
+                "FUE",
+                "DES",
+                "CON"
+              ],
+              "dice": 1
+            }
+          ],
+          "notes": "La primera vez que se cure, no recuperará impactos y en lugar se quita este efecto."
+        },
+        {
+          "name": "II",
+          "penalties": [
+            {
+              "rolls": [],
+              "stats": [
+                "FUE",
+                "DES",
+                "CON"
+              ],
+              "dice": 2
+            },
+            {
+              "rolls": [],
+              "stats": [
+                "INT",
+                "SAB",
+                "CAR"
+              ],
+              "dice": 1
+            }
+          ],
+          "notes": "La primera vez que se cure, no recuperará impactos y en lugar reduce este efecto por un paso."
+        },
+        {
+          "name": "III",
+          "penalties": [
+            {
+              "rolls": [],
+              "stats": [
+                "FUE",
+                "DES",
+                "CON"
+              ],
+              "dice": 3
+            },
+            {
+              "rolls": [],
+              "stats": [
+                "INT",
+                "SAB",
+                "CAR"
+              ],
+              "dice": 2
+            }
+          ]
+        },
+        {
+          "name": "IV",
+          "penalties": [],
+          "notes": "Sufre una herida crítica en una parte del cuerpo aleatoria (1: Cabeza, 2-3: Brazos, 4-5: Pecho, 6-8: Abdomen, 9-10: Piernas), la cual le matará en una ronda. Si se recupera, perderá una parte del cuerpo si es posible o recibirá secuelas. ",
+          "no_reactions": true,
+          "no_actions": true
+        }
+      ]
+    }
+  ]
+}

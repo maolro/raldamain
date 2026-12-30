@@ -1,0 +1,210 @@
+{
+  "id": "estilo_asesino",
+  "title": "Assassin Style",
+  "category": "Marcial",
+  "draft": true,
+  "image": "estilo_asesino.jpg",
+  "stats": [
+    "Destreza",
+    "Marcial"
+  ],
+  "description": "Estilo de combate rápido y preciso. Aprovechas la movilidad y los puntos débiles del enemigo para eliminarlo antes de que pueda contraatacar.",
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Destreza + Rango."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Initiate",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Apuntar Ataque",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "1 Acción",
+          "desc": "Obtienes +2 en tu siguiente tiro de ataque. Este bonus aumenta a +4 a Rango III y a +6 a Rango V. Debes declarar esta habilidad antes de atacar."
+        },
+        {
+          "name": "Ataque Furtivo",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "1 Chi",
+          "desc": "Tu siguiente ataque provoca un dado de daño adicional y provoca el efecto Herido I al impactar. Debes declarar esta habilidad antes de atacar.",
+          "toggle": {
+            "label": "Ataque Furtivo",
+            "damage": "+1 Dado",
+            "damage_tags": [
+              "Ataque"
+            ]
+          }
+        },
+        {
+          "name": "Robo Rápido",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "desc": "Al impactar con un ataque, puedes roba un objeto pequeño que lleve tu objetivo y no se encuentre enganchado. Esta habilidad solo funciona si tu objetivo está adyacente.",
+          "cost": "1 Chi"
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Adept",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Finta Engañosa",
+          "tags": [
+            "Asesino",
+            "Visual",
+            "Reacción"
+          ],
+          "cost": "1 Chi",
+          "desc": "Al fallar un ataque, puedes recuperar todo tu chi y acciones empleadas en él como si este nunca hubiera ocurrido. Esta habilidad también puede usarse en habilidades que hayan sido detenidas exitosamente con reacciones defensivas. Esta habilidad no puede usarse más de una vez por ataque. "
+        },
+        {
+          "name": "Presionar Defensas",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "1 Chi",
+          "desc": "Haz un segundo ataque contra el mismo objetivo como acción bonus, quien deberá emplear el mismo tiro defensivo. Este no conservará ninguno de los bonificadores del anterior y no puedes aplicar esta mejora más de una vez por ataque, además que debe declararse antes de atacar."
+        },
+        {
+          "name": "Ataque Triple",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "1 Chi",
+          "desc": "Tu siguiente ataque puede afectar a hasta tres objetivos que puedas alcanzar. Los efectos adicionales que añadas se aplican a todos los ataques."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Professional",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Golpe Penetrante",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "2 Chi",
+          "desc": "Tu siguiente ataque tratará los umbrales del objetivo como si provocase daño Fuerza."
+        },
+        {
+          "name": "Paso del Asesino",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "2 Chi",
+          "desc": "Te mueves hasta un paso y haces un ataque con un dado de daño adicional, contra el cual tu objetivo tendrá Deventaja defendiéndose. Solo funciona con armas cuerpo a cuerpo."
+        },
+        {
+          "name": "Velocidad Extrema",
+          "tags": [
+            "Asesino",
+            "Pasiva"
+          ],
+          "desc": "Puedes tirar Esquiva a la vez que otro método defensivo y quedarte con el resultado que más te convenga. Además, cada vez que tengas éxito en un tiro defensivo de Esquiva puedes moverte un paso sin provocar aperturas"
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Expert",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Maestro Asesino",
+          "tags": [
+            "Asesino",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "duration": "Seis rondas",
+          "desc": "Entras en un estado que te otorga Ventaja en todos tus tiros relacionados con Estilo Asesino. Además, tus ataques cuentan todos como si estuvieran afectados por Ataque Furtivo, provocando así un dado de daño adicional y Herido I al impactar. ",
+          "toggle": {
+            "label": "Maestro Asesino",
+            "adv": [
+              "Ataque"
+            ],
+            "adv_tags": [
+              "Asesino"
+            ],
+            "damage": "+1 dado"
+          }
+        },
+        {
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "2 Chi",
+          "desc": "Tu siguiente ataque aumenta su daño base por dos dados y el objetivo deberá tener éxito en un tiro de salvación de Voluntad o una parte del cuerpo quedará deshabilitada durante el resto del combate como si tuviese el efecto Herido IV. Este efecto cuenta como uno de categoría II para los propósitos de Sanación.",
+          "name": "Asalto Quirúrgico",
+          "toggle": {
+            "label": "Asalto Quirúrgico",
+            "damage": "+2 dado"
+          }
+        },
+        {
+          "name": "Ataque Impredecible",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "desc": "Antes de atacar, el objetivo debe tener éxito en un tiro de salvación Mental o contará como si estuviera Sorprendido frente a tu siguiente ataque, recibiendo así Desventaja en su tiro defensivo y no podrá usar Reacciones.",
+          "cost": "2 Chi",
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Master",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Impacto Mortal",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "3 chi",
+          "desc": "Al impactar, el objetivo debe superar un tiro de salvación de Voluntad o sufre 4d6 daño irreducible y Herido-4 (Herida Crítica Incurable). En caso de éxito, sufre la mitad de daño. Este efecto puede activarse con retraso."
+        },
+        {
+          "name": "Masacre",
+          "tags": [
+            "Asesino",
+            "Mejora"
+          ],
+          "cost": "3 chi",
+          "desc": "Tu siguiente ataque afecta a todos los enemigos en un radio medio y provoca 2d6 daño adicional y Herido-1 al impactar. Al terminar el ataque, puedes aparecer en cualquier posición dentro del área afectada sin provocar aperturas."
+        },
+        {
+          "name": "Proyección de Chi",
+          "tags": [
+            "Asesino",
+            "Pasiva"
+          ],
+          "desc": "El daño de tu arma cuenta como mágico para los propósitos de resistencias e inmunidades y tu alcance con ella aumenta a medio. Además, puedes emplear tu arma para detener ataques mágicos o de área."
+        }
+      ]
+    }
+  ]
+}

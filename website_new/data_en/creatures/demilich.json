@@ -1,0 +1,129 @@
+{
+  "id": "demilich",
+  "name": "Demilich",
+  "type": "No-muerto",
+  "size": "Small",
+  "level": 17,
+  "description": "",
+  "hits": 6,
+  "saves": {
+    "FÍS": "+15",
+    "VOL": "+15+3d6",
+    "MEN": "+15+4d6"
+  },
+  "umbrales": [
+    {
+      "value": 18,
+      "categories": "Interno"
+    },
+    {
+      "value": 26,
+      "categories": "General, Radiante"
+    },
+    {
+      "value": 30,
+      "categories": "Físico"
+    },
+    {
+      "value": 36,
+      "categories": "Magia"
+    }
+  ],
+  "immune": [
+    "Necrotic",
+    "Afflictions",
+    "Mental",
+    "Fear",
+    "Illusions",
+    "Illusions"
+  ],
+  "senses": "Visión Verdadera",
+  "speed": "",
+  "combat": {
+    "acciones": 3,
+    "reacciones": 2
+  },
+  "traits": [],
+  "actions": [
+    {
+      "name": "Fuego Maldito",
+      "desc": "El daño de este ataque no puede curarse.",
+      "tags": [
+        "Fuego",
+        "Necrotico",
+        "Ataque"
+      ],
+      "cost": 1,
+      "attacks": 2,
+      "bonus": "+15+4d6",
+      "range": "Medium",
+      "area": "Radio corto",
+      "damage": "4d10 + 8 Fuego/Necrótico"
+    },
+    {
+      "name": "Tormenta Telekinética",
+      "cost": 1,
+      "attacks": 2,
+      "bonus": "+15+4d6",
+      "range": "Medium",
+      "damage": "5d10 + 8 Contundente, Cortante o Perforante",
+      "area": "Cono medio o Radio corto",
+      "tags": [
+        "Fisico",
+        "Ataque",
+        "Area",
+        "Telekinesia"
+      ]
+    },
+    {
+      "desc": "Provoca 5d10 + 8 Sónico, Aturdimiento y Miedo.",
+      "name": "Aullido de Alma en Pena",
+      "tags": [
+        "Alma",
+        "Sonico",
+        "Miedo"
+      ],
+      "save": "+15+3d6 VOL",
+      "area": "Radio medio",
+      "cost": 1
+    },
+    {
+      "name": "Drenar Alma",
+      "desc": "Provoca 6d10 + 8 Necrótico que no puede curarse y se cura un impacto o se recupera de un efecto de estado. Si afecta a un Extraplanario morirá instantáneamente si es de nivel 14 o menos, mientras si logra matar a un objetivo le drenará su alma, recuperando así un impacto adicional.",
+      "range": "Medium",
+      "cost": 2,
+      "save": "+15+3d6 VOL",
+      "tags": [
+        "Alma",
+        "Necrotico",
+        "Afliccion"
+      ]
+    },
+    {
+      "name": "Desatar Maldición",
+      "desc": "El afectado tiene Desventaja en todos sus tiros relacionados con dos estadísticas objetivo hasta que se recupere de la maldición. Este efecto es acumulable.",
+      "cost": 1,
+      "save": "+15+3d6 FÍS, MEN o VOL",
+      "range": "Medium",
+      "tags": [
+        "Divina",
+        "Maldicion"
+      ]
+    },
+    {
+      "tags": [
+        "Mental"
+      ],
+      "cost": 2,
+      "area": "Cono medio",
+      "name": "Sobrecarga Mental",
+      "save": "+15+3d6 MEN",
+      "desc": "Reduce la cordura de los afectados por 12 y provoca Confusión II hasta que se recuperen. "
+    }
+  ],
+  "reactions": [],
+  "lore": "",
+  "tags": [],
+  "published": false,
+  "image_v": "920e9216ff"
+}

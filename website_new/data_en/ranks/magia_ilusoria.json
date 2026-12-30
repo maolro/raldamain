@@ -1,0 +1,273 @@
+{
+  "id": "magia_ilusoria",
+  "title": "Illusion Magic",
+  "category": "Arcana",
+  "draft": true,
+  "image": "magia_ilusoria.jpg",
+  "stats": [
+    "Inteligencia",
+    "Chi"
+  ],
+  "description": "Engañas los sentidos y manipulas la realidad percibida mediante la energía del entorno. Creas imágenes, sonidos y sensaciones falsas para confundir, disfrazarte, volverte invisible o crear monstruos y terrenos ilusorios que pueden llegar a matar.",
+  "parry": {
+    "name": "Magic Parry",
+    "tag": "Ilusoria",
+    "against": "ataques físicos y mágicos"
+  },
+  "fundamentals": [
+    "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
+    "<strong>Estadística principal:</strong> Inteligencia + Rango.",
+    "<strong>Parada mágica:</strong> Usas Magia Ilusoria para defenderte de ataques físicos y mágicos."
+  ],
+  "levels": [
+    {
+      "rank": "I",
+      "title": "Rango I",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Crear Ilusión",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Visual",
+            "Duradera"
+          ],
+          "cost": "1 Acción",
+          "range": "Medium",
+          "area": "Esfera pequeña",
+          "duration": "Focus",
+          "desc": "Creas una ilusión de un tamaño pequeño de un objeto, criatura o fenómeno físico que dura mientras mantengas la concentración. Pueden ser desmentidas con un tiro de salvación Mental exitoso. El tamaño aumenta a mediano a Rango III y a grande a Rango V.",
+          "empower": "Crea una ilusión adicional.",
+          "show_mod": true
+        },
+        {
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Visual",
+            "Duradera"
+          ],
+          "cost": "1 Acción/Reacción, 1 Chi",
+          "duration": "Focus",
+          "desc": "Todos los objetivos deben tener éxito en un tiro de salvación Mental o quedan Desconcertados durante una ronda. Podrán repetir el tiro si ocurre un suceso que les saque de la distracción, como sería sufrir daño. ",
+          "empower": "Extiende este efecto una ronda adicional.",
+          "show_mod": true,
+          "area": "Radio pequeño",
+          "name": "Distracción Ilusoria"
+        },
+        {
+          "name": "Imagen Fantasmal",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Mental",
+            "Mejora",
+            "Duradera"
+          ],
+          "cost": "1 Chi",
+          "desc": "Proyectas un hechizo ilusorio en la mente de un objetivo, haciendo así que solo pueda verla él. Este deberá tener éxito en un tiro de salvación Mental y si falla la Ilusión pasará a ser un efecto Mental, haciendo así que no pueda ser desmentida por otros y solo pueda repetir el tiro si la ilusión contradice ampliamente la realidad.",
+          "empower": "Afecta a un objetivo adicional.",
+          "show_mod": true
+        }
+      ]
+    },
+    {
+      "rank": "II",
+      "title": "Rango II",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Invisibilidad",
+          "tags": [
+            "Ilusoria",
+            "Visual",
+            "Duradera"
+          ],
+          "cost": "1 Acción/Reacción, 1 Chi",
+          "duration": "Una ronda",
+          "desc": "Te vuelves invisible, haciendo así que todos tus ataques cuenten como Sorpresa y no puedas ser detectado salvo que se tenga éxito en un tiro de salvación Mental (en dicho caso, los ataques seguirán teniendo Desventaja salvo que el atacante tenga vista a ciegas). Este efecto se rompe al atacar o lanzar hechizos.",
+          "empower": "Afecta a un objetivo adicional, o vuelve a lanzar este hechizo sobre ti mismo tras atacar para no perder la Invisibilidad."
+        },
+        {
+          "tags": [
+            "Ilusoria",
+            "Visual",
+            "Duradera",
+            "Mental"
+          ],
+          "cost": "1 Acción, 1 Chi",
+          "duration": "Focus",
+          "desc": "El objetivo debe tener éxito en un tiro de salvación Mental o percibe ilusiones que le hacen sentirse Confundido, Enredado o sufre 1d6 + INT daño Fuerza. Puede gastar una Acción en repetir este tiro para intentar liberarse, y al inicio de su turno puedes hacer que sufra de nuevo los mismos efectos.",
+          "empower": "Afecta a todos los objetivos en un radio corto (medio si gastas 2 Chi)",
+          "range": "Medium",
+          "show_mod": true,
+          "name": "Asalto Fantasmal"
+        },
+        {
+          "name": "Infusión Ilusoria",
+          "tags": [
+            "Ilusoria",
+            "Pasiva"
+          ],
+          "desc": "Puedes emplear tu modificador de Magia Ilusoria para tus tiros de ataque y defensa de cualquier tipo además de tus tiros de Esquiva. ",
+          "empower": "Al hacer un tiro de ataque o defensa, el afectado debe tener éxito en un tiro de salvación Mental o tiene Desventaja en su tiro."
+        }
+      ]
+    },
+    {
+      "rank": "III",
+      "title": "Rango III",
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Dobles Ilusorios",
+          "tags": [
+            "Ilusoria",
+            "Visual",
+            "Defensiva",
+            "Duradera"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "range": "Cercano",
+          "duration": "Focus",
+          "desc": "Crea RANGO dobles ilusorios, los cuales se moverán como tú desees. Cada vez que un ataque te impacte, puedes hacer que impacte a un doble en su lugar. También puedes sacrificar un doble para repetir un tiro de ataque que hagas.",
+          "empower": "Recuperas la mitad de tus dobles redondeando hacia abajo."
+        },
+        {
+          "name": "Terror Ilusorio",
+          "tags": [
+            "Ilusoria",
+            "Visual",
+            "Duradera",
+            "Miedo"
+          ],
+          "cost": "1 acción, 2 chi",
+          "range": "Medium",
+          "area": "Radio medio",
+          "crit": "Los afectados aumentan su nivel de miedo un paso adicional.",
+          "duration": "Focus",
+          "desc": "Invoca una criatura hecha de ilusiones equivalente a una criatura de nivel 5, la cual podrá atacar y emplear habilidades como si fuera real. Esta puede ser desmentida mediante un tiro de salvación Mental exitoso (esto cuesta una acción), lo cual impedirá que pueda seguir afectando a un objetivo que le haya desmentido. El nivel de la invocación aumenta por 3 en base a cada Rango adicional, y no puedes controlar más de cuatro criaturas a la vez.",
+          "empower": "Invoca a una criautra adicional."
+        },
+        {
+          "name": "Terreno Alucinatorio",
+          "tags": [
+            "Ilusoria",
+            "Duradera",
+            "Visual"
+          ],
+          "cost": "2 Acciones, 2 Chi",
+          "duration": "Focus",
+          "desc": "Cambia todo el terreno a tu alrededor empleando ilusiones para que adopte la forma que desees. Obtienes también Ventaja en todos tus tiros de ataque, defensa y habilidad relacionados con Magia Ilusoria además que aumentas el daño de sus efectos por un dado."
+        }
+      ]
+    },
+    {
+      "rank": "IV",
+      "title": "Rango IV",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Velo de Engaños",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Visual",
+            "Duradera"
+          ],
+          "cost": "2 acciones, 2 chi",
+          "area": "Esfera mediana",
+          "duration": "Focus",
+          "desc": "Confundes la apariencia de los enemigos en el área (resisten con Percepción o Averiguar Intenciones). Los afectados quedan con Confundido-1 y pierden Moral. Un aliado con Presencia puede ayudar a liberar a los afectados.",
+          "empower": "Cambias la apariencia de un enemigo para redirigir un ataque enemigo hacia otro objetivo."
+        },
+        {
+          "name": "Espejismo Arcano",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Ambiental"
+          ],
+          "cost": "2 chi",
+          "desc": "Requiere Terreno Alucinatorio activo. Creas barreras, ocultamiento y terreno difícil ilusorios. Si la ilusión es fantasmal, puede imitar hechizos Ambientales de Rango III o inferior.",
+          "empower": "Mueves los obstáculos a voluntad. En posición defensiva, haces fallar un ataque enemigo automáticamente."
+        },
+        {
+          "name": "Asalto Ilusorio",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Pasiva"
+          ],
+          "desc": "Mientras tengas una ilusión activa cerca de ti: obtienes Ventaja en ataques, puedes repetir 1 tiro por ronda y usas Magia Ilusoria para tiros de ataque e INT para daño de armas.",
+          "empower": "Repites un tiro adicional esta ronda."
+        }
+      ]
+    },
+    {
+      "rank": "V",
+      "title": "Rango V",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Monstruo Ilusorio",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Duradera"
+          ],
+          "cost": "3 acciones, 3 chi",
+          "range": "Medium",
+          "area": "Esfera media",
+          "duration": "Focus",
+          "desc": "Creas un monstruo ilusorio de Nivel 12 que actúa de forma realista. Sus ataques son fantasmales y sus hechizos son copias ilusorias. Se defiende usando tu Magia Ilusoria.",
+          "empower": "Creas un monstruo adicional (máximo 4)."
+        },
+        {
+          "name": "Muerte Fantasmal",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Pasiva"
+          ],
+          "desc": "Tus ilusiones fantasmales causan daño real que ignora resistencias. Si reducen a un objetivo a 0 PV, causan muerte por paro cardíaco.",
+          "empower": "N/A"
+        },
+        {
+          "name": "Capa de Ilusiones",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Duradera"
+          ],
+          "cost": "1 acción, 3 chi",
+          "duration": "Focus",
+          "desc": "Te envuelves en un disfraz ilusorio perfecto (indesmentible). Obtienes Ventaja en ataques y puedes lanzar un hechizo Ilusorio de Rango II o inferior gratis una vez por ronda. Te defiendes exclusivamente con Magia Ilusoria.",
+          "empower": "Éxito automático en un tiro defensivo (una vez por enemigo, hasta que te desmientan)."
+        }
+      ]
+    },
+    {
+      "rank": "VI",
+      "title": "Rango VI",
+      "draft": true,
+      "abilities": [
+        {
+          "name": "Mundo de los Espejos",
+          "tags": [
+            "Ilusoria",
+            "Arcana",
+            "Duradera",
+            "Ambiental"
+          ],
+          "cost": "3 acciones, 5 chi",
+          "area": "Esfera grande",
+          "duration": "Focus",
+          "desc": "Creas un Espejismo Arcano fantasmal total. Los enemigos deben superar un tiro de Percepción o Averiguar Intenciones o tratan todas las ilusiones como reales sin poder desmentirlas. Obtienes Ventaja en Magia Ilusoria y puedes reconfigurar el terreno ilusorio una vez por ronda.",
+          "empower": "N/A"
+        }
+      ]
+    }
+  ]
+}

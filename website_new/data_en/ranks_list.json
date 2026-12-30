@@ -1,0 +1,398 @@
+[
+  {
+    "id": "estilo_coloso",
+    "name": "Colossus Style",
+    "category": "Marcial",
+    "image": "estilo_coloso.jpg",
+    "description": "Dominas el arte de las armas a dos manos. Sacrificas velocidad y defensa a cambio de golpes devastadores capaces de romper armaduras y aturdir enemigos.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "estilo_duelista",
+    "name": "Duelist Style",
+    "category": "Marcial",
+    "image": "estilo_duelista.jpg",
+    "description": "Maestría en el combate uno contra uno. Usas la precisión, las paradas y las maniobras para desarmar, engañar y superar a tu oponente.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "estilo_asesino",
+    "name": "Assassin Style",
+    "category": "Marcial",
+    "image": "estilo_asesino.jpg",
+    "description": "Estilo de combate rápido y preciso. Aprovechas la movilidad y los puntos débiles del enemigo para eliminarlo antes de que pueda contraatacar.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "ira",
+    "name": "Rage",
+    "category": "Combate",
+    "image": "ira.jpg",
+    "description": "Canalizas tu furia para superar los límites físicos. Entras en un trance de combate que incrementa tu fuerza y resistencia a costa de tu defensa y racionalidad.",
+    "draft": true,
+    "partial": false
+  },
+  {
+    "id": "reflejos",
+    "name": "Reflexes",
+    "category": "Combate",
+    "image": "reflejos.jpg",
+    "description": "Posees una velocidad de reacción sobrenatural. Esquivas ataques invisibles, reaccionas antes que nadie y te mueves con una agilidad imposible de rastrear.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "fortitud",
+    "name": "Fortitude",
+    "category": "Combate",
+    "image": "fortitud.jpg",
+    "description": "Tu resistencia física es superior a la media. Eres capaz de soportar climas adversos, resistir el dolor y seguir luchando cuando otros caerían.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "mente_desencadenada",
+    "name": "Unleashed Mind",
+    "category": "Combate",
+    "image": "mente_desencadenada.jpg",
+    "description": "Conectas tu mente con un plano superior para alcanzar un estado cognitivo absoluto. Obtienes poderes psíquicos y resistencia mental a costa de tu propia cordura.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "rastrear",
+    "name": "Tracking",
+    "category": "Combate",
+    "image": "rastrear.jpg",
+    "description": "Eres un experto en el terreno y la caza. Analizas a tus enemigos, te mueves sin ser visto y usas el entorno a tu favor para emboscar o sanar.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "presencia",
+    "name": "Presence",
+    "category": "Combate",
+    "image": "presencia.jpg",
+    "description": "Inspira y lidera a tus aliados para que superen sus límites.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "ascendencia_abisal",
+    "name": "Abyssal Ancestry",
+    "category": "Ascendencias",
+    "image": "ascendencia_abisal.jpg",
+    "description": "Canalizas el poder de entidades olvidadas para transformar tu cuerpo y mente. Obtienes gran poder físico y mágico a cambio de tu propia cordura y humanidad.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "ascendencia_akhasica",
+    "name": "Akashic Ancestry",
+    "category": "Ascendencias",
+    "image": "ascendencia_akhasica.jpg",
+    "description": "Conectas tu mente con la inteligencia colectiva del universo. Obtienes conocimiento absoluto, poderes psíquicos y la capacidad de alterar el destino.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "ascendencia_celestial",
+    "name": "Celestial Ancestry",
+    "category": "Ascendencias",
+    "image": "ascendencia_celestial.jpg",
+    "description": "Canalizas el poder de los seres superiores para convertirte en luz y guía. Obtienes poderes de sanación, vuelo y la capacidad de invocar fuerzas celestiales para erradicar el mal.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "ascendencia_infernal",
+    "name": "Infernal Ancestry",
+    "category": "Ascendencias",
+    "image": "ascendencia_infernal.jpg",
+    "description": "Una voz del más allá clama tu nombre, prometiéndote poder y alterando tu cuerpo para asemejarlo al de los demonios. Rechazas tu humanidad para apostar con los regentes del infierno, obteniendo resistencias, poderes mágicos, carisma sobrenatural y la capacidad de invocar huestes infernales o transformarte en un Señor de la Sima.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "ascendencia_primigenia",
+    "name": "Primal Ancestry",
+    "category": "Ascendencias",
+    "image": "ascendencia_primigenia.jpg",
+    "description": "Te conviertes en un guardián de la naturaleza, conectando con los espíritus y las fuerzas primordiales del mundo. Adoptas formas bestiales, invocas espíritus, sanas heridas con energía vital y caminas entre el plano material y el espiritual.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_fuego",
+    "name": "Fire Magic",
+    "category": "Elementalismo",
+    "image": "magia_fuego.jpg",
+    "description": "Controlas las llamas para causar destrucción, alterar el campo de batalla y protegerte.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_hielo",
+    "name": "Ice Magic",
+    "category": "Elementalismo",
+    "image": "magia_hielo.jpg",
+    "description": "Controlas el agua en su estado sólido de forma agresiva. Creas armas de hielo, congelas a tus enemigos, invocas ventiscas y manipulas la temperatura ambiental para llevar el frío extremo al campo de batalla.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_agua",
+    "name": "Water Magic",
+    "category": "Elementalismo",
+    "image": "magia_agua.jpg",
+    "description": "Tienes un control absoluto sobre el agua en estado fluido. Puedes usarla para sanar, protegerte con muros y tentáculos, o desatar su furia en forma de torrentes, olas colosales y tsunamis capaces de devastar el campo de batalla.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_tierra",
+    "name": "Earth Magic",
+    "category": "Elementalismo",
+    "image": "magia_tierra.jpg",
+    "description": "Controlas la tierra y la roca para aplastar a tus enemigos, dominar el campo de batalla y resistir los golpes más devastadores. Tu magia es lenta e implacable: cada ataque destruye el terreno, cada defensa aplasta al que se atreve a atacarte.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_tormenta",
+    "name": "Storm Magic",
+    "category": "Elementalismo",
+    "image": "magia_tormenta.jpg",
+    "description": "Controlas la faceta más destructiva del clima, desatando descargas eléctricas devastadoras y truenos ensordecedores. Aprovechas la conductividad del campo de batalla, te mueves a la velocidad del rayo y desatas tormentas que amplifican cada uno de tus ataques.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_aire",
+    "name": "Air Magic",
+    "category": "Elementalismo",
+    "image": "magia_aire.jpg",
+    "description": "Tienes un control absoluto sobre el aire, manipulándolo para crear desde brisas hasta huracanes y desastres naturales. Tus hechizos se centran en el movimiento, empujar enemigos, crear barreras de viento y asfixiar a tus oponentes.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_temporal",
+    "name": "Time Magic",
+    "category": "Arcana",
+    "image": "magia_temporal.jpg",
+    "description": "Manipulas el flujo del tiempo haciendo pequeñas modificaciones en lo escrito por el universo. Tienes premoniciones, reviertes daños, aceleras o ralentizas a las criaturas y, en tus niveles más altos, puedes detener el tiempo o retroceder eventos enteros en el campo de batalla.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_espacial",
+    "name": "Space Magic",
+    "category": "Arcana",
+    "image": "magia_espacial.jpg",
+    "description": "Manipulas los conductos de chi para alterar la distancia y el espacio. Te especializas en teletransporte, creación de portales y el control del campo de batalla.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_protectora",
+    "name": "Protection Magic",
+    "category": "Arcana",
+    "image": "magia_protectora.jpg",
+    "description": "Te especializas en la defensa mágica, desviando o cerrando los conductos de chi para impedir el uso de magia hostil. Creas campos de fuerza, disipas hechizos, anulas objetos mágicos y proteges contra criaturas extraplanarias.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_evocacion",
+    "name": "Evocation Magic",
+    "category": "Arcana",
+    "image": "magia_evocacion.jpg",
+    "description": "Te especializas en la forma más destructiva del chi, provocando explosiones elementales y ráfagas de energía pura. Tu agilidad mental te permite lanzar numerosos hechizos y mantener la concentración bajo presión.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_vida",
+    "name": "Life Magic",
+    "category": "Ocultismo",
+    "image": "magia_vida.jpg",
+    "description": "Conoces los secretos de la energía vital pura que permea el universo. Sanas heridas, purgas venenos y usas la luz como arma para castigar a los impíos o crear explosiones de energía pura.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_sombria",
+    "name": "Shadow Magic",
+    "category": "Ocultismo",
+    "image": "magia_sombria.jpg",
+    "description": "Manipulas la energía del plano sombrío para drenar la vitalidad, crear zonas de oscuridad absoluta y materializar pesadillas. Tus poderes se centran en el control del campo de batalla, el engaño mediante clones y la corrupción de la mente y el cuerpo de tus enemigos mediante el frío y maldiciones.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "nigromancia",
+    "name": "Necromancy",
+    "category": "Ocultismo",
+    "image": "nigromancia.jpg",
+    "description": "Tienes una fuerte conexión con el plano de los muertos, esclavizando cuerpos y corrompiendo almas. Drenas la vida, levantas ejércitos de no-muertos y manipulas energía negativa para aniquilar a tus enemigos.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_mental",
+    "name": "Mind Magic",
+    "category": "Ocultismo",
+    "image": "magia_mental.jpg",
+    "description": "Manipulas la psique de tus enemigos para leer pensamientos, alterar emociones y controlar voluntades. Puedes sanar la cordura de aliados o destrozar la de tus rivales.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_ilusoria",
+    "name": "Illusion Magic",
+    "category": "Arcana",
+    "image": "magia_ilusoria.jpg",
+    "description": "Engañas los sentidos y manipulas la realidad percibida mediante la energía del entorno. Creas imágenes, sonidos y sensaciones falsas para confundir, disfrazarte, volverte invisible o crear monstruos y terrenos ilusorios que pueden llegar a matar.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_gravitatoria",
+    "name": "Gravity Magic",
+    "category": "Ocultismo",
+    "image": "magia_gravitatoria.jpg",
+    "description": "Controlas las fuerzas fundamentales para manipular la gravedad. Atraes, repeles y aplastas a tus enemigos o alteras la densidad de los objetos.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_divina",
+    "name": "Divine Magic",
+    "category": "Religión",
+    "image": "magia_divina.jpg",
+    "description": "Canalizas el poder de tu dios a través de oraciones y devoción. Bendices aliados, consagras la tierra, castigas a infieles y realizas milagros. A medida que avanzas, tu dios te otorga acceso a magias específicas relacionadas con su dominio.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "guerrero_divino",
+    "name": "Divine Warrior",
+    "category": "Religión",
+    "image": "guerrero_divino.jpg",
+    "description": "Los dioses te han bendecido para que lideres sus huestes hacia la victoria contra todos aquellos que se atrevan a desafiar su fe.",
+    "draft": false,
+    "partial": true
+  },
+  {
+    "id": "magia_metal",
+    "name": "Metal Magic",
+    "category": "Elementalismo",
+    "image": "magia_metal.jpg",
+    "description": "Controlas el metal con precisión mortal, arrancando armas de las manos de tus enemigos, desatando tormentas de fragmentos cortantes y clavando espinas metálicas en puntos vitales. Tu magia es quirúrgica y letal: no destruye el terreno como la tierra, sino a los que se atreven a ponerse en tu camino.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "bombas",
+    "name": "Bombs",
+    "category": "Ciencia",
+    "image": "bombas.jpg",
+    "description": "Conviertes la química y la física en armas de guerra, diseñando explosivos capaces de negar terreno, envenenar el aire y reducir fortalezas a escombros. Tu repertorio va desde granadas de metralla y flashbangs hasta bombas de ácido y gases tóxicos que transforman el campo de batalla en una trampa mortal.",
+    "draft": true,
+    "partial": false
+  },
+  {
+    "id": "magia_naturaleza",
+    "name": "Nature Magic",
+    "category": "Elementalismo",
+    "image": "magia_naturaleza.jpg",
+    "description": "Manipula las plantas y la naturaleza para atrapar a tus enemigos y llamar a poderosos guardianes.",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "compañero_jurado",
+    "name": "Sworn Companion",
+    "category": "Combate",
+    "image": "compañero_jurado.jpg",
+    "description": "",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "quimica",
+    "name": "Chemistry",
+    "category": "Ciencia",
+    "image": "quimica.jpg",
+    "description": "",
+    "draft": true,
+    "partial": false
+  },
+  {
+    "id": "ingenieria",
+    "name": "Engineering",
+    "category": "Ciencia",
+    "image": "ingenieria.jpg",
+    "description": "",
+    "draft": true,
+    "partial": false
+  },
+  {
+    "id": "magia_transmutacion",
+    "name": "Transmutation Magic",
+    "category": "Arcana",
+    "image": "magia_transmutacion.jpg",
+    "description": "",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "ascendencia_draconica",
+    "name": "Draconic Ancestry",
+    "category": "Ascendencias",
+    "image": "ascendencia_draconica.jpg",
+    "description": "",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_acido",
+    "name": "Acid Magic",
+    "category": "Elementalismo",
+    "image": "magia_acido.jpg",
+    "description": "",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "magia_sangre",
+    "name": "Blood Magic",
+    "category": "Elementalismo",
+    "image": "magia_sangre.jpg",
+    "description": "",
+    "draft": true,
+    "partial": true
+  },
+  {
+    "id": "estilo_agarre",
+    "name": "Grappler Style",
+    "category": "Marcial",
+    "image": "estilo_agarre.jpg",
+    "description": "",
+    "draft": true,
+    "partial": false
+  },
+  {
+    "id": "magia_de_almas",
+    "name": "Soul Magic",
+    "category": "Ocultismo",
+    "image": "magia_de_almas.jpg",
+    "description": "",
+    "draft": true,
+    "partial": true
+  }
+]
