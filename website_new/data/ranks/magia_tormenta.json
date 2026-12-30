@@ -254,7 +254,7 @@
           ],
           "cost": "1 Acción, 3 Chi",
           "range": "Cuerpo a cuerpo",
-          "desc": "El objetivo sufre Ralentizado II y Herido II. Los objetivos con armadura metálica tienen Desventaja defendiéndose.",
+          "desc": "El objetivo sufre Ralentizado II durante una ronda. Los objetivos con armadura metálica tienen Desventaja defendiéndose.",
           "empower": "Afecta a un objetivo adicional adyacente al primero.",
           "damage": "5d10 + CAR",
           "damage_type": "Eléctrico"
