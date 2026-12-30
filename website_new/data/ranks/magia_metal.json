@@ -242,6 +242,20 @@
           "duration": "Concentración",
           "desc": "Crea una nube de partículas de metal que otorga ocultamiento y ciega a todos en ella. Cada objetivo que se encuentre ahí debe tener éxito en un tiro de salvación de Voluntad o sufre 3d10 + SAB/CAR daño Fuerza y el metal entrará en su cuerpo, haciendo así que cuenten como si llevasen armadura metálica además de estar enfermados una ronda. Este efecto permanecerá hasta que pierdas la concentración y puedes reactivarlo gastando una acción. ",
           "empower": "Aumenta el tamaño un paso y el daño por un dado."
+        },
+        {
+          "tags": [
+            "Metal",
+            "Área",
+            "Agarre"
+          ],
+          "desc": "Aumentas enormemente la fuerza magnética alrededor de un objeto metálico que alcances, haciendo que cada objeto metálico en su área vuele hacia él. Todo objetivo con armadura metálica será atraído también al igual que toda arma, lo cual puede ser impedido con un tiro de salvación Físico. Si un objetivo acaba dentro de la masa metálica, sufrirá 3d10 + SAB/CAR daño Fuerza debido a la compresión. \n\nMientras mantengas la concentración en este efecto, cada objetivo que empiece el turno en el área o se mueva ahí deberá repetir el tiro. Puedes emplear una Acción para mover la esfera, atacando a cada objetivo en su camino, lo cual provoca 2d10 + SAB/CAR daño Cortante. Si estás en zonas con alto volumen de metal o es especialmente grande, provocará +1d10 daño al impactar, mientras que provoca -1d10 daño si ocurre lo contrario.",
+          "name": "Pozo Magnético",
+          "cost": "2 Acciones, 3 Chi",
+          "range": "Medio",
+          "area": "Radio medio",
+          "duration": "Concentración",
+          "empower": "Mueve la esfera un paso sin la necesidad de emplear acciones."
         }
       ]
     },
