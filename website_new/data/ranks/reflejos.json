@@ -103,40 +103,43 @@
     {
       "rank": "IV",
       "title": "Experto",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
-          "name": "Sexto Sentido",
+          "name": "Paso Aéreo",
           "tags": [
             "Innata",
-            "Pasiva"
+            "Mejora"
           ],
-          "range": "Medio",
-          "desc": "Obtienes vista ciega a alcance medio"
+          "desc": "Obtienes Velocidad de Vuelo igual a tu velocidad de paso y haz un movimiento inmediato con ella. Esta habilidad permanecerá hasta el final de ronda y, cuando acabe, debes encontrarte sobre una superficie sólida.",
+          "cost": "1 Acción, 1 Chi",
+          "duration": "Una Ronda"
         },
         {
           "name": "Punto Ciego",
           "tags": [
             "Innata",
-            "Pasiva"
+            "Reacción"
           ],
-          "desc": "Puedes tirar Esquiva en lugar del tiro de salvación que emplearías normalmente contra efectos que te tienen como objetivo directo, como serían maldiciones o efectos mentales."
+          "desc": "Emplea tu tiro de Esquiva contra cualquier efecto que te tenga como objetivo directo. Esto incluye a efectos Mentales, Maldiciones, Aflicciones o similares.",
+          "cost": "1 Chi"
         }
       ]
     },
     {
       "rank": "V",
       "title": "Maestro",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Libertad de Movimiento",
           "tags": [
             "Innata",
-            "Pasiva"
+            "Reacción"
           ],
-          "desc": "Obtienes Resistencia a Agarres y Ventaja en tiros para escapar de ellos. Puedes desenganchar como acción bonus.",
-          "empower": "Te liberas inmediatamente de un Agarre."
+          "desc": "Obtienes +10 en un tiro para liberarte de un efecto de Agarre, Enredo o similar que reduzca tus movimientos.",
+          "empower": "Te liberas inmediatamente de un Agarre.",
+          "cost": "1 Chi"
         },
         {
           "name": "Reflejos Supremos",
@@ -144,7 +147,7 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Obtienes un turno adicional completo con 3 acciones, a -10 de Iniciativa."
+          "desc": "Obtienes una Acción y una Reacción adicionales. Además, cada vez que tengas éxito en un tiro de ataque o de esquiva, puedes moverte un paso sin provocar aperturas."
         }
       ]
     }
