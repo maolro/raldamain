@@ -225,7 +225,7 @@
     {
       "rank": "V",
       "title": "Maestro",
-      "draft": true,
+      "draft": false,
       "passive": "Los dados de daño base aumentan a d10.",
       "abilities": [
         {
@@ -235,12 +235,13 @@
             "Ataque",
             "Área"
           ],
-          "cost": "2 acciones, 3 chi",
-          "range": "Medio",
+          "cost": "2 Acciones, 3 chi",
+          "range": "Lejano",
           "area": "4 Esferas pequeñas",
-          "crit": "Afectados sufren quemadura grave.",
-          "desc": "Lanza 4 explosiones simultáneas que infligen 4d10 + CAR daño Fuego. Puedes dejar bolas suspendidas para lanzarlas en un turno posterior.",
-          "empower": "Crea una bola de fuego adicional, atacando a otra localización o al mismo punto otra vez."
+          "desc": "Este ataque prende objetos inflambales y elimina efectos de Hielo, Agua o Naturaleza.",
+          "empower": "Crea una bola de fuego adicional, atacando a otra localización o al mismo punto otra vez.",
+          "damage": "4d10 + CAR",
+          "damage_type": "Fuego"
         },
         {
           "name": "Rayo de Plasma",
@@ -249,12 +250,13 @@
             "Ataque",
             "Área"
           ],
-          "cost": "1 acción, 3 chi",
+          "cost": "1 Acción, 3 chi",
           "range": "Lejano",
           "area": "Línea grande",
-          "crit": "Herido-3 (permanente).",
-          "desc": "Rayo que inflige 4d10 + CAR daño Radiante. Ignora muros, armadura y escudos.",
-          "empower": "Afecta a un objetivo adicional que puedas alcanzar o lanza de nuevo este hechizo sin la necesidad de pagar chi."
+          "empower": "Afecta a un objetivo adicional que puedas alcanzar o lanza de nuevo este hechizo sin la necesidad de pagar chi.",
+          "damage": "4d10 + CAR",
+          "damage_type": "Radiante",
+          "desc": "Este ataque no puede ser detenido por muros ni contadores de escudo."
         },
         {
           "name": "Llama Viviente",
@@ -265,7 +267,7 @@
           ],
           "cost": "1 Acción/Reacción, 2 chi",
           "duration": "1 Ronda",
-          "desc": "Te transformas en fuego. Obtienes Inmunidad a efectos Físicos no-mágicos, Agarres, Mentales, Fuego y Aflicciones, pero pierdes toda tu Defensa y recibes Vulnerabilidad a efectos de Agua y Hielo. Esta habilidad puede emplearse como reacción para evitar automáticamente un efecto.",
+          "desc": "Te transformas en fuego. Obtienes Inmunidad a efectos Físicos no-mágicos, Agarres, Mentales, Fuego y Aflicciones, pero pierdes toda tu Defensa y recibes Vulnerabilidad a efectos de Agua y Hielo. Esta habilidad puede emplearse como Reacción para evitar automáticamente un efecto.",
           "toggle": {
             "label": "Llama Viviente",
             "immunities": [
