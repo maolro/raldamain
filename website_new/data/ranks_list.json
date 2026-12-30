@@ -6,7 +6,7 @@
     "image": "estilo_coloso.jpg",
     "description": "Dominas el arte de las armas a dos manos. Sacrificas velocidad y defensa a cambio de golpes devastadores capaces de romper armaduras y aturdir enemigos.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "estilo_duelista",

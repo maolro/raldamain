@@ -208,7 +208,7 @@
     {
       "rank": "V",
       "title": "Maestro",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Impacto Meteoro",
@@ -216,19 +216,17 @@
             "Pesado",
             "Mejora"
           ],
-          "cost": "3 chi",
-          "desc": "Saltas dos pasos y realizas un ataque que provoca 2d6 daño adicional a cada criatura en un radio medio. Al impactar, los objetivos caen con Ralentizado-1. Este ataque destruye estructuras frágiles y muros."
+          "cost": "3 Chi",
+          "desc": "Antes de atacar, vuela dos pasos y ataca a todos en una columna media, aumentando su daño base por tres dados. Este ataque destruirá todas las estructuras en su camino."
         },
         {
-          "name": "Impacto Mortal",
+          "name": "Partir Montañas",
           "tags": [
             "Pesado",
             "Mejora"
           ],
-          "cost": "1 acción, 3 chi",
-          "range": "Cuerpo a cuerpo",
-          "crit": "Objetivo recibe Herido-4 (Herida Crítica Incurable).",
-          "desc": "Tu siguiente ataque provoca 3d6 daño adicional al impactar, inflige Herido-3 y elimina todos los contadores de escudo o muros del objetivo, además de romper completamente su arma o armadura. Debes declarar esta habilidad antes de atacar. No funciona contra armas o armaduras de dureza superior a la de tu arma."
+          "cost": "3 Chi",
+          "desc": "Aumenta el área afectadada a un cono grande y el daño base por tres dados. Este ataque destruirá todos los Muros a su paso, impidiendo que estos puedan detenerlo, además de destruir todas las estructuras. "
         },
         {
           "name": "Proyección de Chi",
@@ -236,7 +234,8 @@
             "Pesado",
             "Pasiva"
           ],
-          "desc": "El daño de tu arma cuenta como mágico para los propósitos de resistencias e inmunidades y tu alcance con ella aumenta a medio. Además, puedes emplear tu arma para detener ataques mágicos o de área."
+          "desc": "El daño de tu arma cuenta como Mágico para los propósitos de umbrales y aumenta su alcance por dos pasos.",
+          "cost": "1 Chi"
         }
       ]
     }
