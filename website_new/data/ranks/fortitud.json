@@ -131,13 +131,12 @@
             "Innata",
             "Reacción"
           ],
-          "cost": "1 Reacción, 1 Chi",
           "desc": "Recuperas inmediatamente un impacto o te curas de un efecto de estado entre Herido, Fatigado, Ralentizado o Enfermado.",
-          "empower": "Recupera un impacto adicional o te curas de otro efecto.",
           "toggle": {
             "label": "Muro Viviente",
             "ce": "rango"
-          }
+          },
+          "cost": "1 Chi"
         },
         {
           "name": "Resistir los Elementos",
@@ -167,7 +166,7 @@
             "Pasiva",
             "Sanación"
           ],
-          "desc": "Al inicio de tu turno, recuperas (Rango + 2) de Vitalidad. Si tienes Herido (permanente), en su lugar reduces su nivel en un paso.",
+          "desc": "Puedes seguir luchando a impactos negativos, pero cada vez que sufras un golpe recibirás también el efecto Herido I por cada impacto. Si caes a RANGO impactos negativos, morirás inmediatamente.",
           "empower": "Reduce el nivel de Herido (permanente) (no crítica) en un paso."
         },
         {
@@ -176,8 +175,8 @@
             "Innata",
             "Sanación"
           ],
-          "cost": "3 chi",
-          "desc": "Al caer a 0 PV, recuperas toda tu Vitalidad y la mitad de tus PV máximos. Usos por descanso largo: 1."
+          "cost": "1 Acción, 3 Chi",
+          "desc": "Recuperas inmediatamente cinco impactos. Esta habilidad solo puede emplearse si te encuentras a 1 o menos Impactos. Esta habilidad solo puede emplearse una vez al día."
         }
       ]
     }
