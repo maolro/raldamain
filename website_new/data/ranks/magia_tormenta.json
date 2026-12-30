@@ -141,7 +141,7 @@
             "Eléctrico"
           ],
           "cost": "1 Reacción, 2 Chi",
-          "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande."
+          "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver, además que recibes una Apertura inmediata. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande."
         },
         {
           "name": "Desatar la Tormenta",
