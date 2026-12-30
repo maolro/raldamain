@@ -99,8 +99,7 @@
             "Reacción"
           ],
           "cost": "1 Reacción, 1 Chi",
-          "desc": "En respuesta a sufrir un ataque de cualquier tipo, haces un pequeño salto temporal para que tengas un 50% de ignorar todos sus efectos. No funciona contra efectos Mentales, Miedo ni Maldiciones.",
-          "empower": "Aumenta la probabilidad de ignorar los efectos del ataque a 100%."
+          "desc": "En respuesta a sufrir un ataque de cualquier tipo, haces un pequeño salto temporal que te permite ignorar todos sus efectos. No funciona contra efectos Mentales, Miedo ni Maldiciones, y esta habilidad no puede emplearse más de una vez por ronda."
         }
       ]
     },
