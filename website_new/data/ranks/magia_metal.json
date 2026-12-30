@@ -109,7 +109,7 @@
     {
       "rank": "III",
       "title": "Rango III",
-      "draft": true,
+      "draft": false,
       "passive": "Todos tus hechizos de Metal sustituyen sus dados de daño por d8.",
       "abilities": [
         {
@@ -165,7 +165,7 @@
     {
       "rank": "IV",
       "title": "Rango IV",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Armadura de Hierro",
@@ -190,7 +190,7 @@
           "cost": "2 Acciones, 2 Chi",
           "area": "Radio Medio",
           "duration": "Instantáneo",
-          "desc": "Genera un pulso magnético que destruye todos los objetos metálicos en el área afectada y ocasiona el efecto de estado Roto a los objetos mágicos hechos de metal (esto no afecta a artefactos). Aquellos que estén llevando objetos que se van a romper deben tener éxito en un tiro de salvación Físico o sufren 3d8 + SAB/CAR daño Perforante y se les clavan fragmentos de metal, sufriendo Herido I.",
+          "desc": "Genera un pulso magnético que destruye todos los objetos metálicos en el área afectada, provocando además el efecto de estado Roto a los objetos mágicos hechos de metal (esto no afecta a artefactos). Aquellos que estén llevando objetos que se van a romper deben tener éxito en un tiro de salvación Físico o sufren 3d8 + SAB/CAR daño Perforante y se les clavan fragmentos de metal, sufriendo Herido I.",
           "empower": "Aumenta el radio por un paso y el daño de fragmentación por un dado adicional."
         },
         {
