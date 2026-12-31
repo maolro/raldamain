@@ -168,7 +168,7 @@
     {
       "rank": "IV",
       "title": "Rango IV",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Rayo Desintegrador",
