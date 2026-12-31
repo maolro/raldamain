@@ -133,7 +133,7 @@
           "desc": "Cargas el aire a tu alrededor de electricidad estática, desatando una tormenta contenida. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Tormenta y recibes un dado de daño adicional en tus ataques. Además, puedes lanzar hechizos de Tormenta contra cualquier punto dentro del área afectada, haciendo así que los rayos caigan directamente del cielo y no pueden ser bloqueados por barreras o muros."
         },
         {
-          "name": "Jinete del Relámpago",
+          "name": "Velocidad del Relámpago",
           "tags": [
             "Tormenta",
             "Reacción",
@@ -160,10 +160,10 @@
     {
       "rank": "IV",
       "title": "Rango IV",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
-          "name": "Electroshock",
+          "name": "Electrochoque",
           "tags": [
             "Tormenta",
             "Reacción",
@@ -171,13 +171,35 @@
           ],
           "cost": "1 Chi",
           "desc": "Canaliza una descarga eléctrica a través de tu propio cuerpo para reiniciarte, recuperando un impacto y eliminando un efecto de estado negativo. Esta habilidad solo puede emplearse si te encuentras en una zona de tormenta o al recibir un ataque de daño Eléctrico, cuyo daño se anula de inmediato."
+        },
+        {
+          "tags": [
+            "Tormenta",
+            "Duradera"
+          ],
+          "desc": "Sobrecargas una superficie metálica para convertirla en un imán, provocando que cada objeto metálico a distancia corta de él salga volando hacia dicha posición. Los objetivos con armadura metálica o que estén agarrando objetos métalicos deberán superar un tiro de salvaicón Físico o ellos y sus objetos volando hacia dicha posición, sufirendo el adecuado daño de caída además que quedarán Enredados hasta que escapen. Mientras mantengas la concentración en este hechizo, puedes provocar de nuevo sus efectos a cada objetivo que empiece su siguiente turno en el área afectada o se mueva ahí. ",
+          "cost": "2 Acciones, 2 Chi",
+          "duration": "Focus",
+          "range": "Radio Corto",
+          "name": "Electromagnetismo",
+          "empower": "Mueve el imán un paso en cualquier posición, afectando a todos los objetivos en ella, o crea una zona electromagnética adicional. "
+        },
+        {
+          "name": "Jinete del Relámpago",
+          "tags": [
+            "Tormenta",
+            "Duradera"
+          ],
+          "desc": "Empleas el poder del electromagnetismo para volar, recibiendo velocidad de vuelo 2 mientras mantengas la concentración en este hechizo. Si ya eres capaz de volar, esta habilidad aumentará tu velocidad total por un paso. ",
+          "cost": "1 Acción, 2 Chi",
+          "duration": "Focus"
         }
       ]
     },
     {
       "rank": "V",
       "title": "Rango V",
-      "draft": true,
+      "draft": false,
       "passive": "Todos tus hechizos de Tormenta sustituyen sus dados de daño por d10.",
       "abilities": [
         {
