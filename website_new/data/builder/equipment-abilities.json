@@ -294,6 +294,13 @@
         "tags": "Físico, Ataque, A Distancia, Arma de Fuego",
         "type": "Accion"
     },
+    "pocion-de-sanacion": {
+        "cost": "1 Acción",
+        "description": "Recuperas un Impacto y te curas de un efecto de estado. Esto consumirá el objeto.",
+        "name": "Poción de Sanación",
+        "tags": "Objeto",
+        "type": "Accion"
+    },
     "rifle-de-asalto": {
         "cost": "1 Acción",
         "damage": "3d8",
@@ -323,12 +330,5 @@
         "range": "Adyacente",
         "tags": "Físico, Ataque",
         "type": "Accion"
-    },
-    "pocion-de-sanacion": {
-        "name": "Poción de Sanación",
-        "type": "Accion",
-        "tags": "Objeto",
-        "description": "Recuperas un Impacto y te curas de un efecto de estado. Esto consumirá el objeto.",
-        "cost": "1 Acción"
     }
 }

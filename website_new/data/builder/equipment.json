@@ -62,51 +62,51 @@
             "name": "Glifo de Armadura Arcana II"
         },
         "grimorio-i": {
-            "name": "Grimorio I",
+            "ep": 2,
             "eqab": "",
+            "name": "Grimorio I",
+            "requires": [
+                {
+                    "min": 3,
+                    "stat": "itl"
+                }
+            ],
             "spells": {
                 "count": 2,
-                "tier": 1,
                 "mod": 5,
                 "sources": [
                     "cat:Arcana",
                     "cat:Elementalismo",
                     "cat:Ocultismo"
-                ]
-            },
-            "requires": [
-                {
-                    "stat": "itl",
-                    "min": 3
-                }
-            ],
-            "ep": 2
+                ],
+                "tier": 1
+            }
         },
         "grimorio-ii": {
-            "name": "Grimorio II",
-            "eqab": "",
             "ep": 3,
+            "eqab": "",
+            "name": "Grimorio II",
+            "requires": [
+                {
+                    "min": 4,
+                    "stat": "itl"
+                }
+            ],
             "spells": {
                 "count": 4,
-                "tier": 2,
                 "mod": 7,
                 "sources": [
                     "cat:Arcana",
                     "cat:Elementalismo",
                     "cat:Ocultismo"
-                ]
-            },
-            "requires": [
-                {
-                    "stat": "itl",
-                    "min": 4
-                }
-            ]
+                ],
+                "tier": 2
+            }
         },
         "pocion-de-sanacion": {
-            "name": "Poción de Sanación",
+            "ep": 1,
             "eqab": "pocion-de-sanacion",
-            "ep": 1
+            "name": "Poción de Sanación"
         }
     },
     "head": {
