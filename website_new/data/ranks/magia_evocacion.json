@@ -191,7 +191,7 @@
       "rank": "V",
       "title": "Rango V",
       "draft": true,
-      "passive": "Tus hechizos de Evocación convierten daño a d10. Rango III cuesta -1 acción. Aprendes dos hechizos de Rango IV de tu Especialidad.",
+      "passive": "Tus hechizos de Evocación convierten sus dados de daño a d10.",
       "abilities": [
         {
           "name": "Cañón de Chi",
@@ -205,18 +205,9 @@
           "range": "Medio",
           "area": "Radio medio",
           "duration": "Instantáneo",
-          "empower": "Aumenta el daño por un dado o vuelve a lanzar este hechizo sin la necesidad de gastar chi.",
+          "empower": "Aumenta el daño por un dado o vuelve a lanzar este hechizo sin la necesidad de gastar chi (debes seguir pagando su coste en acciones).",
           "damage": "3d10 + INT",
           "damage_type": "Arcano"
-        },
-        {
-          "name": "Maestro Elemental",
-          "tags": [
-            "Evocación",
-            "Pasiva"
-          ],
-          "desc": "Aprendes 2 Especialidades arcanas adicionales. Tras un descanso largo, puedes intercambiar hechizos conocidos por otros de una rama elemental diferente.",
-          "empower": "N/A"
         }
       ]
     },
