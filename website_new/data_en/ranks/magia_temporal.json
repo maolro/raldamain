@@ -75,7 +75,10 @@
           "range": "Adyacente",
           "duration": "Focus",
           "desc": "El afectado recibe una acción adicional hasta que acabe el hechizo. ",
-          "empower": "Afecta a un objetivo adicional, o extiende el efecto para que dure una ronda adicional."
+          "empower": "Afecta a un objetivo adicional, o extiende el efecto para que dure una ronda adicional.",
+          "toggle": {
+            "label": "Acelerado"
+          }
         },
         {
           "name": "Ralentizar",
