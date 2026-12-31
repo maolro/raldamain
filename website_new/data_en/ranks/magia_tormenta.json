@@ -74,7 +74,6 @@
       "rank": "II",
       "title": "Rango II",
       "draft": false,
-      "passive": "Aumenta tu estadística de Destreza por 1.",
       "abilities": [
         {
           "name": "Barrera Eléctrica",
@@ -117,7 +116,7 @@
     {
       "rank": "III",
       "title": "Rango III",
-      "draft": true,
+      "draft": false,
       "passive": "Todos tus hechizos de Tormenta sustituyen sus dados de daño por d8.",
       "abilities": [
         {
@@ -128,23 +127,20 @@
             "Duradera",
             "Mejora"
           ],
-          "cost": "2 Acciones, 2 chi",
+          "cost": "2 Acciones, 2 Chi",
           "area": "Radio grande",
           "duration": "Focus",
-          "desc": "Cargas el aire a tu alrededor de electricidad estática, desatando una tormenta contenida. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Tormenta y recibes un dado de daño adicional en tus ataques. Puedes lanzar hechizos de Tormenta contra cualquier punto dentro del área afectada, haciendo así que los rayos caigan directamente del cielo y no pueden ser bloqueados por barreras o muros.",
-          "empower": "Reduce el coste en acciones del siguiente hechizo de Tormenta en 1 (mínimo 1)."
+          "desc": "Cargas el aire a tu alrededor de electricidad estática, desatando una tormenta contenida. Mientras este efecto permanezca activo, obtienes Ventaja en todos tus tiros relacionados con Magia de Tormenta y recibes un dado de daño adicional en tus ataques. Además, puedes lanzar hechizos de Tormenta contra cualquier punto dentro del área afectada, haciendo así que los rayos caigan directamente del cielo y no pueden ser bloqueados por barreras o muros."
         },
         {
-          "name": "Velocidad del Rayo",
+          "name": "Jinete del Relámpago",
           "tags": [
             "Tormenta",
             "Reacción",
             "Eléctrico"
           ],
-          "cost": "1 Reacción, 1 chi",
-          "duration": "Instantáneo",
-          "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande.",
-          "empower": "Al reaparecer, realizas un ataque de Toque Chispeante gratuito contra un objetivo adyacente."
+          "cost": "1 Reacción, 2 Chi",
+          "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver, además que recibes una Apertura inmediata. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande."
         },
         {
           "name": "Desatar la Tormenta",
@@ -153,12 +149,11 @@
             "Ataque",
             "Área"
           ],
-          "cost": "1 Acción, 2 chi",
+          "cost": "1 Acción, 2 Chi",
           "duration": "Instantáneo",
-          "crit": "Los afectados quedan con Aturdido-2 durante una ronda.",
-          "empower": "Aumenta el área de efecto de este hechizo por un paso y el daño por un dado adicional, o ataca de nuevo a todas las criaturas en el área afectada.",
+          "empower": "Aumenta el daño por un dado adicional y el área por un paso, o lanza de nuevo este hechizo sin la necesidad de pagar chi. ",
           "area": "Esfera pequeña",
-          "desc": "Crea una explosión centrada en ti que inflige 3d8 + CAR daño Eléctrico y Sónico al impactar y ensordece durante una ronda.Todos los objetivos con armadura metálica solo podrán defenderse con un tiro de Voluntad."
+          "desc": "Crea una explosión centrada en ti que provoca 3d8 + CAR daño Eléctrico. Todos los objetivos con armadura metálica solo podrán defenderse con un tiro de salvación de Voluntad."
         }
       ]
     },
@@ -166,7 +161,6 @@
       "rank": "IV",
       "title": "Rango IV",
       "draft": true,
-      "passive": "Aumenta tu estadística de Carisma por 1.",
       "abilities": [
         {
           "name": "Electroshock",
@@ -175,37 +169,8 @@
             "Reacción",
             "Sanación"
           ],
-          "cost": "1 Acción/Reacción, 1 chi",
-          "duration": "Instantáneo",
-          "desc": "Canaliza una descarga eléctrica a través de tu propio cuerpo para reiniciarte. Recuperas Vitalidad igual a tu Rango x 2 y eliminas un efecto de estado negativo. Esta habilidad solo puede emplearse si te encuentras en una zona de tormenta o al recibir un ataque de daño Eléctrico, cuyo daño se anula de inmediato.",
-          "empower": "Recuperas Vitalidad adicional igual a tu Rango y reduces el nivel de Herido (permanente) por un paso."
-        },
-        {
-          "name": "Esferas del Relámpago",
-          "tags": [
-            "Tormenta",
-            "Defensivo",
-            "Duradera"
-          ],
-          "cost": "2 acciones, 2 chi",
-          "duration": "Focus",
-          "desc": "Rodeas tu cuerpo de esferas de energía eléctrica que absorben los golpes y fulminan a tus atacantes. Obtienes contadores de escudo iguales a tu Rango. Cada vez que gastes un contador de escudo por un ataque cuerpo a cuerpo, puedes infligir 1d8 daño Eléctrico al atacante (máximo 6d8). Si el atacante lleva objetos metálicos, recibe 2d8 en su lugar.",
-          "empower": "Recuperas la mitad de tus contadores de escudo (redondeando hacia abajo)."
-        },
-        {
-          "name": "Torbellino Eléctrico",
-          "tags": [
-            "Tormenta",
-            "Ataque",
-            "Área",
-            "Duradera"
-          ],
-          "cost": "2 acciones, 2 chi",
-          "area": "Cilindro pequeño",
-          "duration": "Focus",
-          "crit": "Los afectados quedan con Aturdido-2 durante una ronda.",
-          "desc": "Crea un torbellino de electricidad y viento que inflige 3d8 + CAR daño Eléctrico a todos los que alcance y los ralentiza una ronda. El torbellino puede moverse como acción. Las criaturas con armadura metálica tienen Desventaja para resistir sus efectos.",
-          "empower": "Crea un torbellino adicional o aumenta el daño del existente en 1d8 y su alcance un paso durante una ronda."
+          "cost": "1 Chi",
+          "desc": "Canaliza una descarga eléctrica a través de tu propio cuerpo para reiniciarte, recuperando un impacto y eliminando un efecto de estado negativo. Esta habilidad solo puede emplearse si te encuentras en una zona de tormenta o al recibir un ataque de daño Eléctrico, cuyo daño se anula de inmediato."
         }
       ]
     },
@@ -223,12 +188,14 @@
             "Área",
             "Eléctrico"
           ],
-          "cost": "2 acciones, 3 chi",
-          "area": "Línea grande",
-          "duration": "Instantáneo",
+          "cost": "2 Acciones, 3 Chi",
+          "area": "Columna media",
           "crit": "Los afectados quedan con Aturdido-2 automáticamente sin tiro de salvación.",
-          "desc": "Invoca un rayo devastador que desciende desde las nubes sobre el área afectada, infligiendo 4d10 + CAR daño Eléctrico a todos los que alcance y ralentizándolos. Los afectados deben superar un tiro de salvación de Voluntad o quedan con Aturdido-2 durante una ronda. Si se emplea desde una tormenta activa, cae directamente del cielo y no puede ser bloqueado por barreras ni muros.",
-          "empower": "Invoca un segundo rayo sobre el mismo área o uno diferente."
+          "desc": "Los afectados deben superar un tiro de salvación de Voluntad o sufren Ralentizado II durante una ronda. ",
+          "empower": "Aumenta el daño por un dado o haz un segundo ataque sobre la misma posición u otra diferente.",
+          "damage": "4d10 + CAR",
+          "damage_type": "Eléctrico",
+          "range": "Lejano"
         },
         {
           "name": "Relámpago Viviente",
@@ -239,8 +206,16 @@
           ],
           "cost": "1 Acción/Reacción, 2 chi",
           "duration": "Focus",
-          "desc": "Te disuelves en electricidad pura, obteniendo así Inmunidad a efectos Físicos no mágicos, Agarres, Mentales y Aflicciones, pero pierdes toda tu Defensa y recibes Vulnerabilidad a efectos de Tierra. Solo puedes emplear Magia de Tormenta mientras estés en esta forma. Esta habilidad puede emplearse como reacción para evitar automáticamente un efecto.",
-          "empower": "Al convertirte, emites una descarga que inflige 3d10 + CAR daño Eléctrico a todos los enemigos en distancia media."
+          "desc": "Te disuelves en electricidad pura, obteniendo así Inmunidad a efectos Físicos no mágicos, Agarres, Mentales y Aflicciones, pero pierdes toda tu Defensa y no puedes pasar a través de superficies sólidas o que no conduzcan electricidad. Solo puedes emplear Magia de Tormenta mientras estés en esta forma. Esta habilidad puede emplearse como reacción para evitar automáticamente un efecto.",
+          "toggle": {
+            "label": "Relámpago Viviente",
+            "immunities": [
+              "Físicos no-Mágicos",
+              "Grapples",
+              "Mental",
+              "Curses"
+            ]
+          }
         },
         {
           "name": "Voltio Cruel",
@@ -250,12 +225,12 @@
             "Eléctrico",
             "Toque"
           ],
-          "cost": "1 acción, 3 chi",
+          "cost": "1 Acción, 3 Chi",
           "range": "Melee",
-          "duration": "Instantáneo",
-          "crit": "El objetivo sufre Herido-4 (Herida Crítica Incurable).",
-          "desc": "Desatas toda la electricidad acumulada en tu cuerpo a través del contacto directo. Inflige 5d10 + CAR daño Eléctrico, Herido-3 y deja al objetivo con Aturdido-2. Los objetivos con armadura metálica no pueden defenderse de este ataque.",
-          "empower": "Afecta a un objetivo adicional adyacente al primero."
+          "desc": "El objetivo sufre Ralentizado II durante una ronda. Los objetivos con armadura metálica tienen Desventaja defendiéndose.",
+          "empower": "Afecta a un objetivo adicional adyacente al primero.",
+          "damage": "5d10 + CAR",
+          "damage_type": "Eléctrico"
         }
       ]
     },

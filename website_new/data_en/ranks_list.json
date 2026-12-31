@@ -6,7 +6,7 @@
     "image": "estilo_coloso.jpg",
     "description": "Dominas el arte de las armas a dos manos. Sacrificas velocidad y defensa a cambio de golpes devastadores capaces de romper armaduras y aturdir enemigos.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "estilo_duelista",
@@ -42,7 +42,7 @@
     "image": "reflejos.jpg",
     "description": "Posees una velocidad de reacción sobrenatural. Esquivas ataques invisibles, reaccionas antes que nadie y te mueves con una agilidad imposible de rastrear.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "fortitud",
@@ -51,7 +51,7 @@
     "image": "fortitud.jpg",
     "description": "Tu resistencia física es superior a la media. Eres capaz de soportar climas adversos, resistir el dolor y seguir luchando cuando otros caerían.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "mente_desencadenada",
@@ -60,7 +60,7 @@
     "image": "mente_desencadenada.jpg",
     "description": "Conectas tu mente con un plano superior para alcanzar un estado cognitivo absoluto. Obtienes poderes psíquicos y resistencia mental a costa de tu propia cordura.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "rastrear",
@@ -69,7 +69,7 @@
     "image": "rastrear.jpg",
     "description": "Eres un experto en el terreno y la caza. Analizas a tus enemigos, te mueves sin ser visto y usas el entorno a tu favor para emboscar o sanar.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "presencia",
@@ -78,7 +78,7 @@
     "image": "presencia.jpg",
     "description": "Inspira y lidera a tus aliados para que superen sus límites.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "ascendencia_abisal",
@@ -132,7 +132,7 @@
     "image": "magia_fuego.jpg",
     "description": "Controlas las llamas para causar destrucción, alterar el campo de batalla y protegerte.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "magia_hielo",
@@ -294,7 +294,7 @@
     "image": "magia_metal.jpg",
     "description": "Controlas el metal con precisión mortal, arrancando armas de las manos de tus enemigos, desatando tormentas de fragmentos cortantes y clavando espinas metálicas en puntos vitales. Tu magia es quirúrgica y letal: no destruye el terreno como la tierra, sino a los que se atreven a ponerse en tu camino.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "bombas",

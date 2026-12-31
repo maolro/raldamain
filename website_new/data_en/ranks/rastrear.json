@@ -109,7 +109,7 @@
     {
       "rank": "IV",
       "title": "Expert",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Vista de Lince",
@@ -117,48 +117,45 @@
             "Innata",
             "Pasiva"
           ],
-          "range": "Medium",
-          "desc": "Obtienes Resistencia a Ilusiones. Como reacción, puedes intentar identificar una ilusión.",
-          "empower": "Éxito automático para identificar o resistir una ilusión."
+          "desc": "Puedes tirar para detectar Ilusiones de manera inmediata y no puedes ser sorprendido salvo que te encuentres incapacitado.",
+          "empower": "Obtienes +10 en un tiro contra una Ilusión"
         },
         {
-          "name": "Cambio Repentino",
+          "name": "Maestro del Terreno",
           "tags": [
             "Innata",
-            "Reacción"
+            "Pasiva"
           ],
-          "cost": "2 chi",
-          "desc": "Como reacción, después de tirar un ataque pero antes de aplicar daño, puedes cambiar tu ataque por otro de coste igual o menor. El enemigo pierde su defensa previa contra el nuevo ataque."
+          "desc": "Aumenta tu umbral por Rango + 1 contra un elemento asociado a tu Terreno Predilecto además que ahí tienes los efectos de Analizar Enemigo contra todos los que se encuentren ahí."
         }
       ]
     },
     {
       "rank": "V",
       "title": "Master",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
-          "name": "Enemigo Juramentado",
+          "name": "Máquina de Matar",
           "tags": [
             "Innata",
-            "Pasiva"
+            "Duradera"
           ],
-          "cost": "3 chi",
-          "duration": "Permanente (hasta muerte)",
-          "desc": "Marcas a un enemigo como tu objetivo juramentado. Obtienes Ventaja total en todos los tiros contra él, +1d6 daño adicional y aplicas el efecto crítico de tu ataque en cada impacto."
+          "cost": "1 Acción, 3 Chi",
+          "desc": "Obtienes los efectos de Analizar Anemigo contra todos los enemigos contra los que te enfrentes durante el resto del combate. ",
+          "duration": "6 rondas"
         },
         {
-          "name": "Coto de Caza",
           "tags": [
             "Innata",
             "Mental",
             "Duradera"
           ],
-          "cost": "1 acción, 3 chi",
+          "cost": "1 Acción, 1 Chi",
           "range": "Medium",
-          "duration": "Focus",
-          "desc": "Mientras estés en tu terreno predilecto, una vez por ronda puedes obligar a un enemigo a realizar una acción de tu elección. El objetivo puede resistirse con un tiro de Averiguar contra tu Sigilo.",
-          "empower": "Puedes usarlo una vez adicional por ronda."
+          "desc": "Un objetivo debe tener éxito en un tiro de salvación Mental o su siguiente acción será la que tú escojas de una manera similar a Sugesión. Dicha acción debe resultar lógica para ese momento. Esta habilidad no cuesta Acciones contra enemigos afectados por Analizar Enemigo.",
+          "show_mod": true,
+          "name": "Forzar Movimiento"
         }
       ]
     }

@@ -99,8 +99,7 @@
             "Reacción"
           ],
           "cost": "1 Reacción, 1 Chi",
-          "desc": "En respuesta a sufrir un ataque de cualquier tipo, haces un pequeño salto temporal para que tengas un 50% de ignorar todos sus efectos. No funciona contra efectos Mentales, Miedo ni Maldiciones.",
-          "empower": "Aumenta la probabilidad de ignorar los efectos del ataque a 100%."
+          "desc": "En respuesta a sufrir un ataque de cualquier tipo, haces un pequeño salto temporal que te permite ignorar todos sus efectos. No funciona contra efectos Mentales, Miedo ni Maldiciones, y esta habilidad no puede emplearse más de una vez por ronda."
         }
       ]
     },
@@ -126,10 +125,9 @@
             "Reacción",
             "Arcana"
           ],
-          "cost": "2 chi",
+          "cost": "2 Chi",
           "duration": "Instantánea",
-          "desc": "Como reacción, obtienes éxito automático en un tiro defensivo o de habilidad. No funciona contra efectos de Aflicción, Mentales, de Miedo, Maldición ni Agarre.",
-          "empower": "Puedes volver a usar este hechizo una vez más esta ronda."
+          "desc": "Obtienes +10 en un tiro de ataque, defensa o habilidad contra un objetivo que puedas ver. Esta habilidad no funciona contra Aflicciones, Maldiciones, Agarres y efectos Mentales."
         },
         {
           "name": "Dobles Temporales",
@@ -139,10 +137,10 @@
             "Arcana",
             "Defensiva"
           ],
-          "cost": "2 acciones, 2 chi",
+          "cost": "2 Acciones, 2 Chi",
           "duration": "Focus",
-          "desc": "Creas copias temporales de ti mismo (cantidad igual a tu Rango). Como reacción, puedes sacrificar un doble para absorber un impacto o anular tu propia acción más reciente (recuperando los costes gastados).",
-          "empower": "Restauras la mitad de tus dobles temporales."
+          "desc": "Creas RANGO copias temporales de ti mismo. Puedes sacrificar un doble para que reciba un impacto en tu lugar o anular tu propia acción más reciente, recuperando los costes empleados. Un doble no puede protegerte de ataques de área o de objetivos indirectos. ",
+          "empower": "Restauras la mitad de tus dobles temporales (redondeando hacia abajo)."
         }
       ]
     },

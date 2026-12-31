@@ -159,7 +159,7 @@
     {
       "rank": "IV",
       "title": "Expert",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Sentido Arcano",
@@ -168,9 +168,7 @@
             "Innata",
             "Pasiva"
           ],
-          "range": "Medium",
-          "desc": "Puedes identificar las propiedades de hechizos y objetos mágicos. Obtienes vista ciega a alcance medio.",
-          "empower": "Suprimes las propiedades de un objeto mágico o hechizo activo. Coste: 1 chi o 2 de Cordura."
+          "desc": "Puedes percibir toda la magia a distancia media y detectar su naturaleza y fuerza exactas, además que detectas la posición de toda criatura mágica aunque sea invisible."
         },
         {
           "name": "Psique Retorcida",
@@ -179,14 +177,15 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Obtienes Inmunidad a Miedo y efectos Mentales. Reacción: Cuando recibes un ataque mental, lo reflejas al atacante, obligándole a defenderse de su propio efecto."
+          "desc": "Obtienes Ventaja en tiros de salvación Mentales y tu mente no puede ser leída.",
+          "empower": "Suma +10 a un tiro de salvación Mental. Si esto haría fallar a un efecto Mental, puedes devolvérselo a su lanzador."
         }
       ]
     },
     {
       "rank": "V",
       "title": "Master",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "División Mental",
@@ -195,7 +194,8 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Mientras dure el estado Mente Desencadenada, obtienes un turno adicional completo con 3 acciones, a -10 de Iniciativa."
+          "desc": "Mientras te encuentres en Mente Desencadenada, obtienes dos Acciones y una Reacción adicional. ",
+          "condition": "Unleashed Mind"
         },
         {
           "name": "Mente sobre Cuerpo",
@@ -204,7 +204,7 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Puedes luchar a 0 PV o menos sin penalizadores. Ignoras Herido-1, Herido-2 y Herido-3 (permanentes). Al terminar el estado, si tus PV son inferiores a -CON, mueres instantáneamente. Además, pierdes Cordura igual al daño recibido durante el estado. [AVISO AUTOR: No queda claro si la pérdida de Cordura se refiere al daño total acumulado o solo al daño del último turno.]"
+          "desc": "Mientras permanezcas en Mente Desencadenada, puedes seguir luchando incluso a impactos negativos, los cuales te provocarán además el efecto Herido I por cada impacto provocado. Morirás instantáneamente si sales de Mente Desencadenada en dicho estado o llegas a RANGO impactos negativos."
         }
       ]
     }

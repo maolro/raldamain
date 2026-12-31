@@ -132,8 +132,29 @@
     {
       "rank": "V",
       "title": "Master",
-      "draft": true,
-      "abilities": []
+      "draft": false,
+      "abilities": [
+        {
+          "name": "Inspirar Leyenda",
+          "tags": [
+            "Presencia",
+            "Moral",
+            "Duradera"
+          ],
+          "desc": "Un objetivo afectado por Inspirar Heroísmo recibe 6 Impactos temporales, se recupera de todos los efectos de estado que tenga activos y recibe tres usos gratuitos de la habilidad Indómito. ",
+          "cost": "1 Acción, 3 Chi",
+          "range": "Medium",
+          "duration": "6 Rondas"
+        },
+        {
+          "name": "Líder Nato",
+          "tags": [
+            "Presencia",
+            "Pasiva"
+          ],
+          "desc": "Cada vez que utilices Voz del Comandante, puedes darle un dado de Ventaja a hasta tres aliados que pueden emplear en cualquier momento de la ronda. No puede acumularse más de un dado de esta manera. "
+        }
+      ]
     }
   ]
 }
