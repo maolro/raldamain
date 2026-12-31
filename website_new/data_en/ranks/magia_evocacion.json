@@ -184,6 +184,28 @@
           "empower": "Lanza de nuevo este hechizo sin la necesidad de gastar chi.",
           "damage": "2d8 + INT",
           "damage_type": "Fuerza"
+        },
+        {
+          "name": "Irradiación de Chi",
+          "tags": [
+            "Evocación",
+            "Arcano",
+            "Duradera"
+          ],
+          "desc": "Irradia el área afectada con energía mágica caótica, provocando que cada glifo u objeto mágico en el área quede deshabilitado y cada objetivo que se encuentre en una posición adyacente a un objeto mágico deberá tener éxito en un tiro de salvación Físico o sufre 2d8 + INT daño Arcano. Mientras este hechizo permanezca activo, los objetos permanecerán deshabilitados y cada intento de lanzar un glifo o activar un objeto forzará al usuario a tener éxito en un tiro con su magia contra la tuya o el hechizo fallará y provoará una explosión.",
+          "cost": "2 Acciones, 2 Chi",
+          "duration": "Focus",
+          "area": "Radio Medio"
+        },
+        {
+          "name": "Absorber Energía",
+          "tags": [
+            "Evocación",
+            "Sanación",
+            "Reacción"
+          ],
+          "desc": "Te recuperas un impacto o te curas de un efecto de estado. Esta habilidad solo puede emplearse en un lugar con elevada irradiación arcana o si detienes exitosamente un hechizo que provoque daño de energía de cualquier tipo. ",
+          "cost": "1 Chi"
         }
       ]
     },
