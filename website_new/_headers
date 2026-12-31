@@ -33,3 +33,8 @@
   ! Content-Type
 /data/world/mapa/flags/*
   ! Content-Type
+
+# La app del Tablero (tools/tablero_app.py) mira aquí si hay una versión nueva
+/tablero-app/*
+  Content-Type: application/json
+  Cache-Control: no-cache

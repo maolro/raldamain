@@ -1,1 +1,3 @@
 content/
+# the Tablero app's build (tools/tablero_app_build.py)
+tools/tablero_app_build/

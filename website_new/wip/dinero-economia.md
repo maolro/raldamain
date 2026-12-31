@@ -259,21 +259,21 @@ All prices below are in thal and assume a major Ustilian metropolitan market und
 
 ## **Armor and protective clothing**
 
-|Item|Price (thal)|
-|---|---|
-|Padded protective clothing|5|
-|Reinforced leather coat|12|
-|Industrial protective suit|15|
-|Reinforced combat uniform|20|
-|Steel breastplate|25|
-|Chainmail|35|
-|Heavy protective armor|60|
-|Full plate armor|100|
-|Premium combat armor|150–250|
-|Ordinary shield|5|
-|Reinforced shield|15|
-|Military ballistic shield|30–60|
-|Experimental powered armor chassis|500–2,000|
+| Item                               | Price (thal) |
+| ---------------------------------- | ------------ |
+| Padded protective clothing         | 5            |
+| Reinforced leather coat            | 12           |
+| Industrial protective suit         | 15           |
+| Reinforced combat uniform          | 20           |
+| Steel breastplate                  | 25           |
+| Chainmail                          | 35           |
+| Heavy protective armor             | 60           |
+| Full plate armor                   | 100          |
+| Premium combat armor               | 150–250      |
+| Ordinary shield                    | 5            |
+| Reinforced shield                  | 15           |
+| Military ballistic shield          | 30–60        |
+| Experimental powered armor chassis | 500–2,000    |
 
 # Transporte
 ## **Passenger fares**
