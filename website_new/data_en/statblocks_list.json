@@ -255,6 +255,18 @@
     ]
   },
   {
+    "id": "mago-niv-11",
+    "name": "Mago (niv 11)",
+    "level": 11,
+    "race": "",
+    "ranks": [
+      "magia_evocacion",
+      "mente_desencadenada",
+      "magia_protectora",
+      "magia_temporal"
+    ]
+  },
+  {
     "id": "mago-niv-2",
     "name": "Mago (niv 2)",
     "level": 2,
