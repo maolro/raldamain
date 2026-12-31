@@ -74,7 +74,6 @@
       "rank": "II",
       "title": "Rango II",
       "draft": false,
-      "passive": "Aprendes dos hechizos de Rango I de tu Especialidad Arcana.",
       "abilities": [
         {
           "name": "Muro de Energía",
@@ -130,7 +129,7 @@
           ],
           "cost": "2 Acciones, 2 Chi",
           "duration": "Concentración",
-          "desc": "Obtienes Ventaja en todos tus tiros relacionados con Magia Arcana y tus hechizos Arcanos aumentan su daño base por un dado. ",
+          "desc": "Obtienes Ventaja en todos tus tiros relacionados con Magia Arcana y tus hechizos Arcanos y Elementales aumentan su daño base por un dado. ",
           "toggle": {
             "label": "Amplificación Arcana",
             "damage_tags": [
@@ -170,7 +169,6 @@
       "rank": "IV",
       "title": "Rango IV",
       "draft": true,
-      "passive": "Hechizos Rango II cuestan -1 acción. Aprendes dos hechizos de Rango III de tu Especialidad.",
       "abilities": [
         {
           "name": "Rayo Desintegrador",
@@ -180,25 +178,12 @@
             "Ataque",
             "A distancia"
           ],
-          "cost": "2 acciones, 2 chi",
+          "cost": "1 Acción, 2 Chi",
           "range": "Medio",
-          "crit": "Objetivo sufre Herido-2 (permanente).",
-          "duration": "Instantáneo",
-          "desc": "Inflige 2d8 + INT Arcano de daño y Herido-1. Destruye 1 contador de escudo y rompe la armadura del objetivo. Si el objetivo es reducido a 0 PV, queda desintegrado (muerte instantánea).",
-          "empower": "Ataca a un objetivo adicional."
-        },
-        {
-          "name": "Irradiación de Chi",
-          "tags": [
-            "Evocación",
-            "Arcano",
-            "Ambiental"
-          ],
-          "cost": "2 acciones, 2 chi",
-          "area": "Radio grande",
-          "duration": "Seis rondas",
-          "desc": "Obtienes Ventaja en Arcana y +1d6 de daño Arcano adicional. Los hechizos y objetos arcanos de otros tienen un 25% de probabilidad de fallar (o deben pagar +1 chi para evitarlo).",
-          "empower": "La probabilidad de fallo aumenta a 50% esta ronda."
+          "desc": "Destruye un contador de escudo y provoca el efecto Roto I a la armadura del objetivo (en el caso que el objetivo no tenga umbral Físico, entonces provocará Herido I). Si el objetivo es reducido a 0 impactos, queda desintegrado.",
+          "empower": "Lanza de nuevo este hechizo sin la necesidad de gastar chi.",
+          "damage": "2d8 + INT",
+          "damage_type": "Fuerza"
         }
       ]
     },
@@ -216,13 +201,13 @@
             "Ataque",
             "Área"
           ],
-          "cost": "2 acciones, 3 chi",
+          "cost": "1 Acción, 3 chi",
           "range": "Medio",
           "area": "Radio medio",
-          "crit": "Afectados sufren Herido-2 (permanente).",
           "duration": "Instantáneo",
-          "desc": "Explosión masiva que inflige 2d10 + INT Arcano de daño y Herido-1. Ignora barreras mágicas, destruye 1 contador de escudo y rompe objetos no artefactos.",
-          "empower": "Aumenta el radio a grande o realiza otro ataque en un lugar diferente."
+          "empower": "Aumenta el daño por un dado o vuelve a lanzar este hechizo sin la necesidad de gastar chi.",
+          "damage": "3d10 + INT",
+          "damage_type": "Arcano"
         },
         {
           "name": "Maestro Elemental",
