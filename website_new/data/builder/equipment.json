@@ -107,6 +107,48 @@
             "ep": 1,
             "eqab": "pocion-de-sanacion",
             "name": "Poción de Sanación"
+        },
+        "grimorio-iii": {
+            "name": "Grimorio III",
+            "eqab": "",
+            "requires": [
+                {
+                    "stat": "itl",
+                    "min": 5
+                }
+            ],
+            "ep": 4,
+            "spells": {
+                "count": 6,
+                "tier": 3,
+                "mod": 9,
+                "sources": [
+                    "cat:Arcana",
+                    "cat:Elementalismo",
+                    "cat:Ocultismo"
+                ]
+            }
+        },
+        "grimorio-iv": {
+            "name": "Grimorio IV",
+            "eqab": "",
+            "requires": [
+                {
+                    "stat": "itl",
+                    "min": 6
+                }
+            ],
+            "ep": 5,
+            "spells": {
+                "count": 8,
+                "tier": 4,
+                "mod": 11,
+                "sources": [
+                    "cat:Arcana",
+                    "cat:Elementalismo",
+                    "cat:Ocultismo"
+                ]
+            }
         }
     },
     "head": {
