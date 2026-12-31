@@ -259,8 +259,7 @@
     {
       "rank": "VI",
       "title": "Rango VI",
-      "draft": true,
-      "passive": "Aumenta tu estadística de Inteligencia por 1.",
+      "draft": false,
       "abilities": [
         {
           "name": "Forma Elemental",
