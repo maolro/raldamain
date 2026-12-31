@@ -269,9 +269,9 @@
             "Mejora",
             "Duradera"
           ],
-          "cost": "1 acción, 5 chi",
+          "cost": "1 Acción, 5 Chi",
           "duration": "Seis rondas",
-          "desc": "Obtienes +20 Vitalidad temporal. Tus estadísticas físicas y CAR pasan a 12, tu Defensa base pasa a ser 20 y añades +1 dado de daño a tus hechizos. Obtienes Inmunidad a Aflicciones y efectos de Toque, y tienes activos los hechizos Llamar la Tormenta Esferas del Relámpago, recibiendo así Ventaja en Magia de Tormenta y contadores de escudo iguales a tu Rango (el dado de daño ya está incluido). Tus hechizos de Magia de Tormenta de Rango III o menos no te costarán chi para ser lanzados."
+          "desc": "Obtienes 6 Impactos Temporales y seis Contadores de Escudo. Tus estadísticas físicas, SAB y CAR pasan a 12, aumentas tus umbrales por RANGO+2 y aumentas el daño de tus hechizos de Tormenta por un dado. Además, recibes velocidad de vuelo 2 y tus hechizos de Magia de Tormenta de Rango III o menos no te costarán chi para ser lanzados. Esta forma solo puede emplearse una vez por combate."
         }
       ]
     }
