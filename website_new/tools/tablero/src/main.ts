@@ -30,7 +30,7 @@ import { TileDialog, TileTags } from './tileadd';
 import { openRoofCells } from './tiles';
 import { cropDialog, cropImage } from './crop';
 import { readUvtt } from './uvtt';
-import { type Profile, BACKGROUNDS, BARS, isPredetermined, isScenery, kindOf, LAYERS, LAYERS3D, layer2dOf, type Layer3D, type ModelMeta, type SlabData, type SlabMeta, type BarId, type Board, type BoardItem, type Changes, type ImageMeta, type JoinInfo, type LayerId, type Me, type Portal, type Presence, type RoundEffect, type ShareStatus, type SheetStats, type VNScene } from './types';
+import { type Profile, BACKGROUNDS, BARS, isPredetermined, isScenery, kindOf, LAYERS, LAYERS3D, layer2dOf, type Layer3D, type ModelMeta, type SlabData, type SlabMeta, type BarId, type Board, type BoardItem, type Changes, type ImageMeta, type JoinInfo, type LayerId, type Me, type Portal, type Presence, type RoundEffect, type ShareAction, type ShareStatus, type SheetStats, type VNScene } from './types';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const esc = (s: unknown) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -509,7 +509,7 @@ async function renderRoomPanel() {
   const base = location.origin;
   // [link, who it is for]: by internet (while shared), on this computer, on the same network
   const links: [string, string][] = [
-    ...(info.public ? [[`${info.public}/jugar?sala=${info.code}`, 'Por internet (tablero.raldamain.com)'] as [string, string]] : []),
+    ...(info.public ? [[`${info.public}/jugar?sala=${info.code}`, `Por internet (${info.public.replace(/^https?:\/\//, '')})`] as [string, string]] : []),
     [`${base}/jugar?sala=${info.code}`, 'En este ordenador'],
     ...(info.lan ? [[`${info.lan}/jugar?sala=${info.code}`, 'Para jugadores en tu misma red'] as [string, string]] : []),
   ];
@@ -536,6 +536,7 @@ async function renderRoomPanel() {
 let share: ShareStatus | null = null;
 let shareCode = '';   // the open board's room code, for the link
 let sharePoll = 0;
+const claimDraft = { code: '', name: '' };   // the app: the invite code and name being typed
 
 async function refreshShare() {
   try { share = await api.share(); } catch { share = null; }
@@ -544,14 +545,38 @@ async function refreshShare() {
   if (!$('share-panel').hidden) renderSharePanel();
   // the steps that take a while (the browser login, connecting): look again shortly
   clearTimeout(sharePoll);
-  if (share && ['logging-in', 'starting'].includes(share.state)) sharePoll = window.setTimeout(refreshShare, 1500);
+  if (share && ['logging-in', 'starting', 'installing'].includes(share.state)) sharePoll = window.setTimeout(refreshShare, 1500);
 }
 
 function renderShareButton() {
   const b = $('share-btn'), on = share?.state === 'on';
   b.textContent = on ? '🌐 En internet' : '🌐 Compartir';
   b.classList.toggle('live', on);
-  b.title = on ? `Abierto en ${share!.url} — los jugadores entran en ${share!.url}/jugar` : 'Abrir el tablero a internet (tablero.raldamain.com) para jugar a distancia';
+  b.title = on ? `Abierto en ${share!.url} — los jugadores entran en ${share!.url}/jugar` : `Abrir el tablero a internet (${share?.host || 'raldamain.com'}) para jugar a distancia`;
+}
+
+/** The app for other GMs (tablero_app.py): cloudflared is downloaded, the address asked to the site once */
+function appSharePanel(s: ShareStatus, link: string, code: string): string {
+  const steps = (n: number) => `<ol class="share-steps">
+      <li class="${n > 1 ? 'done' : 'now'}">Descargar cloudflared <small>(una vez, unos 50 MB)</small></li>
+      <li class="${n > 2 ? 'done' : n === 2 ? 'now' : ''}">Pedir tu dirección${s.host ? ` <b>${esc(s.host)}</b>` : ''} <small>(una vez, con tu código de invitación)</small></li>
+      <li class="${n === 3 ? 'now' : ''}">Abrir la partida cuando juguéis</li></ol>`;
+  return ({
+    missing: `${steps(1)}<button class="btn gold" data-share="install">Descargar cloudflared</button>`,
+    installing: `${steps(1)}<p class="muted">Descargando…</p>`,
+    claim: `${steps(2)}
+      <label class="muted small">Código de invitación <input class="inp" id="share-invite" autocomplete="off" spellcheck="false"></label>
+      <label class="muted small">Nombre de tu mesa <input class="inp" id="share-name" placeholder="mesa-de-ana" maxlength="28" autocomplete="off" spellcheck="false"></label>
+      <p class="muted small" id="share-preview">Tu dirección: https://tablero-<b>…</b>.raldamain.com</p>
+      <button class="btn gold" data-share="claim">Pedir dirección</button>`,
+    off: `${steps(3)}<p class="muted">Cerrado: solo se juega en este ordenador.</p><button class="btn gold" data-share="start">Abrir a internet</button>`,
+    starting: `<p class="muted">Conectando con Cloudflare…</p>`,
+    on: `<p class="share-on">● Abierto en <b>${esc(s.url)}</b></p>
+      <p class="muted">Pasa este enlace a tus jugadores${code ? '' : ' (abre una sala con «✉ Invitar» para incluir su código)'}:</p>
+      <div class="room-link"><input class="inp" readonly value="${esc(link)}"><button class="btn small" data-copy="${esc(link)}">Copiar</button></div>
+      <p class="muted small">Tú sigues siendo el GM aquí, en este ordenador. Nadie puede ser GM desde internet. Al cerrar el Tablero se cierra también.</p>
+      <button class="btn danger small" data-share="stop">Cerrar a internet</button>`,
+  } as Record<string, string>)[s.state] ?? `<p class="share-err">Algo falló.</p>`;
 }
 
 function renderSharePanel() {
@@ -564,7 +589,7 @@ function renderSharePanel() {
       <li class="${n > 1 ? 'done' : 'now'}">Conectar con Cloudflare <small>(una vez: eliges raldamain.com en el navegador)</small></li>
       <li class="${n > 2 ? 'done' : n === 2 ? 'now' : ''}">Crear la dirección <b>${esc(s.host)}</b> <small>(una vez)</small></li>
       <li class="${n === 3 ? 'now' : ''}">Abrir la partida cuando juguéis</li></ol>`;
-  body.innerHTML = ({
+  body.innerHTML = s.app ? appSharePanel(s, link, code) + msg : ({
     missing: `<p>Falta el programa <b>cloudflared</b>. Instálalo con:</p><code class="share-code">winget install Cloudflare.cloudflared</code>`,
     login: `${steps(1)}<button class="btn gold" data-share="login">Conectar con Cloudflare</button>`,
     'logging-in': `${steps(1)}<p class="muted">Esperando a que autorices raldamain.com en la página de Cloudflare…</p>
@@ -579,10 +604,31 @@ function renderSharePanel() {
       <button class="btn danger small" data-share="stop">Cerrar a internet</button>`,
     error: `<p class="share-err">Algo falló.</p><button class="btn small" data-share="setup">Reintentar</button>`,
   } as Record<string, string>)[s.state] + msg;
+  const nameInp = body.querySelector<HTMLInputElement>('#share-name');
+  const inviteInp = body.querySelector<HTMLInputElement>('#share-invite');
+  const preview = () => {
+    if (!nameInp) return;
+    const v = nameInp.value.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+/, '').slice(0, 28);
+    if (v !== nameInp.value) nameInp.value = v;
+    claimDraft.name = v;
+    $('share-preview').innerHTML = `Tu dirección: https://tablero-<b>${esc(v.replace(/-+$/, '') || '…')}</b>.raldamain.com`;
+  };
+  if (nameInp && inviteInp) {   // (what was typed stays when the panel is drawn again, e.g. with a "not valid")
+    nameInp.value = claimDraft.name;
+    inviteInp.value = claimDraft.code;
+    inviteInp.addEventListener('input', () => { claimDraft.code = inviteInp.value; });
+    nameInp.addEventListener('input', preview);
+    preview();
+  }
   body.querySelectorAll<HTMLElement>('[data-share]').forEach(b => b.addEventListener('click', async () => {
+    const action = b.dataset.share as ShareAction;
+    const extra = action === 'claim' ? { code: claimDraft.code.trim(), name: claimDraft.name.replace(/-+$/, '') } : {};
     b.setAttribute('disabled', '');
     b.textContent = '…';
-    try { share = await api.shareDo(b.dataset.share as 'login' | 'setup' | 'start' | 'stop'); }
+    try {
+      share = await api.shareDo(action, extra);
+      if (action === 'claim' && share.message) { renderSharePanel(); return; }   // (why it wasn't given: shown, what was typed kept)
+    }
     catch (e) { toast('No se pudo: ' + (e as Error).message, true); }
     await refreshShare();
     if (board) renderRoomPanel();

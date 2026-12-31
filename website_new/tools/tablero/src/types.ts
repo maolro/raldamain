@@ -256,14 +256,17 @@ export interface Changes {
 
 export interface RoomInfo { code: string; players: Record<string, { name: string; color: string }>; scene?: string; lan: string; public?: string }
 
-/** The board on the internet (tools/tablero_share.py): a Cloudflare Tunnel to tablero.raldamain.com */
+/** The board on the internet (tools/tablero_share.py): a Cloudflare Tunnel to tablero.raldamain.com
+ *  (in the app for other GMs: their own tablero-<name>.raldamain.com, made by the site) */
 export interface ShareStatus {
-  state: 'missing' | 'login' | 'logging-in' | 'setup' | 'off' | 'starting' | 'on' | 'error';
+  state: 'missing' | 'installing' | 'login' | 'logging-in' | 'setup' | 'claim' | 'off' | 'starting' | 'on' | 'error';
   url: string;
   host: string;
   message?: string;
   login_url?: string;   // logging-in: Cloudflare's page, to open it again
+  app?: boolean;        // the app (tablero_app.py): install · claim instead of login · setup
 }
+export type ShareAction = 'login' | 'setup' | 'start' | 'stop' | 'install' | 'claim';
 export interface JoinInfo { code: string; board: string; pid: string; key: string; name: string; color: string }
 
 /** A die term as rolled (its faces), or a flat modifier */

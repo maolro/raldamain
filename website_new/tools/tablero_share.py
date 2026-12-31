@@ -17,6 +17,15 @@ Then:
 The GM page is only ever the one opened on this computer: requests arriving through
 the tunnel are never the GM (tablero.py, _local_request).
 
+In the app given to other GMs (tablero_app.py) it works another way, with nobody's Cloudflare
+login: the first time, the GM types the invite code you gave them and a name, and the site
+(functions/api/tablero/tunnel.js, with your Cloudflare account) makes them a tunnel of their
+own at https://tablero-<name>.raldamain.com and answers its token. The app keeps it (in
+%LOCALAPPDATA%/TableroRaldamain/share) and runs `cloudflared tunnel run` with it; cloudflared
+itself is downloaded the first time it is needed.
+  claim    {code, name}: asks the site for the address (once; the same one after)
+  install  downloads cloudflared
+
 Usage:  python tools/tablero_share.py status|login|setup|start|stop
         TABLERO_PUBLIC_HOST=otro.raldamain.com to use another address
 """
@@ -24,10 +33,14 @@ Usage:  python tools/tablero_share.py status|login|setup|start|stop
 import json
 import os
 import re
+import secrets
 import shutil
 import subprocess
 import sys
+import threading
 import time
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -35,7 +48,14 @@ from git_sync import _pid_alive  # noqa: E402  (Windows-safe "is it running")
 
 TOOLS = Path(__file__).resolve().parent
 STORAGE = Path(os.environ.get("TABLERO_STORAGE") or TOOLS / "tablero" / "storage")
-DIR = STORAGE / "share"
+# the app for other GMs (PyInstaller, or TABLERO_APP=1 to try it from here)
+APP = bool(getattr(sys, "frozen", False)) or os.environ.get("TABLERO_APP") == "1"
+APP_HOME = Path(os.environ.get("TABLERO_APP_HOME") or Path(os.environ.get("LOCALAPPDATA") or Path.home()) / "TableroRaldamain")
+CLAIM_API = os.environ.get("TABLERO_SHARE_API", "https://raldamain.com/api/tablero/tunnel")
+CF_DOWNLOAD = "https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe"
+DIR = APP_HOME / "share" if APP else STORAGE / "share"
+ACCOUNT = DIR / "account.json"        # app: {install, host, token}
+APP_BIN = APP_HOME / "bin" / ("cloudflared.exe" if os.name == "nt" else "cloudflared")
 PID = DIR / "cloudflared.pid"
 LOG = DIR / "cloudflared.log"
 SETUP_LOG = DIR / "setup.log"
@@ -51,6 +71,8 @@ DETACHED = 0x00000008 | 0x00000200 if os.name == "nt" else 0  # DETACHED_PROCESS
 
 
 def binary() -> str | None:
+    if APP and APP_BIN.is_file():
+        return str(APP_BIN)
     found = shutil.which("cloudflared")
     if found:
         return found
@@ -81,25 +103,11 @@ def _log_tail(path: Path, n=4000) -> str:
 
 
 def url() -> str:
-    return f"https://{HOST}"
+    return f"https://{_account().get('host', '')}" if APP else f"https://{HOST}"
 
 
-def status() -> dict:
-    """state: missing (no cloudflared) · login (step 1 to do) · logging-in · setup (step 2) ·
-    off · starting · on · error"""
-    out = {"host": HOST, "url": url(), "state": "off", "message": ""}
-    if not binary():
-        return {**out, "state": "missing", "message": "Falta cloudflared: winget install Cloudflare.cloudflared"}
-    if not CERT.exists():
-        login_pid = _read_int(DIR / "login.pid")
-        if login_pid and _pid_alive(login_pid):
-            # the page's address, to open it again if its tab was closed
-            m = re.search(r"https://dash\.cloudflare\.com/argotunnel\S+", _log_tail(SETUP_LOG))
-            return {**out, "state": "logging-in", "login_url": m.group(0) if m else "",
-                    "message": "Autoriza raldamain.com en la página de Cloudflare que se abrió."}
-        return {**out, "state": "login"}
-    if not TUNNEL.exists() or not CONFIG.exists():
-        return {**out, "state": "setup"}
+def _running(out: dict) -> dict:
+    """off, starting or on: from the tunnel's process and this run's log"""
     pid = _pid()
     if not pid:
         return out
@@ -115,6 +123,127 @@ def status() -> dict:
     return {**out, "state": "starting", "pid": pid, "message": err[-1][-200:] if err else ""}
 
 
+# ── the app: an address of its own, from the site ──
+
+_install = {"running": False, "error": ""}
+
+
+def _account() -> dict:
+    try:
+        d = json.loads(ACCOUNT.read_text(encoding="utf-8"))
+        return d if isinstance(d, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_account(d: dict) -> None:
+    DIR.mkdir(parents=True, exist_ok=True)
+    ACCOUNT.write_text(json.dumps(d, indent=2), encoding="utf-8")
+
+
+def _app_status() -> dict:
+    """state: installing · missing (no cloudflared: install) · claim (no address yet) · off · starting · on"""
+    acc = _account()
+    host = acc.get("host") or ""
+    out = {"app": True, "host": host, "url": f"https://{host}" if host else "", "state": "off", "message": ""}
+    if _install["running"]:
+        return {**out, "state": "installing", "message": "Descargando cloudflared (unos 50 MB)…"}
+    if not binary():
+        return {**out, "state": "missing", "message": _install["error"]}
+    if not acc.get("token"):
+        return {**out, "state": "claim"}
+    return _running(out)
+
+
+def install() -> dict:
+    """The app: downloads cloudflared (in the background; the page asks again until it's done)."""
+    if not APP:
+        return status()
+    if binary() or _install["running"]:
+        return status()
+
+    def run():
+        tmp = APP_BIN.with_suffix(".part")
+        try:
+            APP_BIN.parent.mkdir(parents=True, exist_ok=True)
+            req = urllib.request.Request(CF_DOWNLOAD, headers={"User-Agent": "tablero-raldamain"})
+            with urllib.request.urlopen(req, timeout=60) as r, open(tmp, "wb") as f:
+                shutil.copyfileobj(r, f, 1 << 20)
+            if tmp.stat().st_size < 5_000_000:
+                raise OSError("la descarga salió incompleta")
+            os.replace(tmp, APP_BIN)
+            if os.name != "nt":
+                APP_BIN.chmod(0o755)
+            _install["error"] = ""
+        except (OSError, urllib.error.URLError) as e:
+            _install["error"] = f"No se pudo descargar cloudflared: {e}"
+            tmp.unlink(missing_ok=True)
+        finally:
+            _install["running"] = False
+
+    _install["running"] = True
+    threading.Thread(target=run, daemon=True).start()
+    return status()
+
+
+NAME_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,26}[a-z0-9])?$")
+
+
+def claim(code: str = "", name: str = "") -> dict:
+    """The app, once: the invite code and a name → the site makes this GM's tunnel
+    (tablero-<name>.raldamain.com) and gives its token. Asked again, the site answers the same one."""
+    if not APP:
+        return status()
+    code, name = str(code or "").strip(), str(name or "").strip().lower()
+    if not code:
+        return {**status(), "message": "Escribe el código de invitación."}
+    if not NAME_RE.match(name):
+        return {**status(), "message": "El nombre: de 1 a 28 letras sin tildes, números o guiones (p. ej. «mesa-de-pepe»)."}
+    acc = _account()
+    acc.setdefault("install", secrets.token_urlsafe(24))
+    _save_account(acc)
+    body = json.dumps({"code": code, "name": name, "install": acc["install"]}).encode("utf-8")
+    req = urllib.request.Request(CLAIM_API, data=body, method="POST",
+                                 headers={"Content-Type": "application/json", "User-Agent": "tablero-raldamain"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            d = json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        try:
+            msg = json.loads(e.read().decode("utf-8")).get("error") or f"HTTP {e.code}"
+        except ValueError:
+            msg = f"HTTP {e.code}"
+        return {**status(), "message": msg}
+    except (OSError, ValueError) as e:
+        return {**status(), "message": f"No se pudo contactar con raldamain.com: {e}"}
+    if not (isinstance(d, dict) and d.get("token") and d.get("host")):
+        return {**status(), "message": "La respuesta del sitio no trae el túnel."}
+    acc.update(host=d["host"], token=d["token"])
+    _save_account(acc)
+    return status()
+
+
+def status() -> dict:
+    """state: missing (no cloudflared) · login (step 1 to do) · logging-in · setup (step 2) ·
+    off · starting · on · error"""
+    if APP:
+        return _app_status()
+    out = {"host": HOST, "url": url(), "state": "off", "message": ""}
+    if not binary():
+        return {**out, "state": "missing", "message": "Falta cloudflared: winget install Cloudflare.cloudflared"}
+    if not CERT.exists():
+        login_pid = _read_int(DIR / "login.pid")
+        if login_pid and _pid_alive(login_pid):
+            # the page's address, to open it again if its tab was closed
+            m = re.search(r"https://dash\.cloudflare\.com/argotunnel\S+", _log_tail(SETUP_LOG))
+            return {**out, "state": "logging-in", "login_url": m.group(0) if m else "",
+                    "message": "Autoriza raldamain.com en la página de Cloudflare que se abrió."}
+        return {**out, "state": "login"}
+    if not TUNNEL.exists() or not CONFIG.exists():
+        return {**out, "state": "setup"}
+    return _running(out)
+
+
 def _read_int(p: Path) -> int | None:
     try:
         return int(p.read_text().strip())
@@ -124,6 +253,8 @@ def _read_int(p: Path) -> int | None:
 
 def login() -> dict:
     """Step 1: opens Cloudflare's page in the browser to authorise raldamain.com."""
+    if APP:
+        return status()
     DIR.mkdir(parents=True, exist_ok=True)
     if CERT.exists():
         return status()
@@ -135,6 +266,8 @@ def login() -> dict:
 
 def setup() -> dict:
     """Step 2: the tunnel "tablero" (made once, reused after) and tablero.raldamain.com pointing at it."""
+    if APP:
+        return status()
     DIR.mkdir(parents=True, exist_ok=True)
     if not CERT.exists():
         return {**status(), "state": "login", "message": "Primero conecta con Cloudflare (paso 1)."}
@@ -177,9 +310,14 @@ def start() -> dict:
         return st
     if st["state"] != "off":
         return st
+    DIR.mkdir(parents=True, exist_ok=True)
     LOG.write_text("", encoding="utf-8")
+    if APP:   # (the token by the environment, not on the command line where other programs see it)
+        cmd, env = [binary(), "tunnel", "--no-autoupdate", "run"], {**os.environ, "TUNNEL_TOKEN": _account()["token"]}
+    else:
+        cmd, env = [binary(), "tunnel", "--no-autoupdate", "--config", str(CONFIG), "run"], None
     # detached: it keeps running while the Tablero restarts itself after code edits
-    p = subprocess.Popen([binary(), "tunnel", "--no-autoupdate", "--config", str(CONFIG), "run"],
+    p = subprocess.Popen(cmd, env=env,
                          stdout=open(LOG, "a", encoding="utf-8"), stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
                          creationflags=NO_WINDOW | DETACHED, close_fds=True)
     PID.write_text(str(p.pid))

@@ -1,6 +1,6 @@
 // The Tablero server (tools/tablero.py). Every request carries this browser's key
 // (the GM's, or a player's from joining a room): the server decides what it may do.
-import type { Profile, ModelMeta, SlabData, SlabMeta, Board, BoardSummary, Campaign, Changes, ImageMeta, JoinInfo, RollRecord, RollTerm, RoomInfo, ShareStatus, SheetMeta, TileTagCategory, VNScene } from './types';
+import type { Profile, ModelMeta, SlabData, SlabMeta, Board, BoardSummary, Campaign, Changes, ImageMeta, JoinInfo, RollRecord, RollTerm, RoomInfo, ShareAction, ShareStatus, SheetMeta, TileTagCategory, VNScene } from './types';
 import type { Playback, Playlist, Track } from './music';
 
 let KEY = '';
@@ -116,7 +116,7 @@ export const api = {
   portal: (bid: string, portal: string, tokens: string[]) => call<{ ok: boolean; scene: string }>('POST', `/api/live/${bid}/portal`, { portal, tokens }),
   deleteBoard: (id: string) => call<{ ok: boolean }>('DELETE', `/api/boards/${id}`),
   share: () => call<ShareStatus>('GET', '/api/share'),
-  shareDo: (action: 'login' | 'setup' | 'start' | 'stop') => call<ShareStatus>('POST', '/api/share', { action }),
+  shareDo: (action: ShareAction, extra: { code?: string; name?: string } = {}) => call<ShareStatus>('POST', '/api/share', { action, ...extra }),
   room: (bid: string) => call<RoomInfo>('GET', `/api/boards/${bid}/room`),
   openRoom: (bid: string) => call<RoomInfo>('POST', `/api/boards/${bid}/room`),
   closeRoom: (bid: string) => call<{ ok: boolean }>('DELETE', `/api/boards/${bid}/room`),

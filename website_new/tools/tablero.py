@@ -87,9 +87,19 @@ except ImportError:
     sys.exit(1)
 
 TOOLS = Path(__file__).resolve().parent
-CLIENT = TOOLS / "tablero"
+# ── the app for other GMs (tools/tablero_app.py, packaged with PyInstaller: tools/tablero_app_build.py) ──
+# Its files come with it (res/: the built client, the sheet page, the website's stat block code), its
+# campaign is the folder the GM picks (TABLERO_STORAGE), and the game's rules come only from the Raldamain
+# API: the last answers are kept on disk for playing offline (API_CACHE), else the copy taken when the app
+# was built (res/snapshot). No Taller characters (data/statblocks), no Vite, no live reload, no git.
+#   TABLERO_APP=1 TABLERO_APP_RES=<a built res/ folder>   to try it from here
+APP = tablero_share.APP
+RES = Path(os.environ.get("TABLERO_APP_RES") or Path(getattr(sys, "_MEIPASS", TOOLS)) / "res") if APP else None
+API_CACHE = tablero_share.APP_HOME / "cache" / "api"
+SNAPSHOT = RES / "snapshot" if APP else None
+CLIENT = RES / "tablero" if APP else TOOLS / "tablero"
 DIST = CLIENT / "dist"
-STORAGE = Path(os.environ.get("TABLERO_STORAGE") or CLIENT / "storage")  # TABLERO_STORAGE: elsewhere (tests)
+STORAGE = Path(os.environ.get("TABLERO_STORAGE") or CLIENT / "storage")  # TABLERO_STORAGE: elsewhere (tests; the app's campaign)
 IMAGES = STORAGE / "images"
 ESCENAS = STORAGE / "escenas"  # 📖 Escena of each room (open or not, its background)
 LIBRARY = STORAGE / "library.json"
@@ -117,9 +127,10 @@ MAX_AUDIO = 80 * 1024 * 1024  # bytes
 MAX_ROLLS = 300
 SHEETS = STORAGE / "sheets"
 SHEET_INDEX = STORAGE / "sheets.json"
-SITE = TOOLS.parent                      # the website: its stat block code and data
+SITE = RES / "site" if APP else TOOLS.parent   # the website: its stat block code and data
 FICHA = CLIENT / "ficha"                 # the sheet window's page
-REPO_SHEETS = {"pj": SITE / "data" / "statblocks", "cr": SITE / "data" / "creatures"}
+REPO_SHEETS = {} if APP else {"pj": SITE / "data" / "statblocks", "cr": SITE / "data" / "creatures"}
+SITE_URL = raldamain_api.API.split("/api/", 1)[0] if raldamain_api.API.startswith("http") else "https://raldamain.com"
 SHEET_ID_RE = re.compile(r"^(pj|cr|up):[A-Za-z0-9_-]{1,80}$")
 MAX_SHEET = 2 * 1024 * 1024  # bytes
 PORT = 5179
@@ -433,6 +444,16 @@ def creador_page():
     return resp
 
 
+@app.route("/<page>.html")
+def site_page(page):
+    """The app: the website's other pages (the Creador's links: Mesa de Pruebas, the menu) are raldamain.com's"""
+    if not APP or not re.fullmatch(r"[\w-]{1,60}", page):
+        abort(404)
+    from flask import redirect
+    qs = request.query_string.decode("utf-8", "ignore")
+    return redirect(f"{SITE_URL}/{page}.html" + (f"?{qs}" if qs else ""), code=302)
+
+
 @app.route("/ficha")
 def sheet_page():
     """The sheet window (an iframe): the website's stat block, filled in by the board page."""
@@ -459,6 +480,10 @@ def site_assets(name):
     old_build = DIST / "assets"
     if (old_build / name).is_file():
         resp = send_from_directory(old_build, name)
+    elif APP and not (SITE / "assets" / name).is_file():
+        # (the app carries the stat block's code and styles; pictures, like the creatures', are the website's)
+        from flask import redirect
+        return redirect(f"{SITE_URL}/assets/{name}", code=302)
     else:
         resp = send_from_directory(SITE / "assets", name)
     resp.headers["Cache-Control"] = SITE_CACHE
@@ -484,14 +509,47 @@ _DATA_API = [
 ]
 
 
+API_PATH_RE = re.compile(r"^[\w-]{1,80}(/[\w-]{1,80})?$")   # (a file name, never a way out of the folder)
+_cache_written: dict[str, int] = {}
+
+
+def api_get(path: str):
+    """raldamain_api.get. In the app, each answer is also kept on disk: without internet, the last one
+    (else the one in the app's snapshot) — raises Unavailable only when there is none."""
+    if not APP:
+        return raldamain_api.get(path)
+    if not API_PATH_RE.fullmatch(path):
+        return None
+    f = API_CACHE / f"{path}.json"
+    try:
+        d = raldamain_api.get(path)
+    except raldamain_api.Unavailable:
+        for p in (f, SNAPSHOT / f"{path}.json"):
+            if p.is_file():
+                try:
+                    return json.loads(p.read_text(encoding="utf-8"))
+                except (OSError, ValueError):
+                    pass
+        raise
+    if d is not None and _cache_written.get(path) != id(d):   # (the same answer is reused for a minute: written once)
+        try:
+            _write(f, d)
+            _cache_written[path] = id(d)
+        except OSError:
+            pass
+    return d
+
+
 def data_from_api(name: str):
     """A data/ file's content from the Raldamain API; None when the API doesn't have it (not published,
     or not something it serves) or can't be reached: then the local file."""
     for rx, path, shape in _DATA_API:
         m = rx.fullmatch(name)
         if m:
+            if APP and path(m).startswith("statblocks"):   # (the Taller's characters stay out of the app)
+                return None
             try:
-                d = raldamain_api.get(path(m))
+                d = api_get(path(m))
             except raldamain_api.Unavailable:
                 return None
             return None if d is None else (shape(d) if shape else d)
@@ -508,6 +566,8 @@ def site_data(name):
     if d is not None:
         resp = jsonify(d)
         resp.headers["X-Raldamain-Source"] = "api"
+    elif APP:   # (the app has no data/ of its own: only what the API publishes)
+        return jsonify({"error": "no está en la API de Raldamain"}), 404
     else:
         resp = send_from_directory(SITE / "data", name)
         resp.headers["X-Raldamain-Source"] = "local"
@@ -523,7 +583,7 @@ def site_data(name):
 @app.route("/dice/<path:name>")
 def dice_images(name):
     """The website's dice pictures (website_new/dice), for the Dados tab."""
-    return send_from_directory(TOOLS.parent / "dice", name)
+    return send_from_directory(SITE / "dice", name)
 
 
 # what each kind of picture is (Windows' own list may not know them: a browser then refuses them, with nosniff)
@@ -1167,7 +1227,7 @@ def sheet_kind(d) -> str | None:
     return None
 
 
-REPO_API = {"pj": "statblocks", "cr": "creatures"}
+REPO_API = {"cr": "creatures"} if APP else {"pj": "statblocks", "cr": "creatures"}   # (the app: the Bestiario only)
 
 
 def repo_sheets() -> list[dict]:
@@ -1177,7 +1237,7 @@ def repo_sheets() -> list[dict]:
     out, seen = [], set()
     for prefix, coll in REPO_API.items():
         try:
-            items = raldamain_api.get(coll) or []
+            items = api_get(coll) or []
         except raldamain_api.Unavailable:
             continue
         for e in items:
@@ -1230,13 +1290,14 @@ def sheet_data(sid: str):
     prefix, name = sid.split(":", 1)
     if prefix in REPO_API:   # (from the Raldamain API; the local file if it isn't there: unpublished, offline)
         try:
-            d = raldamain_api.get(f"{REPO_API[prefix]}/{name}")
+            d = api_get(f"{REPO_API[prefix]}/{name}")
             if d is not None:
                 return d
         except raldamain_api.Unavailable:
             pass
-    path = SHEETS / f"{name}.json" if prefix == "up" else REPO_SHEETS[prefix] / f"{name}.json"
-    return _read(path, None)
+    if prefix == "up":
+        return _read(SHEETS / f"{name}.json", None)
+    return _read(REPO_SHEETS[prefix] / f"{name}.json", None) if prefix in REPO_SHEETS else None
 
 
 def _controlled_sheets(w) -> set:
@@ -2599,12 +2660,16 @@ def api_share():
 
 @app.route("/api/share", methods=["POST"])
 def api_share_do():
-    """{action: login | setup | start | stop} (see tools/tablero_share.py)"""
+    """{action: login | setup | start | stop} · the app: {action: install | claim (code, name) | start | stop}
+    (see tools/tablero_share.py)"""
     need_gm()
     if not _local_request():
         abort(403)
-    action = str((request.get_json(force=True) or {}).get("action") or "")
-    fn = {"login": tablero_share.login, "setup": tablero_share.setup,
+    body = request.get_json(force=True, silent=True) or {}
+    action = str(body.get("action") or "")
+    if action == "claim":
+        return jsonify(tablero_share.claim(body.get("code"), body.get("name")))
+    fn = {"login": tablero_share.login, "setup": tablero_share.setup, "install": tablero_share.install,
           "start": tablero_share.start, "stop": tablero_share.stop}.get(action)
     if not fn:
         return jsonify({"error": "acción desconocida"}), 400
