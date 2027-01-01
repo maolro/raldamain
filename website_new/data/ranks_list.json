@@ -77,7 +77,7 @@
     "category": "Combate",
     "image": "presencia.jpg",
     "description": "Inspira y lidera a tus aliados para que superen sus límites.",
-    "draft": true,
+    "draft": false,
     "partial": false
   },
   {
