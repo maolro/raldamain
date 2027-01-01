@@ -2,7 +2,7 @@
   "id": "mente_desencadenada",
   "title": "Unleashed Mind",
   "category": "Combate",
-  "draft": true,
+  "draft": false,
   "image": "mente_desencadenada.jpg",
   "stats": [
     "Inteligencia",
