@@ -187,7 +187,7 @@
             "Duelo",
             "Mejora"
           ],
-          "desc": "Haz dos ataques adicionales contra el mismo objetivo, quien deberá emplear el mismo tiro defensivo para todos. Cada ataque consecutivo aumenta su tiro de ataque y daño por 2. Esta habilidad debe declararse antes de atacar.",
+          "desc": "Haz dos ataques adicionales contra el mismo objetivo como acción bonus, quien deberá emplear el mismo tiro defensivo para todos. Cada ataque consecutivo aumenta su tiro de ataque y daño por 2. Esta habilidad debe declararse antes de atacar. Estos modificadores no se acumulan con Combo Mortal.",
           "cost": "3 Chi"
         },
         {
@@ -196,16 +196,17 @@
             "Duelo",
             "Mejora"
           ],
-          "cost": "3 chi",
-          "desc": "Su siguiente ataque añade 2 dados de daño y afecta a cada objetivo en un radio medio o una línea grande. Destruye barreras y estructuras en su camino, y lanza por los aires y tropieza a todo objetivo que impacte."
+          "cost": "3 Chi",
+          "desc": "Aumenta el área afectadada a un cono grande y aumenta el daño base por tres dados. Este ataque destruirá todos los Muros a su paso, impidiendo que estos puedan detenerlo, además de destruir todas las estructuras."
         },
         {
           "name": "Proyección de Chi",
           "tags": [
             "Duelo",
-            "Pasiva"
+            "Mejora"
           ],
-          "desc": "Puede detener ataques mágicos y de área con su arma. Duplica el alcance de su arma y su daño cuenta como mágico a efectos de resistencias e inmunidades."
+          "desc": "Su ataque cuenta como Mágico para los propósitos de Umbrales y aumenta su alcance por dos pasos.",
+          "cost": "1 Chi"
         }
       ]
     }
