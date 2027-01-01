@@ -117,7 +117,7 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Puedes tirar para detectar Ilusiones de manera inmediata y no puedes ser sorprendido salvo que te encuentres incapacitado.",
+          "desc": "Puedes tirar para detectar Ilusiones de manera inmediata y no puedes ser sorprendido salvo que te encuentres incapacitado o por habilidades que te otorguen dicho estado.",
           "empower": "Obtienes +10 en un tiro contra una Ilusión"
         },
         {
