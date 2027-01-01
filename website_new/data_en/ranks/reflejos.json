@@ -2,7 +2,7 @@
   "id": "reflejos",
   "title": "Reflexes",
   "category": "Combate",
-  "draft": true,
+  "draft": false,
   "image": "reflejos.jpg",
   "stats": [
     "Destreza",
