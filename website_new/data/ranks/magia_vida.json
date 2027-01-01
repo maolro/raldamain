@@ -35,8 +35,8 @@
             "Magia"
           ],
           "cost": "1 Acción, 1 Chi",
-          "range": "Toque",
-          "desc": "Cura un impacto a un aliado adyacente. Si esta habilidad se usa en un no-muerto, este deberá tener éxito en un tiro de salvación de Voluntad o sufrirá 1d6 + SAB/CAR daño Radiante.",
+          "range": "Adyacente",
+          "desc": "Cura un impacto o cura un efecto de estado a un aliado adyacente. Si esta habilidad se usa en un no-muerto, este deberá tener éxito en un tiro de salvación de Voluntad o sufrirá 1d6 + SAB/CAR daño Radiante.",
           "empower": "Cura un impacto o elimina un efecto de estado adicional, o añade un dado de daño adicional is afectas a un no-muerto.",
           "show_mod": true
         },
@@ -147,7 +147,7 @@
           ],
           "cost": "1 Acción, 2 Chi",
           "range": "Adyacente",
-          "desc": "El objetivo recupera 2 Impactos y se cura de todos los efectos de estado que tenga activos. ",
+          "desc": "El objetivo recupera 2 Impactos y se cura de todos los efectos de estado que tenga activos. Si empleas esta habilidad en un objetivo moribundo, subirá a 1 Impacto.",
           "empower": "Afecta a un objetivo adicional."
         },
         {
