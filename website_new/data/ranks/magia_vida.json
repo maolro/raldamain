@@ -246,17 +246,16 @@
           "empower": "Aumenta el radio un paso y permite seleccionar objetivos individuales para daño o curación."
         },
         {
-          "name": "Milagro de Sanación",
+          "name": "Milagro de Restauración",
           "tags": [
             "Vida",
             "Sanación",
             "Toque"
           ],
-          "cost": "1 acción, 3 chi",
-          "range": "Toque",
-          "duration": "Instantáneo",
-          "desc": "Restauras toda la Vitalidad del objetivo y Rango + 2 PV. Eliminas todo el Herido (permanente) y aflicciones. Puede resucitar a una criatura muerta hace menos de 1 hora.",
-          "empower": "Puedes lanzarlo sobre ti mismo como acción bonus."
+          "cost": "2 Acciones, 3 Chi",
+          "range": "Adyacente",
+          "desc": "El objetivo cura todos sus impactos y se recupera de todos los efectos de estado que tenga activos. Si empleas esta habilidad en un personaje moribundo, se curará hasta llegar a 3 Impactos.",
+          "empower": "Reduce el coste en Acciones por 1."
         },
         {
           "name": "Sello de Regeneración",
