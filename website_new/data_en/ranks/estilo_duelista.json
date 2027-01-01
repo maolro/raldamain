@@ -179,7 +179,7 @@
     {
       "rank": "V",
       "title": "Master",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Muerte por Mil Cortes",
