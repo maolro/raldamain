@@ -24,7 +24,7 @@
     "image": "estilo_asesino.jpg",
     "description": "Estilo de combate rápido y preciso. Aprovechas la movilidad y los puntos débiles del enemigo para eliminarlo antes de que pueda contraatacar.",
     "draft": true,
-    "partial": true
+    "partial": false
   },
   {
     "id": "ira",
