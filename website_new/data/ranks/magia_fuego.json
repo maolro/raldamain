@@ -161,21 +161,12 @@
           "empower": "Aumenta el daño de este hechizo por un dado adicional, o ataca de nuevo a todas las criaturas en el área afectada. Si empoderas dos veces, el radio del efecto aumenta a medio."
         },
         {
-          "name": "Propulsión",
+          "name": "Elemento del Poder",
           "tags": [
-            "Fuego",
-            "Duradera"
+            "Pasiva",
+            "Fuego"
           ],
-          "cost": "1 Acción, 2 chi",
-          "duration": "Concentración",
-          "desc": "Obtienes velocidad de vuelo 2 hasta que termine este efecto. Además, podrás emplear Esquiva y Parada para defenderte de ataques y quedarte con el resultado que más te convenga. Esto no se acumula con otras habilidades similares.",
-          "empower": "Obtienes +10 en un tiro de Esquiva. ",
-          "toggle": {
-            "label": "Propulsión",
-            "adv": [
-              "Esquiva"
-            ]
-          }
+          "desc": "Una vez por ronda, puedes reducir tus Impactos máximos por 1 para recuperar 3 chi de tu reserva."
         }
       ],
       "passive": "Todos tus hechizos de Fuego sustituyen sus dados de daño por d8."
@@ -206,19 +197,27 @@
           "range": "Medio",
           "area": "Columna grande",
           "duration": "Concentración",
-          "crit": "Afectados sufren quemadura media.",
           "desc": "Este ataque prende objetos inflamables en su área afectada. Mientras mantengas la concentración, puedes emplear una Acción para mover este efecto un paso y atacar a cada objetivo en su camino. ",
           "empower": "Crea un torbellino adicional en otra posición. Cuando gastes una acción para controlar un torbellino, puedes mover ambos y atacar a cada objetivo a su paso.",
           "damage": "3d8 + CAR",
           "damage_type": "Fuego"
         },
         {
-          "name": "Elemento del Poder",
+          "name": "Propulsión",
           "tags": [
-            "Pasiva",
-            "Fuego"
+            "Fuego",
+            "Duradera"
           ],
-          "desc": "Una vez por ronda, puedes reducir tus Impactos máximos por 1 para recuperar 3 chi de tu reserva."
+          "cost": "1 Acción, 2 chi",
+          "duration": "Concentración",
+          "desc": "Obtienes velocidad de vuelo 2 hasta que termine este efecto. Además, podrás emplear Esquiva y Parada para defenderte de ataques y quedarte con el resultado que más te convenga. Esto no se acumula con otras habilidades similares.",
+          "empower": "Obtienes +10 en un tiro de Esquiva. ",
+          "toggle": {
+            "label": "Propulsión",
+            "adv": [
+              "Esquiva"
+            ]
+          }
         }
       ]
     },
