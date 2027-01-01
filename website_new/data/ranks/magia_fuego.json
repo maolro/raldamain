@@ -2,7 +2,7 @@
   "id": "magia_fuego",
   "title": "Magia de Fuego",
   "category": "Elementalismo",
-  "draft": true,
+  "draft": false,
   "image": "magia_fuego.jpg",
   "stats": [
     "Carisma",
@@ -283,7 +283,6 @@
       "rank": "VI",
       "title": "Ascendido",
       "draft": false,
-      "passive": "Aumenta estadística de Constitución por 1.",
       "abilities": [
         {
           "name": "Forma Elemental",
