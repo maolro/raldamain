@@ -187,8 +187,8 @@
             "Duelo",
             "Mejora"
           ],
-          "cost": "2 acciones, 3 chi",
-          "desc": "Realiza cuatro ataques contra un mismo objetivo, quien solo puede tirar defensa una vez. Cada ataque consecutivo tira con +1 al tiro de ataque y al daño, y todos provocan Herido-1."
+          "desc": "Haz dos ataques adicionales contra el mismo objetivo, quien deberá emplear el mismo tiro defensivo para todos. Cada ataque consecutivo aumenta su tiro de ataque y daño por 2. Esta habilidad debe declararse antes de atacar.",
+          "cost": "3 Chi"
         },
         {
           "name": "Partir Montañas",
