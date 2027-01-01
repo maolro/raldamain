@@ -273,7 +273,7 @@
           ],
           "cost": "1 Acción, 5 Chi",
           "duration": "Seis rondas",
-          "desc": "Obtienes 6 Impactos Temporales y seis Contadores de Escudo. Tus estadísticas físicas, SAB y CAR pasan a 12, aumentas tus umbrales por RANGO+2 y aumentas el daño de tus hechizos de Metal por un dado. Además, recibes velocidad de vuelo 2 y tus hechizos de Magia de Metal de Rango III o menos no te costarán chi para ser lanzados. Esta forma solo puede emplearse una vez por combate.",
+          "desc": "Obtienes 6 Impactos Temporales y seis Contadores de Escudo. Tus estadísticas físicas, SAB y CAR pasan a 12 y aumentas el daño de tus hechizos de Metal por un dado. Además, recibes velocidad de vuelo 2 y tus hechizos de Magia de Metal de Rango III o menos no te costarán chi para ser lanzados. Esta forma solo puede emplearse una vez por combate.",
           "toggle": {
             "label": "Forma Elemental",
             "damage": "+1 dado",
