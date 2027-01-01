@@ -50,7 +50,7 @@
     "category": "Combate",
     "image": "fortitud.jpg",
     "description": "Tu resistencia física es superior a la media. Eres capaz de soportar climas adversos, resistir el dolor y seguir luchando cuando otros caerían.",
-    "draft": true,
+    "draft": false,
     "partial": false
   },
   {
