@@ -146,7 +146,8 @@
             "Pasiva"
           ],
           "desc": "Al entrar en Ira, recibes una Acción adicional y aumentas todas tus velocidades por un paso.",
-          "condition": "Ira"
+          "condition": "Ira",
+          "actions": 1
         },
         {
           "name": "Voluntad Indomable",
