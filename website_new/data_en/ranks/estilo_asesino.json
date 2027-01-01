@@ -184,8 +184,8 @@
             "Asesino",
             "Mejora"
           ],
-          "cost": "3 chi",
-          "desc": "Al impactar, el objetivo debe superar un tiro de salvación de Voluntad o sufre 4d6 daño irreducible y Herido-4 (Herida Crítica Incurable). En caso de éxito, sufre la mitad de daño. Este efecto puede activarse con retraso."
+          "cost": "3 Chi",
+          "desc": "Al impactar, tu objetivo debe tener éxito en un tiro de Voluntad o sufrirá un impacto automático y Herido III. Este efecto puede activarse con retraso."
         },
         {
           "name": "Masacre",
@@ -202,7 +202,8 @@
             "Asesino",
             "Pasiva"
           ],
-          "desc": "El daño de tu arma cuenta como mágico para los propósitos de resistencias e inmunidades y tu alcance con ella aumenta a medio. Además, puedes emplear tu arma para detener ataques mágicos o de área."
+          "desc": "Un ataque aumenta su alcance por dos pasos y cuenta como Mágico para los propósitos de Umbrales.",
+          "cost": "1 Chi"
         }
       ]
     }
