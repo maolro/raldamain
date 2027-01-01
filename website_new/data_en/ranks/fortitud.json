@@ -171,7 +171,7 @@
             "Innata",
             "Reacción"
           ],
-          "desc": "Recuperas inmediatamente un impacto y te curas de un efecto de estado entre Herido, Fatigado, Ralentizado o Enfermado.",
+          "desc": "Recuperas inmediatamente un impacto y reduces el nivel de un efecto de estado entre Herido, Fatigado, Ralentizado o Enfermado por un paso.",
           "toggle": {
             "label": "Muro Viviente",
             "ce": "rango"
