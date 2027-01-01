@@ -193,8 +193,8 @@
             "Asesino",
             "Mejora"
           ],
-          "cost": "3 chi",
-          "desc": "Tu siguiente ataque afecta a todos los enemigos en un radio medio y provoca 2d6 daño adicional y Herido-1 al impactar. Al terminar el ataque, puedes aparecer en cualquier posición dentro del área afectada sin provocar aperturas."
+          "cost": "3 Chi",
+          "desc": "Tu siguiente ataque afectará a todos los objetivos en un radio medio y aumentará su daño base por tres dados. Una vez acabe, puedes aparecer en cualquier posición dentro del área afectada."
         },
         {
           "name": "Proyección de Chi",
