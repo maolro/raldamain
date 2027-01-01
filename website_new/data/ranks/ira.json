@@ -173,7 +173,7 @@
           ],
           "cost": "1 Acción, 3 chi",
           "duration": "6 Rondas",
-          "desc": "Entras en un estado que te otorga 6 Impactos temporales, aumenta tus tres estadísticas físicas a 12 y aumenta tu umbral físico por un valor igual a tu Rango. Esta habilidad durará hasta que salgas de Ira y no puede volver a activarse hasta que pasen seis rondas.",
+          "desc": "Entras en un estado que te otorga 6 Impactos temporales y aumenta tus tres estadísticas físicas a 12. Esta habilidad durará hasta que salgas de Ira y no puede volver a activarse hasta que pasen seis rondas.",
           "toggle": {
             "label": "Superar los Límites",
             "stat_min": 12,
