@@ -11,7 +11,7 @@
   "description": "Conectas tu mente con un plano superior para alcanzar un estado cognitivo absoluto. Obtienes poderes psíquicos y resistencia mental a costa de tu propia cordura.",
   "fundamentals": [
     "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
-    "<strong>Poder de la mente:</strong> Usas (INT + Rango) para las habilidades de esta rama."
+    "<strong>Estadística principal:</strong> Inteligencia + Rango."
   ],
   "levels": [
     {
