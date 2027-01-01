@@ -172,7 +172,7 @@
     {
       "rank": "V",
       "title": "Rango V",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Aura Primigenia",
