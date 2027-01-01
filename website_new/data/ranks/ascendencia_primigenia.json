@@ -143,7 +143,7 @@
     {
       "rank": "IV",
       "title": "Rango IV",
-      "draft": true,
+      "draft": false,
       "abilities": [
         {
           "name": "Vínculo Primigenio",
@@ -180,8 +180,8 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Obtienes Ventaja en tiros de salvación contra efectos Arcanos. Los objetos mágicos y glifos enemigos cercanos a ti tienen un 50% de probabilidad de fallar al activarse.",
-          "empower": "Anulas un efecto Arcano de Rango II o menos lanzado a distancia cercana a ti. Este efecto no consume Reacciones."
+          "desc": "No puedes ser detectado por sentidos mágicos y todo lanzador de efectos Arcanos a distancia cercana de ti recibirá Desventaja en el tiro. ",
+          "empower": "Anulas un glifo o efecto Arcano de Rango III o menos lanzado a distancia cercana a ti."
         },
         {
           "name": "Paso Espiritual",
@@ -189,7 +189,7 @@
             "Innata",
             "Espacial"
           ],
-          "cost": "1 acción",
+          "cost": "1 Acción, 1 Chi",
           "desc": "Entras o sales del plano espiritual. Puedes llevar contigo a otras criaturas voluntarias o inconscientes que estén en contacto contigo.",
           "empower": "Entras al plano espiritual para esquivar un ataque dirigido a ti. Esto consumirá una Reccción."
         }
