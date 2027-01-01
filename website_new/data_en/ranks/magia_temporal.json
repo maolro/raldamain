@@ -26,7 +26,7 @@
             "Arcana",
             "Reacción"
           ],
-          "desc": "Repite un tiro y quédate con el resultado que más te convenga. Puedes emplear esta habilidad Rango + 2 veces por combate.",
+          "desc": "Repite un tiro y quédate con el resultado que más te convenga, o te recuperas del efecto Sorprendido. Puedes emplear esta habilidad Rango + 2 veces por combate.",
           "empower": "Recuperas un uso gastado de Premonición."
         },
         {
