@@ -2,7 +2,7 @@
   "id": "estilo_coloso",
   "title": "Estilo Coloso",
   "category": "Marcial",
-  "draft": true,
+  "draft": false,
   "image": "estilo_coloso.jpg",
   "stats": [
     "Fuerza",

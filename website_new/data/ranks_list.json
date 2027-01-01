@@ -5,7 +5,7 @@
     "category": "Marcial",
     "image": "estilo_coloso.jpg",
     "description": "Dominas el arte de las armas a dos manos. Sacrificas velocidad y defensa a cambio de golpes devastadores capaces de romper armaduras y aturdir enemigos.",
-    "draft": true,
+    "draft": false,
     "partial": false
   },
   {
@@ -23,7 +23,7 @@
     "category": "Marcial",
     "image": "estilo_asesino.jpg",
     "description": "Estilo de combate rápido y preciso. Aprovechas la movilidad y los puntos débiles del enemigo para eliminarlo antes de que pueda contraatacar.",
-    "draft": true,
+    "draft": false,
     "partial": false
   },
   {
