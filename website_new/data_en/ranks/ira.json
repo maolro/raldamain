@@ -155,7 +155,7 @@
             "Reacción"
           ],
           "cost": "2 Chi",
-          "desc": "Obtienes +10 en un tiro de Salvación de cualquier tipo. Esta habilidad solo puede usarse si te encuentras en Ira."
+          "desc": "Tienes éxito automático en un tiro de salvación de cualquier tipo a costa de recibir Desventaja en tu siguiente tiro defensivo. Esta habilidad solo puede usarse si te encuentras en Ira, y si la usas contra un efecto Mítico recibirás +10 en el tiro."
         }
       ]
     },
