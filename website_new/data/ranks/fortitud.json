@@ -2,7 +2,7 @@
   "id": "fortitud",
   "title": "Fortitud",
   "category": "Combate",
-  "draft": true,
+  "draft": false,
   "image": "fortitud.jpg",
   "stats": [
     "Constitución",
