@@ -184,8 +184,8 @@
             "Asesino",
             "Mejora"
           ],
-          "cost": "3 chi",
-          "desc": "Al impactar, el objetivo debe superar un tiro de salvación de Voluntad o sufre 4d6 daño irreducible y Herido-4 (Herida Crítica Incurable). En caso de éxito, sufre la mitad de daño. Este efecto puede activarse con retraso."
+          "cost": "3 Chi",
+          "desc": "Al impactar, tu objetivo debe tener éxito en un tiro de Voluntad o sufrirá un impacto automático y Herido III. Este efecto puede activarse con retraso."
         },
         {
           "name": "Masacre",
