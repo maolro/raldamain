@@ -148,10 +148,11 @@
             "Tormenta",
             "Duradera"
           ],
-          "desc": "Un objeto metálico se carga de energía eléctrica",
-          "cost": "2 Chi",
+          "desc": "Cargas un objeto metálico con energía eléctrica, permitiéndote descargarla en cualquier momento del combate como acción bonus. Al descargarla, todos los objetivos a distancia cercana deben tener éxito en un tiro de salvación de Voluntad o sufren 1d8 + SAB/CAR daño Eléctrico y Ralentizado II. ",
+          "cost": "2 Acciones, 1 Chi",
           "range": "Adyacente",
-          "duration": "Focus"
+          "duration": "Focus",
+          "empower": "Reduce el coste en Acciones por 1."
         }
       ]
     },
