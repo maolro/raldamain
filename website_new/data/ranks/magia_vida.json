@@ -146,8 +146,8 @@
             "Toque"
           ],
           "cost": "1 Acción, 2 Chi",
-          "range": "Adyacente",
-          "desc": "El objetivo recupera 2 Impactos y se cura de todos los efectos de estado que tenga activos. Si empleas esta habilidad en un objetivo moribundo, subirá a 1 Impacto.",
+          "range": "Cercano",
+          "desc": "El objetivo recupera un Impacto y se cura de todos los efectos de estado que tenga activos. Si empleas esta habilidad en un objetivo moribundo, subirá a 1 Impacto.",
           "empower": "Afecta a un objetivo adicional."
         },
         {
