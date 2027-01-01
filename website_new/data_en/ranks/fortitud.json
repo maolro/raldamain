@@ -11,8 +11,7 @@
   "description": "Tu resistencia física es superior a la media. Eres capaz de soportar climas adversos, resistir el dolor y seguir luchando cuando otros caerían.",
   "fundamentals": [
     "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
-    "<strong>Constitución superior:</strong> Bonificador de (Rango + 1) en tiros defensivos de CON.",
-    "<strong>Absolutamente innato:</strong> No puede ser suprimido o contrarrestado."
+    "<strong>Estadística principal:</strong> Constitución + Rango."
   ],
   "rules_refs": [
     "Contadores de Escudo (ver manual_core.md § Valores Defensivos)",
