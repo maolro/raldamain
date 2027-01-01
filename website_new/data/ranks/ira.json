@@ -12,8 +12,7 @@
   "description": "Canalizas tu furia para superar los límites físicos. Entras en un trance de combate que incrementa tu fuerza y resistencia a costa de tu defensa y racionalidad.",
   "fundamentals": [
     "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
-    "<strong>Voluntad para luchar:</strong> Requiere estar en combate y tener motivación. Si pierdes la voluntad, pierdes los beneficios.",
-    "<strong>Completamente innato:</strong> Habilidades físicas naturales que no pueden ser suprimidas ni contrarrestadas."
+    "<strong>Estadística principal:</strong> Fuerza + Rango."
   ],
   "rules_refs": [
     "Concentración (ver manual_core.md § El Combate)",
