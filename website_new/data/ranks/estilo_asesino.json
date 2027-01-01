@@ -2,7 +2,7 @@
   "id": "estilo_asesino",
   "title": "Estilo Asesino",
   "category": "Marcial",
-  "draft": true,
+  "draft": false,
   "image": "estilo_asesino.jpg",
   "stats": [
     "Destreza",
