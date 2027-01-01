@@ -154,7 +154,7 @@
             "Mejora"
           ],
           "cost": "2 Chi",
-          "desc": "Tu siguiente ataque aumenta su daño base por dos dados y el objetivo deberá tener éxito en un tiro de salvación de Voluntad o una parte del cuerpo quedará deshabilitada durante el resto del combate como si tuviese el efecto Herido IV. Este efecto cuenta como uno de categoría II para los propósitos de Sanación.",
+          "desc": "Tu siguiente ataque aumenta su daño base por dos dados y el objetivo deberá tener éxito en un tiro de salvación de Voluntad o una parte del cuerpo quedará deshabilitada durante el resto del combate como si tuviese el efecto Herido IV. Este efecto cuenta como uno de categoría II para los propósitos de Sanación. La parte del cuerpo será aleatoria salvo que lo declares previamente, lo cual te dará Desventaja en el tiro de ataque.",
           "name": "Asalto Quirúrgico",
           "toggle": {
             "label": "Asalto Quirúrgico",
