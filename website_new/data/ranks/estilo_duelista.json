@@ -2,7 +2,7 @@
   "id": "estilo_duelista",
   "title": "Estilo Duelista",
   "category": "Marcial",
-  "draft": true,
+  "draft": false,
   "image": "estilo_duelista.jpg",
   "stats": [
     "Fuerza",
