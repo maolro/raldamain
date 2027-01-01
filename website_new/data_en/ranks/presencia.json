@@ -2,7 +2,7 @@
   "id": "presencia",
   "title": "Presence",
   "category": "Combate",
-  "draft": true,
+  "draft": false,
   "image": "presencia.jpg",
   "stats": [
     "CAR"
