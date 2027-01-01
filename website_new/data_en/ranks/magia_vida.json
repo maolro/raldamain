@@ -160,7 +160,7 @@
           "cost": "2 Acciones, 2 Chi",
           "area": "Radio medio",
           "duration": "Focus",
-          "desc": "urante el resto del combate recibes Ventaja en todos tus tiros de Magia de Vida y aumenta su daño base de habilidades de Vida por un dado adicional. El espacio a distancia grande brillará con luz, requiriendo que todos los efectos Sombríos te superen en un tiro enfrentado además que no podrán crearse No-Muertos.",
+          "desc": "Durante el resto del combate recibes Ventaja en todos tus tiros de Magia de Vida y aumenta su daño base de habilidades de Vida por un dado adicional. El espacio a distancia grande brillará con luz, requiriendo que todos los efectos Sombríos te superen en un tiro enfrentado además que no podrán crearse No-Muertos.",
           "show_mod": true,
           "toggle": {
             "label": "Telaraña de Vida",
