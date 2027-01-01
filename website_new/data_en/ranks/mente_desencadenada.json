@@ -195,7 +195,9 @@
             "Pasiva"
           ],
           "desc": "Mientras te encuentres en Mente Desencadenada, obtienes dos Acciones y una Reacción adicional. ",
-          "condition": "Unleashed Mind"
+          "condition": "Unleashed Mind",
+          "actions": 2,
+          "reactions": 1
         },
         {
           "name": "Mente sobre Cuerpo",
