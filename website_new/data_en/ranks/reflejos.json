@@ -117,10 +117,9 @@
           "name": "Punto Ciego",
           "tags": [
             "Innata",
-            "Reacción"
+            "Pasiva"
           ],
-          "desc": "Emplea tu tiro de Esquiva contra cualquier efecto que te tenga como objetivo directo. Esto incluye a efectos Mentales, Maldiciones, Aflicciones o similares.",
-          "cost": "1 Chi"
+          "desc": "Puedes emplear tu tiro de Esquiva contra cualquier efecto que te tenga como objetivo directo. Esto incluye a efectos Mentales, Maldiciones, Aflicciones o similares."
         }
       ]
     },
