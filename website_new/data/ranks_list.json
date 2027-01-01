@@ -15,7 +15,7 @@
     "image": "estilo_duelista.jpg",
     "description": "Maestría en el combate uno contra uno. Usas la precisión, las paradas y las maniobras para desarmar, engañar y superar a tu oponente.",
     "draft": false,
-    "partial": true
+    "partial": false
   },
   {
     "id": "estilo_asesino",
