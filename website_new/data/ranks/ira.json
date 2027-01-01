@@ -2,7 +2,7 @@
   "id": "ira",
   "title": "Ira",
   "category": "Combate",
-  "draft": true,
+  "draft": false,
   "image": "ira.jpg",
   "stats": [
     "Fuerza",
