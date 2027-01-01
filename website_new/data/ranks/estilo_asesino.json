@@ -202,7 +202,8 @@
             "Asesino",
             "Pasiva"
           ],
-          "desc": "El daño de tu arma cuenta como mágico para los propósitos de resistencias e inmunidades y tu alcance con ella aumenta a medio. Además, puedes emplear tu arma para detener ataques mágicos o de área."
+          "desc": "Un ataque aumenta su alcance por dos pasos y cuenta como Mágico para los propósitos de Umbrales.",
+          "cost": "1 Chi"
         }
       ]
     }
