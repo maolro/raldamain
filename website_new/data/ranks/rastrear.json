@@ -2,7 +2,7 @@
   "id": "rastrear",
   "title": "Rastrear",
   "category": "Combate",
-  "draft": true,
+  "draft": false,
   "image": "rastrear.jpg",
   "stats": [
     "Sabiduría",
