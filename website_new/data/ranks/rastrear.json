@@ -91,7 +91,7 @@
             "Reacción"
           ],
           "desc": "Obtienes +10 en un tiro de defensa o salvación contra un efecto que un enemigo objetivo ya haya usado contra ti.",
-          "cost": "1 Chi"
+          "cost": "2 Chi"
         },
         {
           "name": "Inescrutable",
@@ -99,7 +99,7 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Tienes Ventaja en tiros de salvación Mentales y no puedes ser detectado de manera pasiva por Telepatía, Sexto Sentido u otros efectos capaces de predecirte.",
+          "desc": "Tienes Ventaja en tiros de salvación Mentales y no puedes ser detectado de manera pasiva por Telepatía, Sexto Sentido, Premoniciones u otros efectos capaces de predecirte.",
           "saves": [
             "Mental"
           ]
