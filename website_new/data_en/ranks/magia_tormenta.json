@@ -143,17 +143,15 @@
           "desc": "Conviertes tu cuerpo en electricidad por un instante, evitando automáticamente un ataque y teletransportándote a cualquier punto a distancia media que puedas ver, además que recibes una Apertura inmediata. Si te encuentras en una zona de tormenta o en un entorno que conduzca electricidad, la distancia aumenta a grande."
         },
         {
-          "name": "Desatar la Tormenta",
+          "name": "Carga Latente",
           "tags": [
             "Tormenta",
-            "Ataque",
-            "Área"
+            "Duradera"
           ],
-          "cost": "1 Acción, 2 Chi",
-          "duration": "Instantáneo",
-          "empower": "Aumenta el daño por un dado adicional y el área por un paso, o lanza de nuevo este hechizo sin la necesidad de pagar chi. ",
-          "area": "Esfera pequeña",
-          "desc": "Crea una explosión centrada en ti que provoca 3d8 + CAR daño Eléctrico. Todos los objetivos con armadura metálica solo podrán defenderse con un tiro de salvación de Voluntad."
+          "desc": "Un objeto metálico se carga de energía eléctrica",
+          "cost": "2 Chi",
+          "range": "Adyacente",
+          "duration": "Focus"
         }
       ]
     },
@@ -170,19 +168,7 @@
             "Sanación"
           ],
           "cost": "1 Chi",
-          "desc": "Canaliza una descarga eléctrica a través de tu propio cuerpo para reiniciarte, recuperando un impacto y eliminando un efecto de estado negativo. Esta habilidad solo puede emplearse si te encuentras en una zona de tormenta o al recibir un ataque de daño Eléctrico, cuyo daño se anula de inmediato."
-        },
-        {
-          "tags": [
-            "Tormenta",
-            "Duradera"
-          ],
-          "desc": "Sobrecargas una superficie metálica para convertirla en un imán, provocando que cada objeto metálico a distancia corta de él salga volando hacia dicha posición. Los objetivos con armadura metálica o que estén agarrando objetos métalicos deberán superar un tiro de salvaicón Físico o ellos y sus objetos volando hacia dicha posición, sufirendo el adecuado daño de caída además que quedarán Enredados hasta que escapen. Mientras mantengas la concentración en este hechizo, puedes provocar de nuevo sus efectos a cada objetivo que empiece su siguiente turno en el área afectada o se mueva ahí. ",
-          "cost": "2 Acciones, 2 Chi",
-          "duration": "Focus",
-          "range": "Radio Corto",
-          "name": "Electromagnetismo",
-          "empower": "Mueve el imán un paso en cualquier posición, afectando a todos los objetivos en ella, o crea una zona electromagnética adicional. "
+          "desc": "Canaliza una descarga eléctrica a través de tu propio cuerpo para reiniciarte, recuperando un impacto o eliminando un efecto de estado negativo. Esta habilidad solo puede emplearse si te encuentras en una zona con elevada carga eléctrica o al recibir un ataque de daño Eléctrico."
         },
         {
           "name": "Jinete del Relámpago",
@@ -193,6 +179,21 @@
           "desc": "Empleas el poder del electromagnetismo para volar, recibiendo velocidad de vuelo 2 mientras mantengas la concentración en este hechizo. Si ya eres capaz de volar, esta habilidad aumentará tu velocidad total por un paso. ",
           "cost": "1 Acción, 2 Chi",
           "duration": "Focus"
+        },
+        {
+          "name": "Desatar la Tormenta",
+          "tags": [
+            "Tormenta",
+            "Ataque",
+            "Área"
+          ],
+          "cost": "1 Acción, 2 Chi",
+          "duration": "Instantáneo",
+          "empower": "Aumenta el daño por un dado adicional y el área por un paso, o lanza de nuevo este hechizo sin la necesidad de pagar chi. ",
+          "area": "Esfera pequeña",
+          "desc": "Todos los objetivos con armadura metálica solo podrán defenderse con un tiro de salvación de Voluntad.",
+          "damage": "3d8",
+          "damage_type": "Eléctrico"
         }
       ]
     },
@@ -248,7 +249,7 @@
             "Toque"
           ],
           "cost": "1 Acción, 3 Chi",
-          "range": "Melee",
+          "range": "Short",
           "desc": "El objetivo sufre Ralentizado II durante una ronda. Los objetivos con armadura metálica tienen Desventaja defendiéndose.",
           "empower": "Afecta a un objetivo adicional adyacente al primero.",
           "damage": "5d10 + CAR",
