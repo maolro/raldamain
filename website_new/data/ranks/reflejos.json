@@ -11,8 +11,7 @@
   "description": "Posees una velocidad de reacción sobrenatural. Esquivas ataques invisibles, reaccionas antes que nadie y te mueves con una agilidad imposible de rastrear.",
   "fundamentals": [
     "<strong>Reserva de Chi:</strong> Incrementa por Rango x 2.",
-    "<strong>Gran Agilidad:</strong> Sumas tu Rango a todos los tiros de Esquiva.",
-    "<strong>Absolutamente innato:</strong> Habilidades físicas naturales que no pueden ser suprimidas ni contrarrestadas."
+    "<strong>Estadística principal:</strong> Destreza + Rango."
   ],
   "rules_refs": [
     "Aperturas (ver manual_core.md § El Combate)",
