@@ -94,7 +94,8 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Obtienes una Acción adicional y aumentas todas tus velocidades por un paso. "
+          "desc": "Obtienes una Acción adicional y aumentas todas tus velocidades por un paso. ",
+          "actions": 1
         }
       ]
     },
@@ -144,7 +145,9 @@
             "Innata",
             "Pasiva"
           ],
-          "desc": "Obtienes una Acción y una Reacción adicionales. Además, cada vez que tengas éxito en un tiro de ataque o de esquiva, puedes moverte un paso sin provocar aperturas."
+          "desc": "Obtienes una Acción y una Reacción adicionales. Además, cada vez que tengas éxito en un tiro de ataque o de esquiva, puedes moverte un paso sin provocar aperturas.",
+          "actions": 1,
+          "reactions": 1
         }
       ]
     }
